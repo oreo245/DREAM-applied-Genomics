@@ -1,0 +1,18 @@
+{
+  "actual_dependency_install_or_upgrade": false,
+  "complete_historical_transitive_lock_claimed": false,
+  "direct_dependency_pins_match_installed_research_environment": 17,
+  "editable_install_metadata_check": "PASS pip install --dry-run --no-deps --no-build-isolation --no-index -e .",
+  "fresh_conda_or_GPU_requalification_performed": false,
+  "historical_runtime_receipts_checked": 5,
+  "new_training_or_TEST_jobs_submitted": 0,
+  "no_graphs_created": true,
+  "previously_packaged_files_observed_absent_and_left_absent": [
+    ".github/workflows/check.yml",
+    "LICENSE",
+    "THIRD_PARTY_NOTICES.md"
+  ],
+  "results_model_weights_and_model_source_unchanged": true,
+  "status": "PASS_ENVIRONMENT_DOCUMENTATION_AND_INSTALL_METADATA",
+  "verified_at": "2026-11-27T11:08:13-05:00"
+}

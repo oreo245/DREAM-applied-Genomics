@@ -1,0 +1,64 @@
+{
+  "schema_version": 1,
+  "sources": [
+    {
+      "document_sha256": {
+        "LICENSE": "82009d25ce585631f452b2b24589bdb29c559ccfefa2f200ef312ed5b501a586",
+        "README.md": "772ebe52d2ba5100a28a888910c6f0c9fd4ded1d1372e3d89f6f1c48707e0365"
+      },
+      "local_modifications": false,
+      "name": "ProteinMPNN",
+      "revision": "8907e6671bfbfc92303b5f79c4b5e6ce47cdef57",
+      "url": "https://github.com/dauparas/ProteinMPNN"
+    },
+    {
+      "document_sha256": {
+        "LICENSE": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+        "README.md": "632e3e37e3b5e3764f4edad0d34aef63fcb23ef8d4d4077e6549af9175637086",
+        "docs/benchmark.md": "b85e891bce70f4c65d1b4a202238a069a34824861474d815c820697c5b06cbd6",
+        "docs/challenge-rules.md": "121ae512d5a7eceb33edf188f94f32575edbe5018766a5b29cc6acf5b44cec05",
+        "docs/contract.md": "24945e0e2d756b0148e8e1bca6f04284d90d7893983e9d4bb1683d11573a5a10",
+        "docs/data.md": "bb7bb81ab5b34c20482d264c0b97918c7a4de61e2f4ecbe79c58e8409d45a54a"
+      },
+      "local_modifications": false,
+      "name": "anvil-dream-participant",
+      "revision": "cefc48721e2788d3339c8f99e213c5e38cee1c4f",
+      "url": "https://github.com/cm4ai-anvil-dream-challenge/anvil-dream-participant"
+    },
+    {
+      "document_sha256": {
+        "CC-BY-4.0": "7e7170e3cebf88a9f60c7b8421418323c09304da1af4d5e90f4da1dc1c8a2661",
+        "README.md": "b6385c0478b49fd566dc833a096056f9709cca0471f7b4c6f99ec5a0dac0d2da",
+        "pegasus.yml": "1eece0782a3951e75fac20fe0793c3c94ceb1ce1fe55b6dda30fefbe67665c95"
+      },
+      "local_modifications": true,
+      "name": "PEGASUS",
+      "revision": "36c53c0249d1e4503fcfb88aaa1aca0a5b48f143",
+      "url": "https://github.com/DSIMB/PEGASUS"
+    },
+    {
+      "document_sha256": {
+        "LICENSE": "5cd18ab540c4b28bca5188b276e2a29309fabad9462b3bcac1a613dd1f79eaad",
+        "README.md": "35a5883713a20f2f65ced0e8ab5bf2a1b20a8966ea9af8932a707db5b67c8939",
+        "install.sh": "6a18fd037aa4290820fc3299cf3b102e8d5b470a3a133eea3caf5edad827572e"
+      },
+      "local_modifications": true,
+      "name": "CELL-Diff",
+      "revision": "a7135e329e198df1c8d02847fd19b47e1c476830",
+      "url": "https://github.com/BoHuangLab/CELL-Diff"
+    },
+    {
+      "document_sha256": {
+        "LICENSE": "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986",
+        "proticelli/models/dit.py": "521d40257f3a814d5ebbf92f270106be7d5a62ede798d9d900cb9cf629cf87e4"
+      },
+      "local_modifications": false,
+      "local_wrapper": "md_cell_diff/proticelli_adapter.py",
+      "name": "ProtiCelli",
+      "revision": "a3575c6addb0ef2ef1a9b6067d77ea3f5f59a65e",
+      "source_license": "GPL-3.0-only",
+      "url": "https://github.com/CellProfiling/ProtiCelli",
+      "weight_license": "UNRESOLVED_PENDING_RELEASED_NOTICES"
+    }
+  ]
+}

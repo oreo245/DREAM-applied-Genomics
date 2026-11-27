@@ -1,0 +1,50 @@
+{
+  "copied_artifacts": [
+    {
+      "byte_identical_to_source": true,
+      "bytes": 1892,
+      "data_rows": 4,
+      "file": "model_scores.csv",
+      "sha256": "728dd63946e2096af507be0fa76f109132972b1f07b38352593135f444e34559",
+      "source_artifact": "reports/validation_only/model_scores.csv"
+    },
+    {
+      "byte_identical_to_source": true,
+      "bytes": 2552,
+      "data_rows": 4,
+      "file": "paired_comparisons.csv",
+      "sha256": "48ab1da6655b256aca3cb3ad29377c2ad46b42208d5802a5da24730dea959e14",
+      "source_artifact": "reports/validation_only/paired_comparisons.csv"
+    },
+    {
+      "byte_identical_to_source": true,
+      "bytes": 1481902,
+      "data_rows": 4160,
+      "file": "protein_scores.csv",
+      "sha256": "d2e4e9c0485a543f97577a7ba0b22a5d391ec9375c7ff7cfb67953b636ed08a9",
+      "source_artifact": "reports/validation_only/protein_scores.csv"
+    }
+  ],
+  "report_job_id": "2129619",
+  "schema_version": 1,
+  "source_provenance_bindings": {
+    "report_source": {
+      "artifact": "full_validation_report.py",
+      "sha256": "fcc73583820e38d4d547fa9de88f2486fdbfe78324e4795ce548e06dd357c38f"
+    },
+    "scoring_source": {
+      "artifact": "full_eval_report.py",
+      "sha256": "c6893af5df306ac634c34fa25762c514d717ea621bb70b27db29133622a9f53b"
+    }
+  },
+  "source_report": {
+    "artifact": "reports/validation_only/result.json",
+    "sha256": "a9c7a8ece63dd24224152d03a33aa96223c683bf6b79469520543fd634b32b17"
+  },
+  "study": "proticelli_full_data_v1_20261116",
+  "summary_export": {
+    "file": "summary.json",
+    "sha256": "f56c9f387f94431d3a38f89da7cf7a6615375e139e12e0aa9f0cbcec00a6f6d6",
+    "source": "Selected fields of source result.json; exact model/paired numeric values preserved; per-protein contrast dictionaries omitted."
+  }
+}

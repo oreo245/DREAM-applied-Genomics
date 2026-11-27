@@ -1,0 +1,3 @@
+# Preserve exact exported CSV/weight/source bytes on every checkout platform.
+* -text
+*.pt binary

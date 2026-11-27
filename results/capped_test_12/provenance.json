@@ -1,0 +1,70 @@
+{
+  "copied_artifacts": [
+    {
+      "byte_identical_to_source": true,
+      "bytes": 4453,
+      "data_rows": 7,
+      "file": "model_scores.csv",
+      "sha256": "94d08012901479614ad3369149a8b5b151df13e59ed5692a0fa099eaa068faeb",
+      "source_artifact": "capped_test12_v1/reports/model_scores.csv"
+    },
+    {
+      "byte_identical_to_source": true,
+      "bytes": 3648,
+      "data_rows": 10,
+      "file": "paired_comparisons.csv",
+      "sha256": "f6d74b03c3a3d21ee83d17948d326b289a666380f4b06d409a9ad3dd2f257455",
+      "source_artifact": "capped_test12_v1/reports/paired_comparisons.csv"
+    },
+    {
+      "byte_identical_to_source": true,
+      "bytes": 2693377,
+      "data_rows": 7343,
+      "file": "protein_scores.csv",
+      "sha256": "d6779f1be3a78d1aaa48f8f8c862e949f16bfe2d3c812797f218a22a6ae201be",
+      "source_artifact": "capped_test12_v1/reports/protein_scores.csv"
+    },
+    {
+      "byte_identical_to_source": true,
+      "bytes": 2759017,
+      "data_rows": 7441,
+      "file": "domain_protein_scores.csv",
+      "sha256": "eb36b3e27c408c1b3a1ee79b2f7db8030c0f76d46e4f9d363461f18c02734ba0",
+      "source_artifact": "capped_test12_v1/reports/domain_protein_scores.csv"
+    }
+  ],
+  "report_job_id": "2155408",
+  "schema_version": 1,
+  "source_provenance_bindings": {
+    "activation": {
+      "artifact": "activation_binding.json",
+      "sha256": "2052aa34d3bc2cf4cf4d770714ec126750f37e30298b78d53facf8351982912a"
+    },
+    "canonical_scoring_source": {
+      "artifact": "full_eval_report.py",
+      "sha256": "c6893af5df306ac634c34fa25762c514d717ea621bb70b27db29133622a9f53b"
+    },
+    "manifest": {
+      "artifact": "manifest.csv",
+      "sha256": "963b536b370e687d334629fd2384f7f5ce461cae5b5d478953f9a29feabe5499"
+    },
+    "plan": {
+      "artifact": "plan.json",
+      "sha256": "46efa705f9d044c7d7dbce36772eec9032b1b456ca342257a00f1ab7bdad3380"
+    },
+    "report_source": {
+      "artifact": "capped_test_report.py",
+      "sha256": "6250cf80d59e9710f6da7a1878772e3098d747a721d7a68c8053b4b91b5361f6"
+    }
+  },
+  "source_report": {
+    "artifact": "capped_test12_v1/reports/result.json",
+    "sha256": "c3f6e32f3a3fd34bfee5701bf86af6390f7b99b8efea7b6a0aa3c779883139bf"
+  },
+  "study": "proticelli_full_data_v1_20261116",
+  "summary_export": {
+    "file": "summary.json",
+    "sha256": "a3281846185f944a96dab1352bf8588decb7d0ed159cc338e7fa5da3596a1557",
+    "source": "Selected fields of source result.json; exact model/paired numeric values preserved; per-protein contrast dictionaries omitted."
+  }
+}

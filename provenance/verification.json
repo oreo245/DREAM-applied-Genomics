@@ -1,0 +1,40 @@
+{
+  "adapter_export": {
+    "CPU_bridge_forward": "BITWISE_EQUAL_TO_ORIGINAL",
+    "GPU_or_image_requalification": false,
+    "models": 4,
+    "tensor_identity": "BITWISE_EQUAL_TO_ORIGINAL_TRAINING_CHECKPOINT"
+  },
+  "checked_at": "2026-11-27T10:55:52-05:00",
+  "environment_documentation_update": {
+    "direct_pins_verified": 17,
+    "previous_core_test_results": "Historical package CPU suite:51 passed; environment-only update leaves core source unchanged.",
+    "status": "PASS_ENVIRONMENT_DOCUMENTATION_AND_INSTALL_METADATA",
+    "verification": "environments/verification.json"
+  },
+  "examples_passed": [
+    "show_results.sh",
+    "inspect_adapter.py --model L-PG",
+    "inspect_bridge.py"
+  ],
+  "independent_review": {
+    "README_scores_and_training_settings_match_sources": "PASS",
+    "credentials_found": false,
+    "graphs_images_notebooks": "NONE",
+    "portability_claims": "EXPLICIT_COMPONENTS_AND_ARCHIVED_GPU_PIPELINE",
+    "relative_markdown_links": "PASS"
+  },
+  "new_training_or_TEST_jobs_submitted": 0,
+  "remote_pushed": false,
+  "schema_version": 1,
+  "status": "PASS_PACKAGE_CONTRACTS_AND_EXAMPLES",
+  "tests": {
+    "failed": 0,
+    "new_GPU_inference": false,
+    "passed": 51,
+    "scope": "CPU model components, adapter export interfaces and frozen result-package coverage",
+    "seconds": 11.81,
+    "skipped": 0
+  },
+  "upstream_scientific_artifacts_modified": false
+}

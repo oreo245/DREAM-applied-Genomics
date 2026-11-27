@@ -1,0 +1,19 @@
+{
+  "R0": {
+    "architecture": "unchanged pretrained CELL-Diff; no local adapter",
+    "external_checkpoint_sha256": "520e73ca41a6c5095dc76d414f6ac3aee3c5ad9c1da9f0a6db46801fc522be77",
+    "included_in_checkout": false,
+    "sampler": "FP32 native DDIM50"
+  },
+  "TRAIN-MEAN": {
+    "TRAIN_only": true,
+    "fit": "Image-weighted global TRAIN mean",
+    "refitted_for_export": false
+  },
+  "TRAIN-NEAREST": {
+    "TRAIN_only": true,
+    "fit": "Frozen sequence-nearest TRAIN protein template",
+    "refitted_for_export": false
+  },
+  "baseline_fit_receipt_sha256": "36cb30271cc3ecf121e974f9ba47ced8b12c20bbdd4e674528d5413d66ec1629"
+}

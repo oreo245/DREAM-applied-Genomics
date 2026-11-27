@@ -1,0 +1,116 @@
+{
+  "adapter_family": {
+    "B": "stage-aware protein-conditioning bridge",
+    "L": "same bridge + rank8 image self-attention Q/V LoRA"
+  },
+  "completed": {
+    "capped_test_12": true,
+    "full_uncapped_test": false,
+    "full_validation": true,
+    "training": true
+  },
+  "counts": {
+    "TRAIN_images": 1029569,
+    "VAL_images_per_model": 114405,
+    "capped_TEST_images_per_model": 12588,
+    "capped_TEST_protein_groups": 1049,
+    "full_TEST_roster_images_not_yet_evaluated_in_full": 116082
+  },
+  "dataset_revision": "b5b90b3131430a8458ff5f87b3dfbc859c245f76",
+  "deployment_32GB_or_L4_qualified": false,
+  "evaluation": {
+    "bootstrap_replicates": 10000,
+    "bootstrap_seed": 17,
+    "bootstrap_unit": "whole homology/image-ancestry component",
+    "components": 875,
+    "official_private_challenge_result": false,
+    "original_512_full_grid_scoring": true,
+    "primary": "equal-weight protein-group mean",
+    "primary_contrast": "B-PG minus B-SEQ"
+  },
+  "features": {
+    "historical_head_training_contract": "UNRESOLVED",
+    "maximum_sequence_length": 2048,
+    "members": 4,
+    "modified_PEGASUS": [
+      "mean_RMSF",
+      "mean_STD_PHI",
+      "mean_STD_PSI",
+      "mean_MEAN_LDDT"
+    ],
+    "normalizer_fitted_on_TRAIN_sequences": 9818,
+    "normalizer_sha256": "f8b16e564ed5ea155a34694e845ede36302b033638ac8fa5abd552778d23349a",
+    "sequence": "frozen CELL-Diff residue H, width1280"
+  },
+  "frozen_manifest_sha256": {
+    "capped_test_12": "963b536b370e687d334629fd2384f7f5ce461cae5b5d478953f9a29feabe5499",
+    "test": "11e75462b48c4631d74434928d08f58de7b2a9c3ee9837bb7733e33c751d1c59",
+    "train": "62cd999362c93d7d390a536c67e63d3eb5aedaddd5ab185d10f82923b6d7e517",
+    "val": "cf71c1449c380cfaad9d7da3bc4ca048151be60ccce49cdb7fb7558777f9c1a9"
+  },
+  "full_test_launched_by_packaging": false,
+  "sampling": {
+    "R0": "native CELL-Diff DDIM50",
+    "actual_qualified_production_batch_size": 1,
+    "adapted": "native Euler EDM50, s_churn=0",
+    "image_shape": [
+      512,
+      512
+    ],
+    "precision": "float32",
+    "preprocessing": "A",
+    "seed": 17
+  },
+  "schema_version": 1,
+  "scientific_source_commits": {
+    "capped_test": "ff9ee175cab8bcf92e91761e57ef74256ebb5bd0",
+    "retained_inference": "f38a77ac9db4e17127b8e6e0f63551dcc3b31bfe",
+    "training_and_canonical_scoring": "5c0eaa2ce7e672582fe823e7acd0e411782ad39b"
+  },
+  "snapshot_date": "2026-11-27",
+  "source_artifact_sha256": {
+    "full_training_protocol.json": "b6385186880736f337c52d571bc5d80b92b57c7ec5b3988132ef06d7f665555a",
+    "model_registry.json": "6dfc8edb6799d3b8292912564e1d2c431a90f31551f3375b9298fdd0965b5def"
+  },
+  "study": "full-public-corpus-cycle-v1",
+  "training": {
+    "LoRA": {
+      "alpha": 8,
+      "rank": 8,
+      "targets": "existing q/v attention projections, DiT blocks18..23"
+    },
+    "TRAIN_images": 1029569,
+    "activation_checkpointing": false,
+    "augmentation": "UniformD4 keyed seed/epoch/source+archive+sampleID; same transform all5raw channels TRAINonly beforeAphysicalresampling/VAE; no latentrotation",
+    "betas": [
+      0.9,
+      0.999
+    ],
+    "bridge_lr": 0.0001,
+    "checkpoint_every_updates": 100,
+    "checkpoint_seconds": 300,
+    "effective_global_batch": 5,
+    "epsilon": 1e-08,
+    "frozen_backbones": [
+      "ProtiCelli baseDiT",
+      "imageVAE",
+      "sequenceencoder",
+      "fourPEGASUSmembers"
+    ],
+    "gradient_accumulation": 1,
+    "gradient_clip": 1.0,
+    "lora_lr": 1e-05,
+    "main_model_start": "fresh localtrainables; qualification updates discarded",
+    "microbatch_per_gpu": 1,
+    "objective": "original native cleanlatent weighted EDM; sensitive arithmetic FP32",
+    "optimizer_updates_per_pass": 205914,
+    "precision": "float32",
+    "qualification_candidate_precision": "bfloat16_autocast",
+    "schedule": "linear exposurewarmup20validimages thenconstant; no LRscale byworldsize",
+    "segment_wall_seconds": 21600,
+    "warmup_exposures": 20,
+    "weight_decay": 0.01,
+    "world_size": 5
+  },
+  "training_seed": 17
+}
