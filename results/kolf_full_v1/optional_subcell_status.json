@@ -1,0 +1,151 @@
+{
+  "GPU_job": {
+    "CPUs": 12,
+    "elapsed": "00:08:19",
+    "exit_code": "1:0",
+    "job_id": "2184524",
+    "node": "ga142",
+    "requested_memory": "64G",
+    "state": "FAILED"
+  },
+  "VAL_qualification": {
+    "checks": {
+      "batch1_vs_batch4": {
+        "atol": 1e-06,
+        "max_absolute_error": 3.814697265625e-06,
+        "pass": true,
+        "rtol": 1e-05
+      },
+      "protein_zero": {
+        "pass": true,
+        "per_image_max_feature_change": [
+          1.8098506927490234,
+          2.197054862976074,
+          2.4591426849365234,
+          1.5114336013793945,
+          2.00059175491333,
+          2.5225157737731934,
+          2.164776086807251,
+          1.8430699110031128,
+          1.898584008216858,
+          1.5789592266082764,
+          1.5444164276123047,
+          2.2558577060699463,
+          1.6448163986206055,
+          2.207813024520874
+        ],
+        "threshold": 1e-07
+      },
+      "repeat": {
+        "atol": 1e-06,
+        "bitexact": true,
+        "max_absolute_error": 0.0,
+        "pass": true,
+        "rtol": 1e-05
+      },
+      "source_preprocessing": {
+        "bitexact": true,
+        "fixtures": [
+          {
+            "atol": 1e-06,
+            "bitexact": true,
+            "lower": 0,
+            "masked": true,
+            "max_absolute_error": 0.0,
+            "pass": true,
+            "rtol": 1e-05,
+            "upper": 255
+          },
+          {
+            "atol": 1e-06,
+            "bitexact": true,
+            "lower": 0,
+            "masked": true,
+            "max_absolute_error": 0.0,
+            "pass": true,
+            "rtol": 1e-05,
+            "upper": 17
+          },
+          {
+            "atol": 1e-06,
+            "bitexact": true,
+            "lower": 113,
+            "masked": false,
+            "max_absolute_error": 0.0,
+            "pass": true,
+            "rtol": 1e-05,
+            "upper": 119
+          },
+          {
+            "atol": 1e-06,
+            "bitexact": true,
+            "lower": 7,
+            "masked": false,
+            "max_absolute_error": 0.0,
+            "pass": true,
+            "rtol": 1e-05,
+            "upper": 8
+          }
+        ],
+        "pass": true
+      }
+    },
+    "groups": 14,
+    "hardware": "NVIDIA A100-SXM4-80GB",
+    "status": "PASS_SUBCELL_NATIVE_V2_VAL_ONLY_QUALIFICATION"
+  },
+  "broad_report_affected": false,
+  "complete_five_model_comparison": false,
+  "extraction_committed_coverage": {
+    "B-PG": 0,
+    "B-SEQ": 0,
+    "L-PG": 232,
+    "L-SEQ": 0,
+    "R0": 3486,
+    "TARGET": 3486
+  },
+  "failure": {
+    "action": "evaluate",
+    "all_finite": true,
+    "dtype": "float32",
+    "first_failing_sorted_record_index": 235,
+    "group_id": "protein_89f2d575cf1b153667a58ad4",
+    "local_guard": "/weka/home/jhu/csu26/DREAM_kolf_focus_20261127/subcell_native_v2/kolf_focus_subcell.py:280",
+    "local_range_check_scope": "Four records in failing batch232..235 only; not an exhaustive range census",
+    "maximum": 1.0359658002853394,
+    "minimum": 4.440199336386286e-05,
+    "outside_unit_fraction": 0.000675201416015625,
+    "outside_unit_percent": 0.0675201416015625,
+    "pixels_above_one": 177,
+    "pixels_below_zero": 0,
+    "prediction_SHA_matches_original_ledger": true,
+    "prediction_path": "/weka/projects/jgray21/csu26/Genetics/resources/proticelli_full_data_v1_20261116/kolf_focus_v1_20261127/evaluation/L-PG/predictions/eca5d9f2ac3d101ef73b3c333704b7cfe336c0b0444c8a2105e07715b4b65eee/seed_17.npy",
+    "preprocess_guard": "/weka/home/jhu/csu26/DREAM_kolf_focus_20261127/subcell_native_v2/kolf_focus_subcell.py:227",
+    "reason": "Saved prediction falls outside frozen unit scale.",
+    "sample_key": "KOLF|HPA008440.tar|HPA008440_KOLF2-1J_xoutx3yy2d",
+    "shape": [
+      512,
+      512
+    ]
+  },
+  "feature_scores_published": false,
+  "finalizer": {
+    "CPUs": 2,
+    "elapsed": "00:00:02",
+    "exit_code": "1:0",
+    "job_id": "2184525",
+    "node": "csr056",
+    "requested_memory": "6G",
+    "state": "FAILED"
+  },
+  "main_KOLF_affected": false,
+  "partial_feature_caches_preserved": true,
+  "predictions_clipped_or_regenerated": false,
+  "range_relaxed": false,
+  "source_diagnosis": {
+    "bytes": 8674,
+    "path": "/weka/home/jhu/csu26/DREAM_results_refresh_20261128/subcell_audit/diagnosis.json",
+    "sha256": "aab3cf9cca3a6525103deaf1940a1b5affbb45720cb6b207409f2f4411308e73"
+  },
+  "status": "BLOCKED_OPTIONAL_SUBCELL_NATIVE_V2_INPUT_RANGE"
+}

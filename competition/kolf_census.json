@@ -1,0 +1,76 @@
+{
+  "as_of": "2026-11-27T20:08:25.425023-05:00",
+  "candidate_sources": "kolf_candidate_sources.csv",
+  "exact_current_release_archive_set_check": {
+    "all_completed_source": "data_census.json public_archive_completion",
+    "local_archive_plan_KOLF_TARs": 495,
+    "local_plan_extra": [],
+    "missing_from_local_plan": [],
+    "released_KOLF_TARs": 495,
+    "status": "PASS"
+  },
+  "excluded_nodes": 29,
+  "excluded_nodes_table": "kolf_exclusions.csv",
+  "excluded_reasons": {
+    "unsupported_supplied_residues_no_sequence_substitution": 74,
+    "unsupported_supplied_sequence_length_no_truncation": 5492
+  },
+  "excluded_unique_genes": 29,
+  "extra_verified_frozen_model_eligible_images": 0,
+  "extra_verified_independent_protein_groups": 0,
+  "fresh_release": {
+    "all_public_archives_completion_receipt": {
+      "path": "/weka/projects/jgray21/csu26/Genetics/resources/cm4ai_public_archive_download_v1_20261113/completion_receipt.json",
+      "sha256": "6c18f1312054a3b02dec426db8e04a6e7017093cde705d2e367fe41c1d453a4b"
+    },
+    "eligible_split_coverage": {
+      "test": {
+        "FOVs": 28,
+        "genes": 14,
+        "images": 3486,
+        "independent_components": 14,
+        "protein_groups": 14
+      },
+      "train": {
+        "FOVs": 876,
+        "genes": 437,
+        "images": 92278,
+        "independent_components": 389,
+        "protein_groups": 437
+      },
+      "val": {
+        "FOVs": 28,
+        "genes": 14,
+        "images": 3022,
+        "independent_components": 14,
+        "protein_groups": 14
+      }
+    },
+    "excluded_KOLF_images": 5566,
+    "inference_eligible_KOLF_images": 98786,
+    "large_downloads": 0,
+    "last_modified": "2026-10-26T06:22:40.000Z",
+    "latest_revision": "b5b90b3131430a8458ff5f87b3dfbc859c245f76",
+    "local_revision": "b5b90b3131430a8458ff5f87b3dfbc859c245f76",
+    "new_verified_eligible_images": 0,
+    "new_verified_independent_groups": 0,
+    "public_KOLF_FOVs": 990,
+    "public_KOLF_antibodies": 495,
+    "public_KOLF_genes": 494,
+    "public_KOLF_images": 104352,
+    "release_KOLF_archives": 495,
+    "same_revision": true
+  },
+  "limitations": [
+    "Not an exhaustive crawl of every HPA gene webpage. No additional independent eligible KOLF cohort established.",
+    "No new image downloads, decoding, pixel-hash comparison, model scores, training or Slurm jobs performed.",
+    "Existing full-TEST KOLF roster offers3443additionalimages beyond43cap over same14groups; existing saved uncapped outputs may cover a subset.",
+    "All newly proposed sources require provenance, exact sequence and near-homology, FOV/byte ancestry, and historical TRAIN exposure checks before admission.",
+    "Existing public KOLF labels are not organizer private scoring; no claims of upstream pretraining exclusion."
+  ],
+  "source_audit": {
+    "path": "/weka/home/jhu/csu26/DREAM_full_test_launch_20261127/competition_review/kolf_expansion_audit/audit.json",
+    "sha256": "98d229517c633110cfb55816bf88e3a65824e6be23ee245d26bbc51e36102d23"
+  },
+  "status": "METADATA_AND_PRIMARY_SOURCE_AUDIT_COMPLETE"
+}

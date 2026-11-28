@@ -1,12 +1,38 @@
 {
+  "KOLF_followup": {
+    "TEST_based_selection": false,
+    "authorized": true,
+    "images_per_model": 3486,
+    "independent_components": 14,
+    "launch_snapshot": "competition/readiness_status.json",
+    "metric_spec_sha256": "0c6a14feb2148182e6d231efa6f52646c2d2a1a5b5d8c3f48725fe98ab1ef7aa",
+    "models": [
+      "B-PG",
+      "B-SEQ",
+      "L-PG",
+      "L-SEQ",
+      "R0"
+    ],
+    "new_training": false,
+    "official_private_challenge_result": false,
+    "protein_groups": 14,
+    "protocol": "competition/KOLF_EVALUATION.md",
+    "results": "results/kolf_full_v1/README.md",
+    "sampling_seed": 17,
+    "source_commit": "fcacadb253a8a93568b95af6a26524a2882de53a",
+    "status": "COMPLETE"
+  },
   "adapter_family": {
     "B": "stage-aware protein-conditioning bridge",
     "L": "same bridge + rank8 image self-attention Q/V LoRA"
   },
+  "additional_full_TEST_inference_authorized": false,
   "completed": {
+    "broad_cap_quality": true,
     "capped_test_12": true,
     "full_uncapped_test": false,
     "full_validation": true,
+    "kolf_five_model_followup": true,
     "training": true
   },
   "counts": {
@@ -16,6 +42,7 @@
     "capped_TEST_protein_groups": 1049,
     "full_TEST_roster_images_not_yet_evaluated_in_full": 116082
   },
+  "current_priority": "KOLF_AND_IMAGE_QUALITY_MAIN_BROAD_CAP_GENERALIZATION_SECONDARY",
   "dataset_revision": "b5b90b3131430a8458ff5f87b3dfbc859c245f76",
   "deployment_32GB_or_L4_qualified": false,
   "evaluation": {
@@ -49,6 +76,13 @@
     "val": "cf71c1449c380cfaad9d7da3bc4ca048151be60ccce49cdb7fb7558777f9c1a9"
   },
   "full_test_launched_by_packaging": false,
+  "results_focus": {
+    "all_models_and_unfavorable_outcomes_retained": true,
+    "external_independent_validation": false,
+    "main": "results/kolf_full_v1",
+    "optional_SubCell": "BLOCKED_INPUT_RANGE_NO_COMPLETE_COMPARISON",
+    "secondary": "results/broad_cap_quality_v1"
+  },
   "sampling": {
     "R0": "native CELL-Diff DDIM50",
     "actual_qualified_production_batch_size": 1,
@@ -67,7 +101,7 @@
     "retained_inference": "f38a77ac9db4e17127b8e6e0f63551dcc3b31bfe",
     "training_and_canonical_scoring": "5c0eaa2ce7e672582fe823e7acd0e411782ad39b"
   },
-  "snapshot_date": "2026-11-27",
+  "snapshot_date": "2026-11-28",
   "source_artifact_sha256": {
     "full_training_protocol.json": "b6385186880736f337c52d571bc5d80b92b57c7ec5b3988132ef06d7f665555a",
     "model_registry.json": "6dfc8edb6799d3b8292912564e1d2c431a90f31551f3375b9298fdd0965b5def"
@@ -112,5 +146,6 @@
     "weight_decay": 0.01,
     "world_size": 5
   },
-  "training_seed": 17
+  "training_seed": 17,
+  "uncapped_expansion_status": "STOPPED_BY_USER_SCOPE_CHANGE"
 }

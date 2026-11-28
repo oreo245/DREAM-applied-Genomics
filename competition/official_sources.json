@@ -1,0 +1,40 @@
+{
+  "contract_source": {
+    "authoritative_contract_conflict_resolved": false,
+    "fetched_at": "2026-11-27T19:51:14.912925-05:00",
+    "file_sha256": "24945e0e2d756b0148e8e1bca6f04284d90d7893983e9d4bb1683d11573a5a10",
+    "url": "https://raw.githubusercontent.com/cm4ai-anvil-dream-challenge/anvil-dream-participant/main/docs/contract.md"
+  },
+  "fetched_at": "2026-11-27T19:48:03.799768-05:00",
+  "results": [
+    {
+      "modifiedOn": "2026-11-18T23:59:07.995Z",
+      "sha256": "ad7147a9d64ae420ffe08a29c56e7496ffe0d4fbd70cc890725c20bb062043bd",
+      "title": "Data",
+      "url": "https://repo-prod.prod.sagebase.org/repo/v1/entity/syn77349038/wiki/643943",
+      "wiki": "643943"
+    },
+    {
+      "modifiedOn": "2026-11-18T23:59:08.238Z",
+      "sha256": "40df276e20b772b7dbf0aae77c676d451ba8979e1435247f4fdae421d2d381cb",
+      "title": "Evaluation",
+      "url": "https://repo-prod.prod.sagebase.org/repo/v1/entity/syn77349038/wiki/643944",
+      "wiki": "643944"
+    },
+    {
+      "modifiedOn": "2026-11-18T23:59:06.994Z",
+      "sha256": "2501172fa2731afd7305e6c6d33c4b23041f8b1b17a5169e11d8aa926008674c",
+      "title": "AnVIL Compute",
+      "url": "https://repo-prod.prod.sagebase.org/repo/v1/entity/syn77349038/wiki/643942",
+      "wiki": "643942"
+    },
+    {
+      "modifiedOn": "2026-11-18T23:59:08.814Z",
+      "sha256": "cad8fd3729fd762df10cb3c10b74735f36e0da7ae3350621dc4bd0d0523fb700",
+      "title": "Submission Format",
+      "url": "https://repo-prod.prod.sagebase.org/repo/v1/entity/syn77349038/wiki/643946",
+      "wiki": "643946"
+    }
+  ],
+  "source_snapshots_kept_in_private_research_archive_not_copied_here": true
+}

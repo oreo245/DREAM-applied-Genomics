@@ -1,0 +1,56 @@
+{
+  "sha256": "0c6a14feb2148182e6d231efa6f52646c2d2a1a5b5d8c3f48725fe98ab1ef7aa",
+  "specification": {
+    "aggregation": "Equal image means within each protein, then equal protein means; distinct from pooled pixel metrics",
+    "arithmetic": "FP64 diagnostic arithmetic on matching original pixel grids",
+    "bootstrap": {
+      "expected_components": 14,
+      "expected_groups": 14,
+      "replicates": 10000,
+      "seed": 17,
+      "training_seed_uncertainty_included": false,
+      "unit": "Whole homology/image-ancestry component"
+    },
+    "composite_score": null,
+    "dependencies": {
+      "numpy": "1.26.4",
+      "scikit-image": "0.24.0",
+      "scipy": "1.14.1"
+    },
+    "gradient": "Unscaled forward differences on horizontal/vertical edges; both endpoints inside region",
+    "intensity": "Original DREAM unit scale: uint8 target /255 as FP32; FP32 predictions retained without clipping, gain fitting or resampling",
+    "laplacian": "Four-neighbor sum minus4*center; center and all4neighbors inside region",
+    "mask": "Boolean or uint8 values0/255; nonempty; pixel metrics use selected-pixel denominator",
+    "noise_interpretation": "High-frequency residual includes noise, biological variability and misalignment; no isolated sensor-noise inference",
+    "official_competition_metric": false,
+    "paired_missingness": "For each metric use identical images where all5models are finite; disclose coverage; no group deletion",
+    "reference_association": {
+      "channels": [
+        "microtubules",
+        "nucleus",
+        "er"
+      ],
+      "formula": "For each region/channel compute cosine and centered Pearson for prediction/reference and target/reference; report their absolute differences",
+      "interpretation": "Continuous reference-channel association proxy only; not official compartment or localization scoring; no threshold, fitting, or learned encoder",
+      "undefined": "Cosine null for zero norm; Pearson null for zero centered norm"
+    },
+    "regions": [
+      "full",
+      "cell_mask"
+    ],
+    "sharpness": "GradientRMS and mean absolute directional difference(TV); target-normalized ratio is null for zero target gradient",
+    "ssim": {
+      "K1": 0.01,
+      "K2": 0.03,
+      "data_range": 1.0,
+      "gaussian_weights": true,
+      "implementation": "skimage.metrics.structural_similarity",
+      "masked_centers": "Only11x11windows fully inside mask and image; no eligible centers => null",
+      "sigma": 1.5,
+      "use_sample_covariance": false,
+      "win_size": 11
+    },
+    "undefined_cosine": "null when either norm is zero; no imputation",
+    "version": "kolf-secondary-quality-v1"
+  }
+}

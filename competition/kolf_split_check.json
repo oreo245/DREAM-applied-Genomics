@@ -1,0 +1,19 @@
+{
+  "VAL_TEST_group_intersection": 0,
+  "cap_TEST_KOLF_groups_equal": true,
+  "component_counts": {
+    "cap": 14,
+    "test": 14,
+    "val": 14
+  },
+  "group_counts": {
+    "cap": 14,
+    "test": 14,
+    "val": 14
+  },
+  "images": {
+    "cap": 43,
+    "test": 3486,
+    "val": 3022
+  }
+}

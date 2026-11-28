@@ -1,0 +1,1867 @@
+{
+  "assets": [
+    {
+      "bytes": 6688481742,
+      "declared_sha256": "520e73ca41a6c5095dc76d414f6ac3aee3c5ad9c1da9f0a6db46801fc522be77",
+      "hash_source": "Existing completed integrity/provenance receipt; not rehashed by this audit",
+      "models": [
+        "R0",
+        "L-PG",
+        "L-SEQ"
+      ],
+      "note": "R0 uses whole checkpoint; ProtiCelli H extractor memory maps sequence subset. No extra standalone ESM650M checkpoint required.",
+      "path": "/weka/projects/jgray21/csu26/Genetics/resources/weights/cell_diff/cell_diff/hpa_pretrained_all.bin",
+      "role": "CELL-Diff generator+ESM650M sequence state",
+      "stat_device": 4183951860,
+      "stat_inode": 18390314179683942424
+    },
+    {
+      "bytes": 171750330,
+      "declared_sha256": "ef89a0b845ec1811fe6e412ea262effe61e52175f315b83e0265358a027a43fe",
+      "hash_source": "Existing completed integrity/provenance receipt; not rehashed by this audit",
+      "models": [
+        "R0"
+      ],
+      "note": "",
+      "path": "/weka/projects/jgray21/csu26/Genetics/resources/weights/cell_diff/vae/hpa_pretrained.bin",
+      "role": "CELL-Diff image VAE",
+      "stat_device": 4183951860,
+      "stat_inode": 9249779680923418648
+    },
+    {
+      "bytes": 775,
+      "declared_sha256": "3ff5da78e668d97b0bbdbd3cdc2ca199f78bd136616e163df46641887f131a29",
+      "hash_source": "Existing completed integrity/provenance receipt; not rehashed by this audit",
+      "models": [
+        "L-PG",
+        "L-SEQ"
+      ],
+      "note": "",
+      "path": "/weka/projects/jgray21/csu26/Genetics/resources/proticelli_sequence_v1_20261112/assets/checkpoint/unet/config.json",
+      "role": "ProtiCelli inference DiT/VAE/config",
+      "stat_device": 4183951860,
+      "stat_inode": 17516182211860824088
+    },
+    {
+      "bytes": 1852120104,
+      "declared_sha256": "e3732e1da5457e63a6f6db8c496d105400f9b4f8b8ead38e85498935a5db7d91",
+      "hash_source": "Existing completed integrity/provenance receipt; not rehashed by this audit",
+      "models": [
+        "L-PG",
+        "L-SEQ"
+      ],
+      "note": "",
+      "path": "/weka/projects/jgray21/csu26/Genetics/resources/proticelli_sequence_v1_20261112/assets/checkpoint/unet/diffusion_pytorch_model.safetensors",
+      "role": "ProtiCelli inference DiT/VAE/config",
+      "stat_device": 4183951860,
+      "stat_inode": 17744762897393516568
+    },
+    {
+      "bytes": 809,
+      "declared_sha256": "58557f2439dfa867450caef425b5d11160be8aa9c34d60dbf23a94a6a94cb060",
+      "hash_source": "Existing completed integrity/provenance receipt; not rehashed by this audit",
+      "models": [
+        "L-PG",
+        "L-SEQ"
+      ],
+      "note": "",
+      "path": "/weka/projects/jgray21/csu26/Genetics/resources/proticelli_sequence_v1_20261112/assets/vae/config.json",
+      "role": "ProtiCelli inference DiT/VAE/config",
+      "stat_device": 4183951860,
+      "stat_inode": 2747650120441004056
+    },
+    {
+      "bytes": 167666902,
+      "declared_sha256": "8f53304a79335b55e13ec50f63e5157fee4deb2f30d5fae0654e2b2653c109dc",
+      "hash_source": "Existing completed integrity/provenance receipt; not rehashed by this audit",
+      "models": [
+        "L-PG",
+        "L-SEQ"
+      ],
+      "note": "",
+      "path": "/weka/projects/jgray21/csu26/Genetics/resources/proticelli_sequence_v1_20261112/assets/vae/diffusion_pytorch_model.safetensors",
+      "role": "ProtiCelli inference DiT/VAE/config",
+      "stat_device": 4183951860,
+      "stat_inode": 15232084106834280472
+    },
+    {
+      "bytes": 707638,
+      "declared_sha256": "f8b16e564ed5ea155a34694e845ede36302b033638ac8fa5abd552778d23349a",
+      "hash_source": "Existing completed integrity/provenance receipt; not rehashed by this audit",
+      "models": [
+        "L-PG"
+      ],
+      "note": "",
+      "path": "/weka/projects/jgray21/csu26/Genetics/resources/proticelli_full_data_v1_20261116/normalization.json",
+      "role": "Frozen full-TRAIN normalizer",
+      "stat_device": 4183951860,
+      "stat_inode": 9080779098196017176
+    },
+    {
+      "bytes": 9408261,
+      "declared_sha256": "682dcc78b1787fbf3c7ea96b0ccbaa1906dd149c86072762ba3e16a278ba639f",
+      "hash_source": "Existing completed integrity/provenance receipt; not rehashed by this audit",
+      "models": [
+        "L-PG"
+      ],
+      "note": "",
+      "path": "/weka/projects/jgray21/csu26/Genetics/resources/proticelli_full_data_v1_20261116/training/L-PG/checkpoints/step_000205914.pt",
+      "role": "Original trained endpoint (includes archival optimizer state)",
+      "stat_device": 4183951860,
+      "stat_inode": 439938770085412888
+    },
+    {
+      "bytes": 9408261,
+      "declared_sha256": "364ccb4c1db8ca408c82e82dcb4fa3394f2f812c6976dbf3c714e4c331d93484",
+      "hash_source": "Existing completed integrity/provenance receipt; not rehashed by this audit",
+      "models": [
+        "L-SEQ"
+      ],
+      "note": "",
+      "path": "/weka/projects/jgray21/csu26/Genetics/resources/proticelli_full_data_v1_20261116/training/L-SEQ/checkpoints/step_000205914.pt",
+      "role": "Original trained endpoint (includes archival optimizer state)",
+      "stat_device": 4183951860,
+      "stat_inode": 8833658638788132888
+    },
+    {
+      "bytes": 218883,
+      "declared_sha256": "016571f54aec757bbebff15c65d62310a6131c1d1cd80e4765d567a09e0fbecb",
+      "hash_source": "Existing completed integrity/provenance receipt; not rehashed by this audit",
+      "models": [
+        "L-PG"
+      ],
+      "note": "",
+      "path": "/weka/projects/jgray21/csu26/Genetics/resources/head_compat_ram_20261105/packed_fp32_v1/ankh_base/manifest.json",
+      "role": "FP32 PEGASUS encoder pack manifest",
+      "stat_device": 4183951860,
+      "stat_inode": 16708394995028262936
+    },
+    {
+      "bytes": 267096840,
+      "declared_sha256": "276ce017c7c570b76461e84a00141205ca22c6db5e5fd3ada62dd99ea329ac23",
+      "hash_source": "Existing completed integrity/provenance receipt; not rehashed by this audit",
+      "models": [
+        "L-PG"
+      ],
+      "note": "",
+      "path": "/weka/projects/jgray21/csu26/Genetics/resources/head_compat_ram_20261105/packed_fp32_v1/ankh_base/model-0001.safetensors",
+      "role": "FP32 PEGASUS encoder shard: ankh_base",
+      "stat_device": 4183951860,
+      "stat_inode": 14881932799648268312
+    },
+    {
+      "bytes": 266651216,
+      "declared_sha256": "bfe4c27235c9578613a940c5f6fb89540c185a68a29f16cfc17d5e7ad2ee3e3b",
+      "hash_source": "Existing completed integrity/provenance receipt; not rehashed by this audit",
+      "models": [
+        "L-PG"
+      ],
+      "note": "",
+      "path": "/weka/projects/jgray21/csu26/Genetics/resources/head_compat_ram_20261105/packed_fp32_v1/ankh_base/model-0002.safetensors",
+      "role": "FP32 PEGASUS encoder shard: ankh_base",
+      "stat_device": 4183951860,
+      "stat_inode": 15029011097075843096
+    },
+    {
+      "bytes": 266651248,
+      "declared_sha256": "1fd54a2fe34b524995c662be71b99edcfa20c233cc4d5ae1c504e0d72769ad20",
+      "hash_source": "Existing completed integrity/provenance receipt; not rehashed by this audit",
+      "models": [
+        "L-PG"
+      ],
+      "note": "",
+      "path": "/weka/projects/jgray21/csu26/Genetics/resources/head_compat_ram_20261105/packed_fp32_v1/ankh_base/model-0003.safetensors",
+      "role": "FP32 PEGASUS encoder shard: ankh_base",
+      "stat_device": 4183951860,
+      "stat_inode": 12746320203264032792
+    },
+    {
+      "bytes": 266654432,
+      "declared_sha256": "ce4b8bdc31ec9851afdbe43d0bd6629f0dc6c02f0382bd80b0c66799b674d19f",
+      "hash_source": "Existing completed integrity/provenance receipt; not rehashed by this audit",
+      "models": [
+        "L-PG"
+      ],
+      "note": "",
+      "path": "/weka/projects/jgray21/csu26/Genetics/resources/head_compat_ram_20261105/packed_fp32_v1/ankh_base/model-0004.safetensors",
+      "role": "FP32 PEGASUS encoder shard: ankh_base",
+      "stat_device": 4183951860,
+      "stat_inode": 8802532641915666456
+    },
+    {
+      "bytes": 264291840,
+      "declared_sha256": "3b7d987a04d5cb324c10ecadbb9819d373176765b5ce9c9ab905c53656523a2f",
+      "hash_source": "Existing completed integrity/provenance receipt; not rehashed by this audit",
+      "models": [
+        "L-PG"
+      ],
+      "note": "",
+      "path": "/weka/projects/jgray21/csu26/Genetics/resources/head_compat_ram_20261105/packed_fp32_v1/ankh_base/model-0005.safetensors",
+      "role": "FP32 PEGASUS encoder shard: ankh_base",
+      "stat_device": 4183951860,
+      "stat_inode": 17430367361247936536
+    },
+    {
+      "bytes": 264291840,
+      "declared_sha256": "344357745420520e14ceb08a5ba639668356d2602006c2875704027ee97cee3b",
+      "hash_source": "Existing completed integrity/provenance receipt; not rehashed by this audit",
+      "models": [
+        "L-PG"
+      ],
+      "note": "",
+      "path": "/weka/projects/jgray21/csu26/Genetics/resources/head_compat_ram_20261105/packed_fp32_v1/ankh_base/model-0006.safetensors",
+      "role": "FP32 PEGASUS encoder shard: ankh_base",
+      "stat_device": 4183951860,
+      "stat_inode": 16709298379624480792
+    },
+    {
+      "bytes": 217098200,
+      "declared_sha256": "ddde303af3343d6e0fe9790e983619ecfddd9f0fc886a932658aa5cf416083d2",
+      "hash_source": "Existing completed integrity/provenance receipt; not rehashed by this audit",
+      "models": [
+        "L-PG"
+      ],
+      "note": "",
+      "path": "/weka/projects/jgray21/csu26/Genetics/resources/head_compat_ram_20261105/packed_fp32_v1/ankh_base/model-0007.safetensors",
+      "role": "FP32 PEGASUS encoder shard: ankh_base",
+      "stat_device": 4183951860,
+      "stat_inode": 15028948954705494040
+    },
+    {
+      "bytes": 222038,
+      "declared_sha256": "8d7819518a8b849f97058c85f3ef01ef00abdb57cda82404de0bf959d8039984",
+      "hash_source": "Existing completed integrity/provenance receipt; not rehashed by this audit",
+      "models": [
+        "L-PG"
+      ],
+      "note": "",
+      "path": "/weka/projects/jgray21/csu26/Genetics/resources/head_compat_ram_20261105/packed_fp32_v1/ankh_large/manifest.json",
+      "role": "FP32 PEGASUS encoder pack manifest",
+      "stat_device": 4183951860,
+      "stat_inode": 16651626387871957016
+    },
+    {
+      "bytes": 265164072,
+      "declared_sha256": "0868e678bf06d8d76f35223ed79982cae5033074bbd55929889014ff2f46f1da",
+      "hash_source": "Existing completed integrity/provenance receipt; not rehashed by this audit",
+      "models": [
+        "L-PG"
+      ],
+      "note": "",
+      "path": "/weka/projects/jgray21/csu26/Genetics/resources/head_compat_ram_20261105/packed_fp32_v1/ankh_large/model-0001.safetensors",
+      "role": "FP32 PEGASUS encoder shard: ankh_large",
+      "stat_device": 4183951860,
+      "stat_inode": 6361108304881188888
+    },
+    {
+      "bytes": 264281272,
+      "declared_sha256": "2c697206150d75837f38733139887afc2aea1a9036f0d04b7e3ac0225f199ce2",
+      "hash_source": "Existing completed integrity/provenance receipt; not rehashed by this audit",
+      "models": [
+        "L-PG"
+      ],
+      "note": "",
+      "path": "/weka/projects/jgray21/csu26/Genetics/resources/head_compat_ram_20261105/packed_fp32_v1/ankh_large/model-0002.safetensors",
+      "role": "FP32 PEGASUS encoder shard: ankh_large",
+      "stat_device": 4183951860,
+      "stat_inode": 18038858496455671832
+    },
+    {
+      "bytes": 264281272,
+      "declared_sha256": "0ea38047157e9da38dfd25c23155005abfab755db310094d52a769d4ab987dfa",
+      "hash_source": "Existing completed integrity/provenance receipt; not rehashed by this audit",
+      "models": [
+        "L-PG"
+      ],
+      "note": "",
+      "path": "/weka/projects/jgray21/csu26/Genetics/resources/head_compat_ram_20261105/packed_fp32_v1/ankh_large/model-0003.safetensors",
+      "role": "FP32 PEGASUS encoder shard: ankh_large",
+      "stat_device": 4183951860,
+      "stat_inode": 9123752647837483032
+    },
+    {
+      "bytes": 262701792,
+      "declared_sha256": "4747dae94d1b5da4493b3997c2792e2e30c18e99d0cea246612a4e5b8531b0c1",
+      "hash_source": "Existing completed integrity/provenance receipt; not rehashed by this audit",
+      "models": [
+        "L-PG"
+      ],
+      "note": "",
+      "path": "/weka/projects/jgray21/csu26/Genetics/resources/head_compat_ram_20261105/packed_fp32_v1/ankh_large/model-0004.safetensors",
+      "role": "FP32 PEGASUS encoder shard: ankh_large",
+      "stat_device": 4183951860,
+      "stat_inode": 14659715129341247512
+    },
+    {
+      "bytes": 264275040,
+      "declared_sha256": "6c416abf75999e0b805684ae873dfe6090e9521768f82f307024303838b7255e",
+      "hash_source": "Existing completed integrity/provenance receipt; not rehashed by this audit",
+      "models": [
+        "L-PG"
+      ],
+      "note": "",
+      "path": "/weka/projects/jgray21/csu26/Genetics/resources/head_compat_ram_20261105/packed_fp32_v1/ankh_large/model-0005.safetensors",
+      "role": "FP32 PEGASUS encoder shard: ankh_large",
+      "stat_device": 4183951860,
+      "stat_inode": 5650374972318285848
+    },
+    {
+      "bytes": 264281296,
+      "declared_sha256": "7ca03717c0780acb39bbc182472476824ffa07bdfdcf633392d1dfa11970f03e",
+      "hash_source": "Existing completed integrity/provenance receipt; not rehashed by this audit",
+      "models": [
+        "L-PG"
+      ],
+      "note": "",
+      "path": "/weka/projects/jgray21/csu26/Genetics/resources/head_compat_ram_20261105/packed_fp32_v1/ankh_large/model-0006.safetensors",
+      "role": "FP32 PEGASUS encoder shard: ankh_large",
+      "stat_device": 4183951860,
+      "stat_inode": 15274926507700977688
+    },
+    {
+      "bytes": 264281296,
+      "declared_sha256": "3c375f19afebc5b16b7fee0543ecdde3e66881a811476f0e71eb59caaae7d1a1",
+      "hash_source": "Existing completed integrity/provenance receipt; not rehashed by this audit",
+      "models": [
+        "L-PG"
+      ],
+      "note": "",
+      "path": "/weka/projects/jgray21/csu26/Genetics/resources/head_compat_ram_20261105/packed_fp32_v1/ankh_large/model-0007.safetensors",
+      "role": "FP32 PEGASUS encoder shard: ankh_large",
+      "stat_device": 4183951860,
+      "stat_inode": 16764902912775618584
+    },
+    {
+      "bytes": 262701808,
+      "declared_sha256": "a69dd022cd43de5306e66ce6904a64dfc27214a1c69137389ad6f35da985002d",
+      "hash_source": "Existing completed integrity/provenance receipt; not rehashed by this audit",
+      "models": [
+        "L-PG"
+      ],
+      "note": "",
+      "path": "/weka/projects/jgray21/csu26/Genetics/resources/head_compat_ram_20261105/packed_fp32_v1/ankh_large/model-0008.safetensors",
+      "role": "FP32 PEGASUS encoder shard: ankh_large",
+      "stat_device": 4183951860,
+      "stat_inode": 12735963327172247576
+    },
+    {
+      "bytes": 264275040,
+      "declared_sha256": "043c417d4cbe59e53ca20298537ef8ad8e7f82889edbadd2fa5cbe92125576a4",
+      "hash_source": "Existing completed integrity/provenance receipt; not rehashed by this audit",
+      "models": [
+        "L-PG"
+      ],
+      "note": "",
+      "path": "/weka/projects/jgray21/csu26/Genetics/resources/head_compat_ram_20261105/packed_fp32_v1/ankh_large/model-0009.safetensors",
+      "role": "FP32 PEGASUS encoder shard: ankh_large",
+      "stat_device": 4183951860,
+      "stat_inode": 747098442458267672
+    },
+    {
+      "bytes": 264281296,
+      "declared_sha256": "b5df13e0c5498e564212ad31e1acc3d9f2c73b8926dd9062196436881e1b04e5",
+      "hash_source": "Existing completed integrity/provenance receipt; not rehashed by this audit",
+      "models": [
+        "L-PG"
+      ],
+      "note": "",
+      "path": "/weka/projects/jgray21/csu26/Genetics/resources/head_compat_ram_20261105/packed_fp32_v1/ankh_large/model-0010.safetensors",
+      "role": "FP32 PEGASUS encoder shard: ankh_large",
+      "stat_device": 4183951860,
+      "stat_inode": 1715065769573416984
+    },
+    {
+      "bytes": 264281296,
+      "declared_sha256": "b76552e441d7af463e95d8b6d265e628dccddab06e7f6dec3f6cfc4e8508a6b9",
+      "hash_source": "Existing completed integrity/provenance receipt; not rehashed by this audit",
+      "models": [
+        "L-PG"
+      ],
+      "note": "",
+      "path": "/weka/projects/jgray21/csu26/Genetics/resources/head_compat_ram_20261105/packed_fp32_v1/ankh_large/model-0011.safetensors",
+      "role": "FP32 PEGASUS encoder shard: ankh_large",
+      "stat_device": 4183951860,
+      "stat_inode": 2702762459350302744
+    },
+    {
+      "bytes": 262701808,
+      "declared_sha256": "6a35eb73142d626cf1923612413ec840af02cf73de5aa232d35bc431278a8143",
+      "hash_source": "Existing completed integrity/provenance receipt; not rehashed by this audit",
+      "models": [
+        "L-PG"
+      ],
+      "note": "",
+      "path": "/weka/projects/jgray21/csu26/Genetics/resources/head_compat_ram_20261105/packed_fp32_v1/ankh_large/model-0012.safetensors",
+      "role": "FP32 PEGASUS encoder shard: ankh_large",
+      "stat_device": 4183951860,
+      "stat_inode": 11311632861518823448
+    },
+    {
+      "bytes": 264275040,
+      "declared_sha256": "83ed323aa488d70d1e0f3aaff880b27b8e6edc659b88476bc4f4b46ac4f6e786",
+      "hash_source": "Existing completed integrity/provenance receipt; not rehashed by this audit",
+      "models": [
+        "L-PG"
+      ],
+      "note": "",
+      "path": "/weka/projects/jgray21/csu26/Genetics/resources/head_compat_ram_20261105/packed_fp32_v1/ankh_large/model-0013.safetensors",
+      "role": "FP32 PEGASUS encoder shard: ankh_large",
+      "stat_device": 4183951860,
+      "stat_inode": 4350744108345327640
+    },
+    {
+      "bytes": 264281296,
+      "declared_sha256": "58d2f7fc02db297857f286ae652acf105fe404e5f1fc89ed49d1a1aac725313e",
+      "hash_source": "Existing completed integrity/provenance receipt; not rehashed by this audit",
+      "models": [
+        "L-PG"
+      ],
+      "note": "",
+      "path": "/weka/projects/jgray21/csu26/Genetics/resources/head_compat_ram_20261105/packed_fp32_v1/ankh_large/model-0014.safetensors",
+      "role": "FP32 PEGASUS encoder shard: ankh_large",
+      "stat_device": 4183951860,
+      "stat_inode": 4238264166821396504
+    },
+    {
+      "bytes": 264281296,
+      "declared_sha256": "71c4c5584f2a4da8ab41c9c595f422f52a0afc788608157b3fadd67fb36391cf",
+      "hash_source": "Existing completed integrity/provenance receipt; not rehashed by this audit",
+      "models": [
+        "L-PG"
+      ],
+      "note": "",
+      "path": "/weka/projects/jgray21/csu26/Genetics/resources/head_compat_ram_20261105/packed_fp32_v1/ankh_large/model-0015.safetensors",
+      "role": "FP32 PEGASUS encoder shard: ankh_large",
+      "stat_device": 4183951860,
+      "stat_inode": 3287753858621308952
+    },
+    {
+      "bytes": 262701808,
+      "declared_sha256": "5af0cc2c3d2b8702079a249d3783f4ef818ae4f1d25c6093f326dcbc648ad918",
+      "hash_source": "Existing completed integrity/provenance receipt; not rehashed by this audit",
+      "models": [
+        "L-PG"
+      ],
+      "note": "",
+      "path": "/weka/projects/jgray21/csu26/Genetics/resources/head_compat_ram_20261105/packed_fp32_v1/ankh_large/model-0016.safetensors",
+      "role": "FP32 PEGASUS encoder shard: ankh_large",
+      "stat_device": 4183951860,
+      "stat_inode": 10649409276490612760
+    },
+    {
+      "bytes": 264275040,
+      "declared_sha256": "e2639fcbf26ecd3d4ebf8fd10f87ae9fee389735e1724cc70a7708b5c8203ec5",
+      "hash_source": "Existing completed integrity/provenance receipt; not rehashed by this audit",
+      "models": [
+        "L-PG"
+      ],
+      "note": "",
+      "path": "/weka/projects/jgray21/csu26/Genetics/resources/head_compat_ram_20261105/packed_fp32_v1/ankh_large/model-0017.safetensors",
+      "role": "FP32 PEGASUS encoder shard: ankh_large",
+      "stat_device": 4183951860,
+      "stat_inode": 6358864235547983896
+    },
+    {
+      "bytes": 119563792,
+      "declared_sha256": "5b4577c2b35b53ef016adcd16d4ad95ceddcc0697bcac62669dc7b097b3e875a",
+      "hash_source": "Existing completed integrity/provenance receipt; not rehashed by this audit",
+      "models": [
+        "L-PG"
+      ],
+      "note": "",
+      "path": "/weka/projects/jgray21/csu26/Genetics/resources/head_compat_ram_20261105/packed_fp32_v1/ankh_large/model-0018.safetensors",
+      "role": "FP32 PEGASUS encoder shard: ankh_large",
+      "stat_device": 4183951860,
+      "stat_inode": 1068995874794831896
+    },
+    {
+      "bytes": 265306,
+      "declared_sha256": "c249beb9dd0c68f4e93248a3f24104a827e54ea306dbd1c74d47a87fed88a375",
+      "hash_source": "Existing completed integrity/provenance receipt; not rehashed by this audit",
+      "models": [
+        "L-PG"
+      ],
+      "note": "",
+      "path": "/weka/projects/jgray21/csu26/Genetics/resources/head_compat_ram_20261105/packed_fp32_v1/esm2_t36_3B_UR50D/manifest.json",
+      "role": "FP32 PEGASUS encoder pack manifest",
+      "stat_device": 4183951860,
+      "stat_inode": 4193503213317652504
+    },
+    {
+      "bytes": 210157208,
+      "declared_sha256": "4ea2723d5bf416024e5ed9dcabb03b39429d0a9bc7e67f41d0f61e3177265ca9",
+      "hash_source": "Existing completed integrity/provenance receipt; not rehashed by this audit",
+      "models": [
+        "L-PG"
+      ],
+      "note": "",
+      "path": "/weka/projects/jgray21/csu26/Genetics/resources/head_compat_ram_20261105/packed_fp32_v1/esm2_t36_3B_UR50D/model-0001.safetensors",
+      "role": "FP32 PEGASUS encoder shard: esm2_t36_3B_UR50D",
+      "stat_device": 4183951860,
+      "stat_inode": 3357930382340980760
+    },
+    {
+      "bytes": 209809160,
+      "declared_sha256": "5c29e89771b511ade31145ef7a37861f75478a207f0560fc34685706427f1279",
+      "hash_source": "Existing completed integrity/provenance receipt; not rehashed by this audit",
+      "models": [
+        "L-PG"
+      ],
+      "note": "",
+      "path": "/weka/projects/jgray21/csu26/Genetics/resources/head_compat_ram_20261105/packed_fp32_v1/esm2_t36_3B_UR50D/model-0002.safetensors",
+      "role": "FP32 PEGASUS encoder shard: esm2_t36_3B_UR50D",
+      "stat_device": 4183951860,
+      "stat_inode": 1304309025096531992
+    },
+    {
+      "bytes": 262237280,
+      "declared_sha256": "fb64f85f2c8eee0fdccb6c91e2146a398e0fac9789abe73c38d84b9db86a9b42",
+      "hash_source": "Existing completed integrity/provenance receipt; not rehashed by this audit",
+      "models": [
+        "L-PG"
+      ],
+      "note": "",
+      "path": "/weka/projects/jgray21/csu26/Genetics/resources/head_compat_ram_20261105/packed_fp32_v1/esm2_t36_3B_UR50D/model-0003.safetensors",
+      "role": "FP32 PEGASUS encoder shard: esm2_t36_3B_UR50D",
+      "stat_device": 4183951860,
+      "stat_inode": 12145424407066640408
+    },
+    {
+      "bytes": 262258208,
+      "declared_sha256": "52deaf545a331b3a35d4656933ec293e724f90a6c114d13b94da9d1622fbf493",
+      "hash_source": "Existing completed integrity/provenance receipt; not rehashed by this audit",
+      "models": [
+        "L-PG"
+      ],
+      "note": "",
+      "path": "/weka/projects/jgray21/csu26/Genetics/resources/head_compat_ram_20261105/packed_fp32_v1/esm2_t36_3B_UR50D/model-0004.safetensors",
+      "role": "FP32 PEGASUS encoder shard: esm2_t36_3B_UR50D",
+      "stat_device": 4183951860,
+      "stat_inode": 7982347514230341656
+    },
+    {
+      "bytes": 209819192,
+      "declared_sha256": "a20e4ef82233c93678db65e421d6d2688055086518e5cec04c1b6acb384552d5",
+      "hash_source": "Existing completed integrity/provenance receipt; not rehashed by this audit",
+      "models": [
+        "L-PG"
+      ],
+      "note": "",
+      "path": "/weka/projects/jgray21/csu26/Genetics/resources/head_compat_ram_20261105/packed_fp32_v1/esm2_t36_3B_UR50D/model-0005.safetensors",
+      "role": "FP32 PEGASUS encoder shard: esm2_t36_3B_UR50D",
+      "stat_device": 4183951860,
+      "stat_inode": 13083637549298548760
+    },
+    {
+      "bytes": 209809160,
+      "declared_sha256": "529f96515ece114d65afffd44effa837f571221843127ab55a0f4c5386a50ba4",
+      "hash_source": "Existing completed integrity/provenance receipt; not rehashed by this audit",
+      "models": [
+        "L-PG"
+      ],
+      "note": "",
+      "path": "/weka/projects/jgray21/csu26/Genetics/resources/head_compat_ram_20261105/packed_fp32_v1/esm2_t36_3B_UR50D/model-0006.safetensors",
+      "role": "FP32 PEGASUS encoder shard: esm2_t36_3B_UR50D",
+      "stat_device": 4183951860,
+      "stat_inode": 16648479550923014168
+    },
+    {
+      "bytes": 262237280,
+      "declared_sha256": "1a9217a432090e5ad794c4489aa389ee9e9c735bf55c99901257c0c8ba41bdb4",
+      "hash_source": "Existing completed integrity/provenance receipt; not rehashed by this audit",
+      "models": [
+        "L-PG"
+      ],
+      "note": "",
+      "path": "/weka/projects/jgray21/csu26/Genetics/resources/head_compat_ram_20261105/packed_fp32_v1/esm2_t36_3B_UR50D/model-0007.safetensors",
+      "role": "FP32 PEGASUS encoder shard: esm2_t36_3B_UR50D",
+      "stat_device": 4183951860,
+      "stat_inode": 433396325167792152
+    },
+    {
+      "bytes": 262258208,
+      "declared_sha256": "43ca2921c2d8b7111dbf1288c61dc782abe49eb83fd8fe0a2f9be471a71b50c5",
+      "hash_source": "Existing completed integrity/provenance receipt; not rehashed by this audit",
+      "models": [
+        "L-PG"
+      ],
+      "note": "",
+      "path": "/weka/projects/jgray21/csu26/Genetics/resources/head_compat_ram_20261105/packed_fp32_v1/esm2_t36_3B_UR50D/model-0008.safetensors",
+      "role": "FP32 PEGASUS encoder shard: esm2_t36_3B_UR50D",
+      "stat_device": 4183951860,
+      "stat_inode": 10417931839888228376
+    },
+    {
+      "bytes": 209819192,
+      "declared_sha256": "2b2c149f7c416c69b6ce92cc826d4bd620a7809a07cee788cf2058f910b33c5d",
+      "hash_source": "Existing completed integrity/provenance receipt; not rehashed by this audit",
+      "models": [
+        "L-PG"
+      ],
+      "note": "",
+      "path": "/weka/projects/jgray21/csu26/Genetics/resources/head_compat_ram_20261105/packed_fp32_v1/esm2_t36_3B_UR50D/model-0009.safetensors",
+      "role": "FP32 PEGASUS encoder shard: esm2_t36_3B_UR50D",
+      "stat_device": 4183951860,
+      "stat_inode": 10929233847344365592
+    },
+    {
+      "bytes": 209809160,
+      "declared_sha256": "cefc0c78b808b7f6c796b30cdab6a09da6be1c1e814d3c17ecd7b5f82b8d486f",
+      "hash_source": "Existing completed integrity/provenance receipt; not rehashed by this audit",
+      "models": [
+        "L-PG"
+      ],
+      "note": "",
+      "path": "/weka/projects/jgray21/csu26/Genetics/resources/head_compat_ram_20261105/packed_fp32_v1/esm2_t36_3B_UR50D/model-0010.safetensors",
+      "role": "FP32 PEGASUS encoder shard: esm2_t36_3B_UR50D",
+      "stat_device": 4183951860,
+      "stat_inode": 16606855699725090840
+    },
+    {
+      "bytes": 262237280,
+      "declared_sha256": "a63151f9153d3301b0d293306056934ae63980aef8ef68b9944dbe25ed9271ac",
+      "hash_source": "Existing completed integrity/provenance receipt; not rehashed by this audit",
+      "models": [
+        "L-PG"
+      ],
+      "note": "",
+      "path": "/weka/projects/jgray21/csu26/Genetics/resources/head_compat_ram_20261105/packed_fp32_v1/esm2_t36_3B_UR50D/model-0011.safetensors",
+      "role": "FP32 PEGASUS encoder shard: esm2_t36_3B_UR50D",
+      "stat_device": 4183951860,
+      "stat_inode": 3280558831252668440
+    },
+    {
+      "bytes": 262258208,
+      "declared_sha256": "6d261a2c44be8fe2a1ee3c598b189af3abe9d83007b726b3a13af58fa5e19a9f",
+      "hash_source": "Existing completed integrity/provenance receipt; not rehashed by this audit",
+      "models": [
+        "L-PG"
+      ],
+      "note": "",
+      "path": "/weka/projects/jgray21/csu26/Genetics/resources/head_compat_ram_20261105/packed_fp32_v1/esm2_t36_3B_UR50D/model-0012.safetensors",
+      "role": "FP32 PEGASUS encoder shard: esm2_t36_3B_UR50D",
+      "stat_device": 4183951860,
+      "stat_inode": 15872573488181805080
+    },
+    {
+      "bytes": 209819192,
+      "declared_sha256": "2240018c76fb3bd695a9df9fad2a10509cf66bfbf6739f0f917fa62d37c2181c",
+      "hash_source": "Existing completed integrity/provenance receipt; not rehashed by this audit",
+      "models": [
+        "L-PG"
+      ],
+      "note": "",
+      "path": "/weka/projects/jgray21/csu26/Genetics/resources/head_compat_ram_20261105/packed_fp32_v1/esm2_t36_3B_UR50D/model-0013.safetensors",
+      "role": "FP32 PEGASUS encoder shard: esm2_t36_3B_UR50D",
+      "stat_device": 4183951860,
+      "stat_inode": 513087603119095832
+    },
+    {
+      "bytes": 209809152,
+      "declared_sha256": "624f9052e1a404b7c7c9a3dea52a7fab26584d3e1046f5aedcb88adc019dc67d",
+      "hash_source": "Existing completed integrity/provenance receipt; not rehashed by this audit",
+      "models": [
+        "L-PG"
+      ],
+      "note": "",
+      "path": "/weka/projects/jgray21/csu26/Genetics/resources/head_compat_ram_20261105/packed_fp32_v1/esm2_t36_3B_UR50D/model-0014.safetensors",
+      "role": "FP32 PEGASUS encoder shard: esm2_t36_3B_UR50D",
+      "stat_device": 4183951860,
+      "stat_inode": 11255612842933813272
+    },
+    {
+      "bytes": 262237288,
+      "declared_sha256": "5078c31050ddca6b2ab4177cb2ef878a6936f21c523a67de1be8b289e9094abe",
+      "hash_source": "Existing completed integrity/provenance receipt; not rehashed by this audit",
+      "models": [
+        "L-PG"
+      ],
+      "note": "",
+      "path": "/weka/projects/jgray21/csu26/Genetics/resources/head_compat_ram_20261105/packed_fp32_v1/esm2_t36_3B_UR50D/model-0015.safetensors",
+      "role": "FP32 PEGASUS encoder shard: esm2_t36_3B_UR50D",
+      "stat_device": 4183951860,
+      "stat_inode": 4271545337294356504
+    },
+    {
+      "bytes": 262258216,
+      "declared_sha256": "8ef9feb4b769ff0af9d995c589d2afa9ad07a9964ae14a4696f738b1eb627265",
+      "hash_source": "Existing completed integrity/provenance receipt; not rehashed by this audit",
+      "models": [
+        "L-PG"
+      ],
+      "note": "",
+      "path": "/weka/projects/jgray21/csu26/Genetics/resources/head_compat_ram_20261105/packed_fp32_v1/esm2_t36_3B_UR50D/model-0016.safetensors",
+      "role": "FP32 PEGASUS encoder shard: esm2_t36_3B_UR50D",
+      "stat_device": 4183951860,
+      "stat_inode": 15601346604616253464
+    },
+    {
+      "bytes": 209819208,
+      "declared_sha256": "61d88c55be21666872f042a3a4fdf987e9809a3b876be698123aca4a427d6906",
+      "hash_source": "Existing completed integrity/provenance receipt; not rehashed by this audit",
+      "models": [
+        "L-PG"
+      ],
+      "note": "",
+      "path": "/weka/projects/jgray21/csu26/Genetics/resources/head_compat_ram_20261105/packed_fp32_v1/esm2_t36_3B_UR50D/model-0017.safetensors",
+      "role": "FP32 PEGASUS encoder shard: esm2_t36_3B_UR50D",
+      "stat_device": 4183951860,
+      "stat_inode": 8811309465568870424
+    },
+    {
+      "bytes": 209809176,
+      "declared_sha256": "4f72ec29db88bd8ed43cf85294893284aecb41cb4eaf4d6d5c2f1ac2bdb00259",
+      "hash_source": "Existing completed integrity/provenance receipt; not rehashed by this audit",
+      "models": [
+        "L-PG"
+      ],
+      "note": "",
+      "path": "/weka/projects/jgray21/csu26/Genetics/resources/head_compat_ram_20261105/packed_fp32_v1/esm2_t36_3B_UR50D/model-0018.safetensors",
+      "role": "FP32 PEGASUS encoder shard: esm2_t36_3B_UR50D",
+      "stat_device": 4183951860,
+      "stat_inode": 5049108598474604568
+    },
+    {
+      "bytes": 262237288,
+      "declared_sha256": "df297b1eb8562b425b329689661615aa38a67d7a819c9980ceb9aeeea6ab3cb7",
+      "hash_source": "Existing completed integrity/provenance receipt; not rehashed by this audit",
+      "models": [
+        "L-PG"
+      ],
+      "note": "",
+      "path": "/weka/projects/jgray21/csu26/Genetics/resources/head_compat_ram_20261105/packed_fp32_v1/esm2_t36_3B_UR50D/model-0019.safetensors",
+      "role": "FP32 PEGASUS encoder shard: esm2_t36_3B_UR50D",
+      "stat_device": 4183951860,
+      "stat_inode": 1303146855498579992
+    },
+    {
+      "bytes": 262258216,
+      "declared_sha256": "e2cb0291f64f3f1d4049cfd91576e0425583411e384701e3674caf2a5a0bd0af",
+      "hash_source": "Existing completed integrity/provenance receipt; not rehashed by this audit",
+      "models": [
+        "L-PG"
+      ],
+      "note": "",
+      "path": "/weka/projects/jgray21/csu26/Genetics/resources/head_compat_ram_20261105/packed_fp32_v1/esm2_t36_3B_UR50D/model-0020.safetensors",
+      "role": "FP32 PEGASUS encoder shard: esm2_t36_3B_UR50D",
+      "stat_device": 4183951860,
+      "stat_inode": 8106146450176278552
+    },
+    {
+      "bytes": 209819208,
+      "declared_sha256": "75df9af69beb98828795a253f6554ff9a61f76b73b038b88446248afa51f2e46",
+      "hash_source": "Existing completed integrity/provenance receipt; not rehashed by this audit",
+      "models": [
+        "L-PG"
+      ],
+      "note": "",
+      "path": "/weka/projects/jgray21/csu26/Genetics/resources/head_compat_ram_20261105/packed_fp32_v1/esm2_t36_3B_UR50D/model-0021.safetensors",
+      "role": "FP32 PEGASUS encoder shard: esm2_t36_3B_UR50D",
+      "stat_device": 4183951860,
+      "stat_inode": 2330011626818764824
+    },
+    {
+      "bytes": 209809176,
+      "declared_sha256": "cca24842a6a895d084c31763d984cc4f37df970ecd6c87d3e9fe78cbdc68f5d5",
+      "hash_source": "Existing completed integrity/provenance receipt; not rehashed by this audit",
+      "models": [
+        "L-PG"
+      ],
+      "note": "",
+      "path": "/weka/projects/jgray21/csu26/Genetics/resources/head_compat_ram_20261105/packed_fp32_v1/esm2_t36_3B_UR50D/model-0022.safetensors",
+      "role": "FP32 PEGASUS encoder shard: esm2_t36_3B_UR50D",
+      "stat_device": 4183951860,
+      "stat_inode": 3513705636261658648
+    },
+    {
+      "bytes": 262237288,
+      "declared_sha256": "e53492fc321a72906c5033993c32fa14eb773ec1211b98ae25abd10b874833cc",
+      "hash_source": "Existing completed integrity/provenance receipt; not rehashed by this audit",
+      "models": [
+        "L-PG"
+      ],
+      "note": "",
+      "path": "/weka/projects/jgray21/csu26/Genetics/resources/head_compat_ram_20261105/packed_fp32_v1/esm2_t36_3B_UR50D/model-0023.safetensors",
+      "role": "FP32 PEGASUS encoder shard: esm2_t36_3B_UR50D",
+      "stat_device": 4183951860,
+      "stat_inode": 17264914328063115288
+    },
+    {
+      "bytes": 262258216,
+      "declared_sha256": "0e9e60bcd8d9ff2b1243821a2a2288893238e2b535600372689e37b7d66c747d",
+      "hash_source": "Existing completed integrity/provenance receipt; not rehashed by this audit",
+      "models": [
+        "L-PG"
+      ],
+      "note": "",
+      "path": "/weka/projects/jgray21/csu26/Genetics/resources/head_compat_ram_20261105/packed_fp32_v1/esm2_t36_3B_UR50D/model-0024.safetensors",
+      "role": "FP32 PEGASUS encoder shard: esm2_t36_3B_UR50D",
+      "stat_device": 4183951860,
+      "stat_inode": 10604068840495251480
+    },
+    {
+      "bytes": 209819208,
+      "declared_sha256": "d8567116dba0ebde910336b88db4718ef72c50fc2aff5fdadf84cc0d70f70c17",
+      "hash_source": "Existing completed integrity/provenance receipt; not rehashed by this audit",
+      "models": [
+        "L-PG"
+      ],
+      "note": "",
+      "path": "/weka/projects/jgray21/csu26/Genetics/resources/head_compat_ram_20261105/packed_fp32_v1/esm2_t36_3B_UR50D/model-0025.safetensors",
+      "role": "FP32 PEGASUS encoder shard: esm2_t36_3B_UR50D",
+      "stat_device": 4183951860,
+      "stat_inode": 14379752910162231320
+    },
+    {
+      "bytes": 209809176,
+      "declared_sha256": "93cf48def12f59e43c6b241f52324f5717b2cc9b735ae2ca1e0d079fbea44d7d",
+      "hash_source": "Existing completed integrity/provenance receipt; not rehashed by this audit",
+      "models": [
+        "L-PG"
+      ],
+      "note": "",
+      "path": "/weka/projects/jgray21/csu26/Genetics/resources/head_compat_ram_20261105/packed_fp32_v1/esm2_t36_3B_UR50D/model-0026.safetensors",
+      "role": "FP32 PEGASUS encoder shard: esm2_t36_3B_UR50D",
+      "stat_device": 4183951860,
+      "stat_inode": 2980307072547553304
+    },
+    {
+      "bytes": 262237288,
+      "declared_sha256": "8ce03127172a46381ea05e30b5da2e2ec49bc6712b88981a16d11638f1d0b2e9",
+      "hash_source": "Existing completed integrity/provenance receipt; not rehashed by this audit",
+      "models": [
+        "L-PG"
+      ],
+      "note": "",
+      "path": "/weka/projects/jgray21/csu26/Genetics/resources/head_compat_ram_20261105/packed_fp32_v1/esm2_t36_3B_UR50D/model-0027.safetensors",
+      "role": "FP32 PEGASUS encoder shard: esm2_t36_3B_UR50D",
+      "stat_device": 4183951860,
+      "stat_inode": 6827325273524076568
+    },
+    {
+      "bytes": 262258216,
+      "declared_sha256": "1582816f3daba78c8bf4fc35317da41a967423b0263ef8d2a64f5058ab929b74",
+      "hash_source": "Existing completed integrity/provenance receipt; not rehashed by this audit",
+      "models": [
+        "L-PG"
+      ],
+      "note": "",
+      "path": "/weka/projects/jgray21/csu26/Genetics/resources/head_compat_ram_20261105/packed_fp32_v1/esm2_t36_3B_UR50D/model-0028.safetensors",
+      "role": "FP32 PEGASUS encoder shard: esm2_t36_3B_UR50D",
+      "stat_device": 4183951860,
+      "stat_inode": 5852365829768151064
+    },
+    {
+      "bytes": 209819208,
+      "declared_sha256": "40f2ce070b9c9fea25692feb61db41391f9ea71424bd574542d63a0f7e43db7d",
+      "hash_source": "Existing completed integrity/provenance receipt; not rehashed by this audit",
+      "models": [
+        "L-PG"
+      ],
+      "note": "",
+      "path": "/weka/projects/jgray21/csu26/Genetics/resources/head_compat_ram_20261105/packed_fp32_v1/esm2_t36_3B_UR50D/model-0029.safetensors",
+      "role": "FP32 PEGASUS encoder shard: esm2_t36_3B_UR50D",
+      "stat_device": 4183951860,
+      "stat_inode": 8905927098745749528
+    },
+    {
+      "bytes": 209809176,
+      "declared_sha256": "99efd08a54086b0de9846e698e2f72d4f6b528b3de44919ac348b2bd29ead423",
+      "hash_source": "Existing completed integrity/provenance receipt; not rehashed by this audit",
+      "models": [
+        "L-PG"
+      ],
+      "note": "",
+      "path": "/weka/projects/jgray21/csu26/Genetics/resources/head_compat_ram_20261105/packed_fp32_v1/esm2_t36_3B_UR50D/model-0030.safetensors",
+      "role": "FP32 PEGASUS encoder shard: esm2_t36_3B_UR50D",
+      "stat_device": 4183951860,
+      "stat_inode": 7982918848260800536
+    },
+    {
+      "bytes": 262237288,
+      "declared_sha256": "845cf4fbf7202327a7fbf7d2de02955e17f13d58c7675ea447e52171c5a90cfd",
+      "hash_source": "Existing completed integrity/provenance receipt; not rehashed by this audit",
+      "models": [
+        "L-PG"
+      ],
+      "note": "",
+      "path": "/weka/projects/jgray21/csu26/Genetics/resources/head_compat_ram_20261105/packed_fp32_v1/esm2_t36_3B_UR50D/model-0031.safetensors",
+      "role": "FP32 PEGASUS encoder shard: esm2_t36_3B_UR50D",
+      "stat_device": 4183951860,
+      "stat_inode": 3853877874120654872
+    },
+    {
+      "bytes": 262258216,
+      "declared_sha256": "ce6f962290feed22cd6088df963aa7f4962f3994b2be636326105e60b775747e",
+      "hash_source": "Existing completed integrity/provenance receipt; not rehashed by this audit",
+      "models": [
+        "L-PG"
+      ],
+      "note": "",
+      "path": "/weka/projects/jgray21/csu26/Genetics/resources/head_compat_ram_20261105/packed_fp32_v1/esm2_t36_3B_UR50D/model-0032.safetensors",
+      "role": "FP32 PEGASUS encoder shard: esm2_t36_3B_UR50D",
+      "stat_device": 4183951860,
+      "stat_inode": 298210753158905880
+    },
+    {
+      "bytes": 209819208,
+      "declared_sha256": "a0118241ba78d046c62d689c14953c774e1c94ce9463ce7ee0d4dc1d26b2428a",
+      "hash_source": "Existing completed integrity/provenance receipt; not rehashed by this audit",
+      "models": [
+        "L-PG"
+      ],
+      "note": "",
+      "path": "/weka/projects/jgray21/csu26/Genetics/resources/head_compat_ram_20261105/packed_fp32_v1/esm2_t36_3B_UR50D/model-0033.safetensors",
+      "role": "FP32 PEGASUS encoder shard: esm2_t36_3B_UR50D",
+      "stat_device": 4183951860,
+      "stat_inode": 1846215274530013208
+    },
+    {
+      "bytes": 209809176,
+      "declared_sha256": "6c7cff0f6cf2d220d98908e173d5ea2ba45825210a99d2d9d6d8b89fe087a71f",
+      "hash_source": "Existing completed integrity/provenance receipt; not rehashed by this audit",
+      "models": [
+        "L-PG"
+      ],
+      "note": "",
+      "path": "/weka/projects/jgray21/csu26/Genetics/resources/head_compat_ram_20261105/packed_fp32_v1/esm2_t36_3B_UR50D/model-0034.safetensors",
+      "role": "FP32 PEGASUS encoder shard: esm2_t36_3B_UR50D",
+      "stat_device": 4183951860,
+      "stat_inode": 8208817207873437720
+    },
+    {
+      "bytes": 262237288,
+      "declared_sha256": "b0b7bdfeb91023eaf7638c0879d32311b34883a4cf0d50d852c987f48cae4e3f",
+      "hash_source": "Existing completed integrity/provenance receipt; not rehashed by this audit",
+      "models": [
+        "L-PG"
+      ],
+      "note": "",
+      "path": "/weka/projects/jgray21/csu26/Genetics/resources/head_compat_ram_20261105/packed_fp32_v1/esm2_t36_3B_UR50D/model-0035.safetensors",
+      "role": "FP32 PEGASUS encoder shard: esm2_t36_3B_UR50D",
+      "stat_device": 4183951860,
+      "stat_inode": 18037944781732446232
+    },
+    {
+      "bytes": 262258216,
+      "declared_sha256": "4d58bf8e23d0d06adcce5b6d389b40a97632719d97be87d54acc3b6d1fcaf3ea",
+      "hash_source": "Existing completed integrity/provenance receipt; not rehashed by this audit",
+      "models": [
+        "L-PG"
+      ],
+      "note": "",
+      "path": "/weka/projects/jgray21/csu26/Genetics/resources/head_compat_ram_20261105/packed_fp32_v1/esm2_t36_3B_UR50D/model-0036.safetensors",
+      "role": "FP32 PEGASUS encoder shard: esm2_t36_3B_UR50D",
+      "stat_device": 4183951860,
+      "stat_inode": 3680984228216569880
+    },
+    {
+      "bytes": 209819208,
+      "declared_sha256": "39edccc275bd68c19482d739f7bbf88e89bce1981b1f3018c53aeecf0e76a647",
+      "hash_source": "Existing completed integrity/provenance receipt; not rehashed by this audit",
+      "models": [
+        "L-PG"
+      ],
+      "note": "",
+      "path": "/weka/projects/jgray21/csu26/Genetics/resources/head_compat_ram_20261105/packed_fp32_v1/esm2_t36_3B_UR50D/model-0037.safetensors",
+      "role": "FP32 PEGASUS encoder shard: esm2_t36_3B_UR50D",
+      "stat_device": 4183951860,
+      "stat_inode": 16702945369780453400
+    },
+    {
+      "bytes": 209809176,
+      "declared_sha256": "308f7af1602eade781a090e755f3fe663f2f8052df9f5e1ff1937991ae2f26d7",
+      "hash_source": "Existing completed integrity/provenance receipt; not rehashed by this audit",
+      "models": [
+        "L-PG"
+      ],
+      "note": "",
+      "path": "/weka/projects/jgray21/csu26/Genetics/resources/head_compat_ram_20261105/packed_fp32_v1/esm2_t36_3B_UR50D/model-0038.safetensors",
+      "role": "FP32 PEGASUS encoder shard: esm2_t36_3B_UR50D",
+      "stat_device": 4183951860,
+      "stat_inode": 4277824221103325208
+    },
+    {
+      "bytes": 262237288,
+      "declared_sha256": "5b7018e0a58a46c04b6dc74b2ab9d7c37a0201fcae3467e799d99094daa19843",
+      "hash_source": "Existing completed integrity/provenance receipt; not rehashed by this audit",
+      "models": [
+        "L-PG"
+      ],
+      "note": "",
+      "path": "/weka/projects/jgray21/csu26/Genetics/resources/head_compat_ram_20261105/packed_fp32_v1/esm2_t36_3B_UR50D/model-0039.safetensors",
+      "role": "FP32 PEGASUS encoder shard: esm2_t36_3B_UR50D",
+      "stat_device": 4183951860,
+      "stat_inode": 1047938776436310040
+    },
+    {
+      "bytes": 262258216,
+      "declared_sha256": "f63532be8334ce0a2a15c87f83aea8b20d7aafe4bdfec53b16cc84a0615e5a06",
+      "hash_source": "Existing completed integrity/provenance receipt; not rehashed by this audit",
+      "models": [
+        "L-PG"
+      ],
+      "note": "",
+      "path": "/weka/projects/jgray21/csu26/Genetics/resources/head_compat_ram_20261105/packed_fp32_v1/esm2_t36_3B_UR50D/model-0040.safetensors",
+      "role": "FP32 PEGASUS encoder shard: esm2_t36_3B_UR50D",
+      "stat_device": 4183951860,
+      "stat_inode": 8257752473667895320
+    },
+    {
+      "bytes": 209819208,
+      "declared_sha256": "8192788def229ec971bc97ba009f177065df8a549360224bcda82fac023dd98f",
+      "hash_source": "Existing completed integrity/provenance receipt; not rehashed by this audit",
+      "models": [
+        "L-PG"
+      ],
+      "note": "",
+      "path": "/weka/projects/jgray21/csu26/Genetics/resources/head_compat_ram_20261105/packed_fp32_v1/esm2_t36_3B_UR50D/model-0041.safetensors",
+      "role": "FP32 PEGASUS encoder shard: esm2_t36_3B_UR50D",
+      "stat_device": 4183951860,
+      "stat_inode": 7856374141451960344
+    },
+    {
+      "bytes": 209809176,
+      "declared_sha256": "bbd6affdeb65621c0b01cf942b4ba28be2f327b06d9b5f53d78b0a2d53419855",
+      "hash_source": "Existing completed integrity/provenance receipt; not rehashed by this audit",
+      "models": [
+        "L-PG"
+      ],
+      "note": "",
+      "path": "/weka/projects/jgray21/csu26/Genetics/resources/head_compat_ram_20261105/packed_fp32_v1/esm2_t36_3B_UR50D/model-0042.safetensors",
+      "role": "FP32 PEGASUS encoder shard: esm2_t36_3B_UR50D",
+      "stat_device": 4183951860,
+      "stat_inode": 2840843820932399128
+    },
+    {
+      "bytes": 262237288,
+      "declared_sha256": "c79e29f41c98cec384208b77516075feb62b7e9dace6894edfbf42c46af8ee00",
+      "hash_source": "Existing completed integrity/provenance receipt; not rehashed by this audit",
+      "models": [
+        "L-PG"
+      ],
+      "note": "",
+      "path": "/weka/projects/jgray21/csu26/Genetics/resources/head_compat_ram_20261105/packed_fp32_v1/esm2_t36_3B_UR50D/model-0043.safetensors",
+      "role": "FP32 PEGASUS encoder shard: esm2_t36_3B_UR50D",
+      "stat_device": 4183951860,
+      "stat_inode": 16182456302039269400
+    },
+    {
+      "bytes": 262258216,
+      "declared_sha256": "bc1bbeb294febbbdb7c725a281294e0dcc891bedbe69f8d6d62ced608e5add4d",
+      "hash_source": "Existing completed integrity/provenance receipt; not rehashed by this audit",
+      "models": [
+        "L-PG"
+      ],
+      "note": "",
+      "path": "/weka/projects/jgray21/csu26/Genetics/resources/head_compat_ram_20261105/packed_fp32_v1/esm2_t36_3B_UR50D/model-0044.safetensors",
+      "role": "FP32 PEGASUS encoder shard: esm2_t36_3B_UR50D",
+      "stat_device": 4183951860,
+      "stat_inode": 129882888966176792
+    },
+    {
+      "bytes": 209819208,
+      "declared_sha256": "603a09d9af1052cee199dfd5ba98d0b203556e9183dccaf275278aff1c4b0cf2",
+      "hash_source": "Existing completed integrity/provenance receipt; not rehashed by this audit",
+      "models": [
+        "L-PG"
+      ],
+      "note": "",
+      "path": "/weka/projects/jgray21/csu26/Genetics/resources/head_compat_ram_20261105/packed_fp32_v1/esm2_t36_3B_UR50D/model-0045.safetensors",
+      "role": "FP32 PEGASUS encoder shard: esm2_t36_3B_UR50D",
+      "stat_device": 4183951860,
+      "stat_inode": 1717300058259849240
+    },
+    {
+      "bytes": 209809176,
+      "declared_sha256": "c22c0ec46106a38637ae1bc3925cef70df533885ec0cc2de3e6272e79d2a7c0f",
+      "hash_source": "Existing completed integrity/provenance receipt; not rehashed by this audit",
+      "models": [
+        "L-PG"
+      ],
+      "note": "",
+      "path": "/weka/projects/jgray21/csu26/Genetics/resources/head_compat_ram_20261105/packed_fp32_v1/esm2_t36_3B_UR50D/model-0046.safetensors",
+      "role": "FP32 PEGASUS encoder shard: esm2_t36_3B_UR50D",
+      "stat_device": 4183951860,
+      "stat_inode": 12598442199165763608
+    },
+    {
+      "bytes": 262237288,
+      "declared_sha256": "8f1ed1d05894e0b1bbbe7f8a3f9a5f3df32f5d7dddbe6c3505839d734c10eb92",
+      "hash_source": "Existing completed integrity/provenance receipt; not rehashed by this audit",
+      "models": [
+        "L-PG"
+      ],
+      "note": "",
+      "path": "/weka/projects/jgray21/csu26/Genetics/resources/head_compat_ram_20261105/packed_fp32_v1/esm2_t36_3B_UR50D/model-0047.safetensors",
+      "role": "FP32 PEGASUS encoder shard: esm2_t36_3B_UR50D",
+      "stat_device": 4183951860,
+      "stat_inode": 6896675925146271768
+    },
+    {
+      "bytes": 262285024,
+      "declared_sha256": "4578fe904b5f52f5307339ef7120c41ebf433f5d5803aa87e3686ed398e16421",
+      "hash_source": "Existing completed integrity/provenance receipt; not rehashed by this audit",
+      "models": [
+        "L-PG"
+      ],
+      "note": "",
+      "path": "/weka/projects/jgray21/csu26/Genetics/resources/head_compat_ram_20261105/packed_fp32_v1/esm2_t36_3B_UR50D/model-0048.safetensors",
+      "role": "FP32 PEGASUS encoder shard: esm2_t36_3B_UR50D",
+      "stat_device": 4183951860,
+      "stat_inode": 7325645923092267032
+    },
+    {
+      "bytes": 26245616,
+      "declared_sha256": "dd1e85f8539544816e31e4d7da4695713e997931bb4959bf630966bb6f273351",
+      "hash_source": "Existing completed integrity/provenance receipt; not rehashed by this audit",
+      "models": [
+        "L-PG"
+      ],
+      "note": "",
+      "path": "/weka/projects/jgray21/csu26/Genetics/resources/head_compat_ram_20261105/packed_fp32_v1/esm2_t36_3B_UR50D/model-0049.safetensors",
+      "role": "FP32 PEGASUS encoder shard: esm2_t36_3B_UR50D",
+      "stat_device": 4183951860,
+      "stat_inode": 7281119635912196120
+    },
+    {
+      "bytes": 116803,
+      "declared_sha256": "5ce7eb5402dc433064367fef3f7fa4e4e38174deee77f78b074d6f41ae682cbe",
+      "hash_source": "Existing completed integrity/provenance receipt; not rehashed by this audit",
+      "models": [
+        "L-PG"
+      ],
+      "note": "",
+      "path": "/weka/projects/jgray21/csu26/Genetics/resources/head_compat_ram_20261105/packed_fp32_v1/prot_t5_xl_uniref50/manifest.json",
+      "role": "FP32 PEGASUS encoder pack manifest",
+      "stat_device": 4183951860,
+      "stat_inode": 10573019443557564440
+    },
+    {
+      "bytes": 252196496,
+      "declared_sha256": "061569b8d41511855c3c2aff331cf6f9a22d7c9c7672b00a559c988070612502",
+      "hash_source": "Existing completed integrity/provenance receipt; not rehashed by this audit",
+      "models": [
+        "L-PG"
+      ],
+      "note": "",
+      "path": "/weka/projects/jgray21/csu26/Genetics/resources/head_compat_ram_20261105/packed_fp32_v1/prot_t5_xl_uniref50/model-0001.safetensors",
+      "role": "FP32 PEGASUS encoder shard: prot_t5_xl_uniref50",
+      "stat_device": 4183951860,
+      "stat_inode": 31478045849092120
+    },
+    {
+      "bytes": 218117424,
+      "declared_sha256": "b77d320d4683d2909fdafa4d883bbf17af4f41e7debf0e0d13a5b1199f35932f",
+      "hash_source": "Existing completed integrity/provenance receipt; not rehashed by this audit",
+      "models": [
+        "L-PG"
+      ],
+      "note": "",
+      "path": "/weka/projects/jgray21/csu26/Genetics/resources/head_compat_ram_20261105/packed_fp32_v1/prot_t5_xl_uniref50/model-0002.safetensors",
+      "role": "FP32 PEGASUS encoder shard: prot_t5_xl_uniref50",
+      "stat_device": 4183951860,
+      "stat_inode": 6051009461354037272
+    },
+    {
+      "bytes": 201335880,
+      "declared_sha256": "74cc23f9d36aaf9ffea69f4d012a8255b2db166b639df0dd5d980d1d73bd3a0e",
+      "hash_source": "Existing completed integrity/provenance receipt; not rehashed by this audit",
+      "models": [
+        "L-PG"
+      ],
+      "note": "",
+      "path": "/weka/projects/jgray21/csu26/Genetics/resources/head_compat_ram_20261105/packed_fp32_v1/prot_t5_xl_uniref50/model-0003.safetensors",
+      "role": "FP32 PEGASUS encoder shard: prot_t5_xl_uniref50",
+      "stat_device": 4183951860,
+      "stat_inode": 14332431698064703512
+    },
+    {
+      "bytes": 201335880,
+      "declared_sha256": "df10db57027ba7e232ecc68be568cdda503bfdc0367054f7fda7dae3edbe7ced",
+      "hash_source": "Existing completed integrity/provenance receipt; not rehashed by this audit",
+      "models": [
+        "L-PG"
+      ],
+      "note": "",
+      "path": "/weka/projects/jgray21/csu26/Genetics/resources/head_compat_ram_20261105/packed_fp32_v1/prot_t5_xl_uniref50/model-0004.safetensors",
+      "role": "FP32 PEGASUS encoder shard: prot_t5_xl_uniref50",
+      "stat_device": 4183951860,
+      "stat_inode": 2385738378662248472
+    },
+    {
+      "bytes": 201335880,
+      "declared_sha256": "0a8e2bfe5e53064c9043341f87d68c9aced6623b7e1e9b4fd1f44ab2effab2ad",
+      "hash_source": "Existing completed integrity/provenance receipt; not rehashed by this audit",
+      "models": [
+        "L-PG"
+      ],
+      "note": "",
+      "path": "/weka/projects/jgray21/csu26/Genetics/resources/head_compat_ram_20261105/packed_fp32_v1/prot_t5_xl_uniref50/model-0005.safetensors",
+      "role": "FP32 PEGASUS encoder shard: prot_t5_xl_uniref50",
+      "stat_device": 4183951860,
+      "stat_inode": 8526450716734652440
+    },
+    {
+      "bytes": 201335880,
+      "declared_sha256": "90fe7bfd8c7a1773dff6ec33f1da6aae8ec933ab86454402a90d64ee044d41bd",
+      "hash_source": "Existing completed integrity/provenance receipt; not rehashed by this audit",
+      "models": [
+        "L-PG"
+      ],
+      "note": "",
+      "path": "/weka/projects/jgray21/csu26/Genetics/resources/head_compat_ram_20261105/packed_fp32_v1/prot_t5_xl_uniref50/model-0006.safetensors",
+      "role": "FP32 PEGASUS encoder shard: prot_t5_xl_uniref50",
+      "stat_device": 4183951860,
+      "stat_inode": 6699983310264008728
+    },
+    {
+      "bytes": 201335880,
+      "declared_sha256": "92219b1399ce8e302d7da75a011d60d9126b617dbca24f863b8302d905e7119e",
+      "hash_source": "Existing completed integrity/provenance receipt; not rehashed by this audit",
+      "models": [
+        "L-PG"
+      ],
+      "note": "",
+      "path": "/weka/projects/jgray21/csu26/Genetics/resources/head_compat_ram_20261105/packed_fp32_v1/prot_t5_xl_uniref50/model-0007.safetensors",
+      "role": "FP32 PEGASUS encoder shard: prot_t5_xl_uniref50",
+      "stat_device": 4183951860,
+      "stat_inode": 7506405039121235992
+    },
+    {
+      "bytes": 201335880,
+      "declared_sha256": "a90bd5386df4e55fd0da24588202ccc892bc7ca771d91ba20c69e50a7089a173",
+      "hash_source": "Existing completed integrity/provenance receipt; not rehashed by this audit",
+      "models": [
+        "L-PG"
+      ],
+      "note": "",
+      "path": "/weka/projects/jgray21/csu26/Genetics/resources/head_compat_ram_20261105/packed_fp32_v1/prot_t5_xl_uniref50/model-0008.safetensors",
+      "role": "FP32 PEGASUS encoder shard: prot_t5_xl_uniref50",
+      "stat_device": 4183951860,
+      "stat_inode": 969842733301432344
+    },
+    {
+      "bytes": 201335880,
+      "declared_sha256": "5382f98310d333d1cab73292981860e2fab83d2454eb301b8516c9b82e3f967a",
+      "hash_source": "Existing completed integrity/provenance receipt; not rehashed by this audit",
+      "models": [
+        "L-PG"
+      ],
+      "note": "",
+      "path": "/weka/projects/jgray21/csu26/Genetics/resources/head_compat_ram_20261105/packed_fp32_v1/prot_t5_xl_uniref50/model-0009.safetensors",
+      "role": "FP32 PEGASUS encoder shard: prot_t5_xl_uniref50",
+      "stat_device": 4183951860,
+      "stat_inode": 6374325616712613912
+    },
+    {
+      "bytes": 201335872,
+      "declared_sha256": "c70d1b2518d19b92788d3c0c5312b47564cb57f75512eabeee57118c754261d4",
+      "hash_source": "Existing completed integrity/provenance receipt; not rehashed by this audit",
+      "models": [
+        "L-PG"
+      ],
+      "note": "",
+      "path": "/weka/projects/jgray21/csu26/Genetics/resources/head_compat_ram_20261105/packed_fp32_v1/prot_t5_xl_uniref50/model-0010.safetensors",
+      "role": "FP32 PEGASUS encoder shard: prot_t5_xl_uniref50",
+      "stat_device": 4183951860,
+      "stat_inode": 2382817602036760600
+    },
+    {
+      "bytes": 201335888,
+      "declared_sha256": "f38bd65083b064ace8056d1f2b8eda487b17f2f1e963a9fcf2b5d1192b313cbb",
+      "hash_source": "Existing completed integrity/provenance receipt; not rehashed by this audit",
+      "models": [
+        "L-PG"
+      ],
+      "note": "",
+      "path": "/weka/projects/jgray21/csu26/Genetics/resources/head_compat_ram_20261105/packed_fp32_v1/prot_t5_xl_uniref50/model-0011.safetensors",
+      "role": "FP32 PEGASUS encoder shard: prot_t5_xl_uniref50",
+      "stat_device": 4183951860,
+      "stat_inode": 13749581393502339096
+    },
+    {
+      "bytes": 201335888,
+      "declared_sha256": "6c76307a0d9862e4fc765bb2657428980051010fbaa038e4ac84643c43fda315",
+      "hash_source": "Existing completed integrity/provenance receipt; not rehashed by this audit",
+      "models": [
+        "L-PG"
+      ],
+      "note": "",
+      "path": "/weka/projects/jgray21/csu26/Genetics/resources/head_compat_ram_20261105/packed_fp32_v1/prot_t5_xl_uniref50/model-0012.safetensors",
+      "role": "FP32 PEGASUS encoder shard: prot_t5_xl_uniref50",
+      "stat_device": 4183951860,
+      "stat_inode": 7817304694058057752
+    },
+    {
+      "bytes": 201335888,
+      "declared_sha256": "6722f1ff137d1f19f54b3a5a3b03f12d8fee880e11773de766355487262b4adb",
+      "hash_source": "Existing completed integrity/provenance receipt; not rehashed by this audit",
+      "models": [
+        "L-PG"
+      ],
+      "note": "",
+      "path": "/weka/projects/jgray21/csu26/Genetics/resources/head_compat_ram_20261105/packed_fp32_v1/prot_t5_xl_uniref50/model-0013.safetensors",
+      "role": "FP32 PEGASUS encoder shard: prot_t5_xl_uniref50",
+      "stat_device": 4183951860,
+      "stat_inode": 4756549667420504088
+    },
+    {
+      "bytes": 201335888,
+      "declared_sha256": "0fb3cd30ab077ca642aebf889709dfcdf950f23dd61e2250a8a7fb8735c04f4d",
+      "hash_source": "Existing completed integrity/provenance receipt; not rehashed by this audit",
+      "models": [
+        "L-PG"
+      ],
+      "note": "",
+      "path": "/weka/projects/jgray21/csu26/Genetics/resources/head_compat_ram_20261105/packed_fp32_v1/prot_t5_xl_uniref50/model-0014.safetensors",
+      "role": "FP32 PEGASUS encoder shard: prot_t5_xl_uniref50",
+      "stat_device": 4183951860,
+      "stat_inode": 2153964969244360728
+    },
+    {
+      "bytes": 201335888,
+      "declared_sha256": "45562cdd73639037b61b41fea76ea7f22118bb88f6f94e17fa242f6ae552210a",
+      "hash_source": "Existing completed integrity/provenance receipt; not rehashed by this audit",
+      "models": [
+        "L-PG"
+      ],
+      "note": "",
+      "path": "/weka/projects/jgray21/csu26/Genetics/resources/head_compat_ram_20261105/packed_fp32_v1/prot_t5_xl_uniref50/model-0015.safetensors",
+      "role": "FP32 PEGASUS encoder shard: prot_t5_xl_uniref50",
+      "stat_device": 4183951860,
+      "stat_inode": 663001712687317016
+    },
+    {
+      "bytes": 201335888,
+      "declared_sha256": "776c311bf1bb38582b89c44b5c9c63eaf008c6a18e28c7c6b13caacd9c1b5a78",
+      "hash_source": "Existing completed integrity/provenance receipt; not rehashed by this audit",
+      "models": [
+        "L-PG"
+      ],
+      "note": "",
+      "path": "/weka/projects/jgray21/csu26/Genetics/resources/head_compat_ram_20261105/packed_fp32_v1/prot_t5_xl_uniref50/model-0016.safetensors",
+      "role": "FP32 PEGASUS encoder shard: prot_t5_xl_uniref50",
+      "stat_device": 4183951860,
+      "stat_inode": 16765624702360813592
+    },
+    {
+      "bytes": 201335888,
+      "declared_sha256": "e5568122286d1b4a06f931af4a4b2e9fb6e49b4b3f122302f38208d7ba3c30bf",
+      "hash_source": "Existing completed integrity/provenance receipt; not rehashed by this audit",
+      "models": [
+        "L-PG"
+      ],
+      "note": "",
+      "path": "/weka/projects/jgray21/csu26/Genetics/resources/head_compat_ram_20261105/packed_fp32_v1/prot_t5_xl_uniref50/model-0017.safetensors",
+      "role": "FP32 PEGASUS encoder shard: prot_t5_xl_uniref50",
+      "stat_device": 4183951860,
+      "stat_inode": 11694243002774978584
+    },
+    {
+      "bytes": 201335888,
+      "declared_sha256": "6c05f7feeb951d9d6fe773be2e5d714397a55538d98b458db2d24299932a1653",
+      "hash_source": "Existing completed integrity/provenance receipt; not rehashed by this audit",
+      "models": [
+        "L-PG"
+      ],
+      "note": "",
+      "path": "/weka/projects/jgray21/csu26/Genetics/resources/head_compat_ram_20261105/packed_fp32_v1/prot_t5_xl_uniref50/model-0018.safetensors",
+      "role": "FP32 PEGASUS encoder shard: prot_t5_xl_uniref50",
+      "stat_device": 4183951860,
+      "stat_inode": 11774757046830891032
+    },
+    {
+      "bytes": 201335888,
+      "declared_sha256": "0ffce489e6cbdc7b0aba567a90b03a7a09e78f55afefb266bfaa1112b7e04ceb",
+      "hash_source": "Existing completed integrity/provenance receipt; not rehashed by this audit",
+      "models": [
+        "L-PG"
+      ],
+      "note": "",
+      "path": "/weka/projects/jgray21/csu26/Genetics/resources/head_compat_ram_20261105/packed_fp32_v1/prot_t5_xl_uniref50/model-0019.safetensors",
+      "role": "FP32 PEGASUS encoder shard: prot_t5_xl_uniref50",
+      "stat_device": 4183951860,
+      "stat_inode": 18052020678082625560
+    },
+    {
+      "bytes": 201335888,
+      "declared_sha256": "74e8de745307c264cb37195c18e7f8f1d7d9cedc16d1d8f6a69b76baffa738c2",
+      "hash_source": "Existing completed integrity/provenance receipt; not rehashed by this audit",
+      "models": [
+        "L-PG"
+      ],
+      "note": "",
+      "path": "/weka/projects/jgray21/csu26/Genetics/resources/head_compat_ram_20261105/packed_fp32_v1/prot_t5_xl_uniref50/model-0020.safetensors",
+      "role": "FP32 PEGASUS encoder shard: prot_t5_xl_uniref50",
+      "stat_device": 4183951860,
+      "stat_inode": 9328728058984464408
+    },
+    {
+      "bytes": 201335888,
+      "declared_sha256": "da782c3792f98f46f51d7611189130dd88f909d07f51a2f05da984b312753509",
+      "hash_source": "Existing completed integrity/provenance receipt; not rehashed by this audit",
+      "models": [
+        "L-PG"
+      ],
+      "note": "",
+      "path": "/weka/projects/jgray21/csu26/Genetics/resources/head_compat_ram_20261105/packed_fp32_v1/prot_t5_xl_uniref50/model-0021.safetensors",
+      "role": "FP32 PEGASUS encoder shard: prot_t5_xl_uniref50",
+      "stat_device": 4183951860,
+      "stat_inode": 4650132084105543704
+    },
+    {
+      "bytes": 201335888,
+      "declared_sha256": "36fe860ad04993f2f6afa422629928b81d1081034db27f8e292fae70e2fc584b",
+      "hash_source": "Existing completed integrity/provenance receipt; not rehashed by this audit",
+      "models": [
+        "L-PG"
+      ],
+      "note": "",
+      "path": "/weka/projects/jgray21/csu26/Genetics/resources/head_compat_ram_20261105/packed_fp32_v1/prot_t5_xl_uniref50/model-0022.safetensors",
+      "role": "FP32 PEGASUS encoder shard: prot_t5_xl_uniref50",
+      "stat_device": 4183951860,
+      "stat_inode": 10549555575438376984
+    },
+    {
+      "bytes": 201335888,
+      "declared_sha256": "a0badd865b2ae7484c5fd0a6c9eb38416a503cd0792ab6241c66ae8fc212dcce",
+      "hash_source": "Existing completed integrity/provenance receipt; not rehashed by this audit",
+      "models": [
+        "L-PG"
+      ],
+      "note": "",
+      "path": "/weka/projects/jgray21/csu26/Genetics/resources/head_compat_ram_20261105/packed_fp32_v1/prot_t5_xl_uniref50/model-0023.safetensors",
+      "role": "FP32 PEGASUS encoder shard: prot_t5_xl_uniref50",
+      "stat_device": 4183951860,
+      "stat_inode": 14260687307347460120
+    },
+    {
+      "bytes": 134226520,
+      "declared_sha256": "225a5a0f57c105b4cb7b4b1cc1f9ac796fec4e910af6915b8797d59f8f6e29d4",
+      "hash_source": "Existing completed integrity/provenance receipt; not rehashed by this audit",
+      "models": [
+        "L-PG"
+      ],
+      "note": "",
+      "path": "/weka/projects/jgray21/csu26/Genetics/resources/head_compat_ram_20261105/packed_fp32_v1/prot_t5_xl_uniref50/model-0024.safetensors",
+      "role": "FP32 PEGASUS encoder shard: prot_t5_xl_uniref50",
+      "stat_device": 4183951860,
+      "stat_inode": 3506703150938914840
+    },
+    {
+      "bytes": 111,
+      "declared_sha256": "966735fc0575f2ff0d8309ec4f59c192cc557f18c78c0fae2bb58bb6dd399cde",
+      "hash_source": "Existing completed integrity/provenance receipt; not rehashed by this audit",
+      "models": [
+        "L-PG"
+      ],
+      "note": "",
+      "path": "/weka/projects/jgray21/csu26/Genetics/resources/weights/pegasus/hf/ankh_base/README.md",
+      "role": "PEGASUS tokenizer/config metadata",
+      "stat_device": 4183951860,
+      "stat_inode": 6568656322424602648
+    },
+    {
+      "bytes": 826,
+      "declared_sha256": "6cc1a8c7056b14591f7b23a7c01a64a3b62be7eab7a898aa306128926a84ce84",
+      "hash_source": "Existing completed integrity/provenance receipt; not rehashed by this audit",
+      "models": [
+        "L-PG"
+      ],
+      "note": "",
+      "path": "/weka/projects/jgray21/csu26/Genetics/resources/weights/pegasus/hf/ankh_base/config.json",
+      "role": "PEGASUS tokenizer/config metadata",
+      "stat_device": 4183951860,
+      "stat_inode": 11630129087849627672
+    },
+    {
+      "bytes": 2585,
+      "declared_sha256": "c8995d2f8037fe3a8cfdef30475365e1c314c417880b75abaf8296e3c05d42d6",
+      "hash_source": "Existing completed integrity/provenance receipt; not rehashed by this audit",
+      "models": [
+        "L-PG"
+      ],
+      "note": "",
+      "path": "/weka/projects/jgray21/csu26/Genetics/resources/weights/pegasus/hf/ankh_base/special_tokens_map.json",
+      "role": "PEGASUS tokenizer/config metadata",
+      "stat_device": 4183951860,
+      "stat_inode": 16097125860333453336
+    },
+    {
+      "bytes": 31153,
+      "declared_sha256": "b4533f607d9fd665f2d9d94b0cf71870a6fc2fc2ae7cbd516d0e43a9efb406fd",
+      "hash_source": "Existing completed integrity/provenance receipt; not rehashed by this audit",
+      "models": [
+        "L-PG"
+      ],
+      "note": "",
+      "path": "/weka/projects/jgray21/csu26/Genetics/resources/weights/pegasus/hf/ankh_base/tokenizer.json",
+      "role": "PEGASUS tokenizer/config metadata",
+      "stat_device": 4183951860,
+      "stat_inode": 2994269478434570264
+    },
+    {
+      "bytes": 2819,
+      "declared_sha256": "e51582e899d935a3e03cc0a99c0d7996a68bd6670dda6970ba60b7d9f022fa90",
+      "hash_source": "Existing completed integrity/provenance receipt; not rehashed by this audit",
+      "models": [
+        "L-PG"
+      ],
+      "note": "",
+      "path": "/weka/projects/jgray21/csu26/Genetics/resources/weights/pegasus/hf/ankh_base/tokenizer_config.json",
+      "role": "PEGASUS tokenizer/config metadata",
+      "stat_device": 4183951860,
+      "stat_inode": 7157086636749160472
+    },
+    {
+      "bytes": 111,
+      "declared_sha256": "966735fc0575f2ff0d8309ec4f59c192cc557f18c78c0fae2bb58bb6dd399cde",
+      "hash_source": "Existing completed integrity/provenance receipt; not rehashed by this audit",
+      "models": [
+        "L-PG"
+      ],
+      "note": "",
+      "path": "/weka/projects/jgray21/csu26/Genetics/resources/weights/pegasus/hf/ankh_large/README.md",
+      "role": "PEGASUS tokenizer/config metadata",
+      "stat_device": 4183951860,
+      "stat_inode": 5050405436371435544
+    },
+    {
+      "bytes": 849,
+      "declared_sha256": "360abb5f6cc715fa8af9b4786706a71fe34c3bee587f86cef49186dcba5e7e84",
+      "hash_source": "Existing completed integrity/provenance receipt; not rehashed by this audit",
+      "models": [
+        "L-PG"
+      ],
+      "note": "",
+      "path": "/weka/projects/jgray21/csu26/Genetics/resources/weights/pegasus/hf/ankh_large/config.json",
+      "role": "PEGASUS tokenizer/config metadata",
+      "stat_device": 4183951860,
+      "stat_inode": 3372249749877424152
+    },
+    {
+      "bytes": 2585,
+      "declared_sha256": "c8995d2f8037fe3a8cfdef30475365e1c314c417880b75abaf8296e3c05d42d6",
+      "hash_source": "Existing completed integrity/provenance receipt; not rehashed by this audit",
+      "models": [
+        "L-PG"
+      ],
+      "note": "",
+      "path": "/weka/projects/jgray21/csu26/Genetics/resources/weights/pegasus/hf/ankh_large/special_tokens_map.json",
+      "role": "PEGASUS tokenizer/config metadata",
+      "stat_device": 4183951860,
+      "stat_inode": 16674731149030916120
+    },
+    {
+      "bytes": 31153,
+      "declared_sha256": "b4533f607d9fd665f2d9d94b0cf71870a6fc2fc2ae7cbd516d0e43a9efb406fd",
+      "hash_source": "Existing completed integrity/provenance receipt; not rehashed by this audit",
+      "models": [
+        "L-PG"
+      ],
+      "note": "",
+      "path": "/weka/projects/jgray21/csu26/Genetics/resources/weights/pegasus/hf/ankh_large/tokenizer.json",
+      "role": "PEGASUS tokenizer/config metadata",
+      "stat_device": 4183951860,
+      "stat_inode": 16413229518999781400
+    },
+    {
+      "bytes": 2851,
+      "declared_sha256": "41fcf5b9ace40b2e614c8c12775f033cbbc696871504729c92e578cb21323025",
+      "hash_source": "Existing completed integrity/provenance receipt; not rehashed by this audit",
+      "models": [
+        "L-PG"
+      ],
+      "note": "",
+      "path": "/weka/projects/jgray21/csu26/Genetics/resources/weights/pegasus/hf/ankh_large/tokenizer_config.json",
+      "role": "PEGASUS tokenizer/config metadata",
+      "stat_device": 4183951860,
+      "stat_inode": 136837947565342744
+    },
+    {
+      "bytes": 7648,
+      "declared_sha256": "d12aa256233754050384dd196f84fa3509bc540e4ee180e8d230f1d59a7786c3",
+      "hash_source": "Existing completed integrity/provenance receipt; not rehashed by this audit",
+      "models": [
+        "L-PG"
+      ],
+      "note": "",
+      "path": "/weka/projects/jgray21/csu26/Genetics/resources/weights/pegasus/hf/prot_t5_xl_uniref50/README.md",
+      "role": "PEGASUS tokenizer/config metadata",
+      "stat_device": 4183951860,
+      "stat_inode": 1249963612765356056
+    },
+    {
+      "bytes": 546,
+      "declared_sha256": "899fe63bf0178fd23583eca238ade81d56a1779c344741f391c3902855c64b77",
+      "hash_source": "Existing completed integrity/provenance receipt; not rehashed by this audit",
+      "models": [
+        "L-PG"
+      ],
+      "note": "",
+      "path": "/weka/projects/jgray21/csu26/Genetics/resources/weights/pegasus/hf/prot_t5_xl_uniref50/config.json",
+      "role": "PEGASUS tokenizer/config metadata",
+      "stat_device": 4183951860,
+      "stat_inode": 6769825551581052952
+    },
+    {
+      "bytes": 1786,
+      "declared_sha256": "4720c0fddbe4c5991334f85ad7073d9bd0a294a8ba4641a2f8dab614ca825949",
+      "hash_source": "Existing completed integrity/provenance receipt; not rehashed by this audit",
+      "models": [
+        "L-PG"
+      ],
+      "note": "",
+      "path": "/weka/projects/jgray21/csu26/Genetics/resources/weights/pegasus/hf/prot_t5_xl_uniref50/special_tokens_map.json",
+      "role": "PEGASUS tokenizer/config metadata",
+      "stat_device": 4183951860,
+      "stat_inode": 6797473621943517208
+    },
+    {
+      "bytes": 237990,
+      "declared_sha256": "74da7b4afcde53faa570114b530c726135bdfcdb813dec3abfb27f9d44db7324",
+      "hash_source": "Existing completed integrity/provenance receipt; not rehashed by this audit",
+      "models": [
+        "L-PG"
+      ],
+      "note": "",
+      "path": "/weka/projects/jgray21/csu26/Genetics/resources/weights/pegasus/hf/prot_t5_xl_uniref50/spiece.model",
+      "role": "PEGASUS tokenizer/config metadata",
+      "stat_device": 4183951860,
+      "stat_inode": 8863881663207768088
+    },
+    {
+      "bytes": 24,
+      "declared_sha256": "a5064475340d80a560463f49921407d901eef3e89667a931eb81a186633eff4b",
+      "hash_source": "Existing completed integrity/provenance receipt; not rehashed by this audit",
+      "models": [
+        "L-PG"
+      ],
+      "note": "",
+      "path": "/weka/projects/jgray21/csu26/Genetics/resources/weights/pegasus/hf/prot_t5_xl_uniref50/tokenizer_config.json",
+      "role": "PEGASUS tokenizer/config metadata",
+      "stat_device": 4183951860,
+      "stat_inode": 15762887235527376920
+    },
+    {
+      "bytes": 17838459,
+      "declared_sha256": "d037910179bfa21c01e6f708a382d08fc45024a166874fde821a1ff4d3f1d456",
+      "hash_source": "Existing completed integrity/provenance receipt; not rehashed by this audit",
+      "models": [
+        "L-PG"
+      ],
+      "note": "",
+      "path": "/weka/projects/jgray21/csu26/Genetics/resources/weights/pegasus/pegasus/weights/RMSF/ankh_base_CV1.pth",
+      "role": "Released PEGASUS head: RMSF/ankh_base",
+      "stat_device": 4183951860,
+      "stat_inode": 14215916254762696728
+    },
+    {
+      "bytes": 35533227,
+      "declared_sha256": "8ff3ee21a64aec4f59acaea17e93446fc3bd8126f7ca720e36ae0b26b32e5064",
+      "hash_source": "Existing completed integrity/provenance receipt; not rehashed by this audit",
+      "models": [
+        "L-PG"
+      ],
+      "note": "",
+      "path": "/weka/projects/jgray21/csu26/Genetics/resources/weights/pegasus/pegasus/weights/RMSF/ankh_large_CV1.pth",
+      "role": "Released PEGASUS head: RMSF/ankh_large",
+      "stat_device": 4183951860,
+      "stat_inode": 343963014140198936
+    },
+    {
+      "bytes": 59126043,
+      "declared_sha256": "278bce5cdb908af3cf80ef69538effabb015399b6ff79dbbbe16777c8396a0b1",
+      "hash_source": "Existing completed integrity/provenance receipt; not rehashed by this audit",
+      "models": [
+        "L-PG"
+      ],
+      "note": "",
+      "path": "/weka/projects/jgray21/csu26/Genetics/resources/weights/pegasus/pegasus/weights/RMSF/esm2_t36_3B_UR50D_CV1.pth",
+      "role": "Released PEGASUS head: RMSF/esm2_t36_3B_UR50D",
+      "stat_device": 4183951860,
+      "stat_inode": 11606622766853324824
+    },
+    {
+      "bytes": 23734379,
+      "declared_sha256": "070293849c3ee14a3c13b9a94ddb2541c78db45c6c64d3e27bc59672f4f91904",
+      "hash_source": "Existing completed integrity/provenance receipt; not rehashed by this audit",
+      "models": [
+        "L-PG"
+      ],
+      "note": "",
+      "path": "/weka/projects/jgray21/csu26/Genetics/resources/weights/pegasus/pegasus/weights/RMSF/prot_t5_xl_uniref50_CV1.pth",
+      "role": "Released PEGASUS head: RMSF/prot_t5_xl_uniref50",
+      "stat_device": 4183951860,
+      "stat_inode": 16033714560520486936
+    },
+    {
+      "bytes": 26570882,
+      "declared_sha256": "3dcc22459603a6537da5da116ca04d1d97020ecc8d9707da792e376ceab7c254",
+      "hash_source": "Existing completed integrity/provenance receipt; not rehashed by this audit",
+      "models": [
+        "L-PG"
+      ],
+      "note": "",
+      "path": "/weka/projects/jgray21/csu26/Genetics/resources/weights/pegasus/pegasus/weights/PHI/ankh_base_CV1.pth",
+      "role": "Released PEGASUS head: PHI/ankh_base",
+      "stat_device": 4183951860,
+      "stat_inode": 13054899093957705752
+    },
+    {
+      "bytes": 106217119,
+      "declared_sha256": "274baca366f475c21d98234097715f5d8519678bd547dfd12b211e717a0cd693",
+      "hash_source": "Existing completed integrity/provenance receipt; not rehashed by this audit",
+      "models": [
+        "L-PG"
+      ],
+      "note": "",
+      "path": "/weka/projects/jgray21/csu26/Genetics/resources/weights/pegasus/pegasus/weights/PHI/ankh_large_CV1.pth",
+      "role": "Released PEGASUS head: PHI/ankh_large",
+      "stat_device": 4183951860,
+      "stat_inode": 14120993472507215896
+    },
+    {
+      "bytes": 294987336,
+      "declared_sha256": "cb72a864cc2e8638fdc9b71ccad9d1e9d999b0dac590a38bdfefc7d15c52c5ab",
+      "hash_source": "Existing completed integrity/provenance receipt; not rehashed by this audit",
+      "models": [
+        "L-PG"
+      ],
+      "note": "",
+      "path": "/weka/projects/jgray21/csu26/Genetics/resources/weights/pegasus/pegasus/weights/PHI/esm2_t36_3B_UR50D_CV1.pth",
+      "role": "Released PEGASUS head: PHI/esm2_t36_3B_UR50D",
+      "stat_device": 4183951860,
+      "stat_inode": 6899680274461360152
+    },
+    {
+      "bytes": 47220087,
+      "declared_sha256": "11c28e5f658676e42ddb1a2753cc7da35e1e7761f765dffabd2a3922163d1d3f",
+      "hash_source": "Existing completed integrity/provenance receipt; not rehashed by this audit",
+      "models": [
+        "L-PG"
+      ],
+      "note": "",
+      "path": "/weka/projects/jgray21/csu26/Genetics/resources/weights/pegasus/pegasus/weights/PHI/prot_t5_xl_uniref50_CV1.pth",
+      "role": "Released PEGASUS head: PHI/prot_t5_xl_uniref50",
+      "stat_device": 4183951860,
+      "stat_inode": 4466295494375112728
+    },
+    {
+      "bytes": 26570882,
+      "declared_sha256": "5829951463a81fd607bf9f08eb507d78c2d31bc6997b02ead4776bedfbe58e1c",
+      "hash_source": "Existing completed integrity/provenance receipt; not rehashed by this audit",
+      "models": [
+        "L-PG"
+      ],
+      "note": "",
+      "path": "/weka/projects/jgray21/csu26/Genetics/resources/weights/pegasus/pegasus/weights/PSI/ankh_base_CV1.pth",
+      "role": "Released PEGASUS head: PSI/ankh_base",
+      "stat_device": 4183951860,
+      "stat_inode": 11008952891128938520
+    },
+    {
+      "bytes": 106217119,
+      "declared_sha256": "7ee0bb0e9cf81ed0296c23d0da3fae3723441db0914e13b52031d4aeea0977e5",
+      "hash_source": "Existing completed integrity/provenance receipt; not rehashed by this audit",
+      "models": [
+        "L-PG"
+      ],
+      "note": "",
+      "path": "/weka/projects/jgray21/csu26/Genetics/resources/weights/pegasus/pegasus/weights/PSI/ankh_large_CV1.pth",
+      "role": "Released PEGASUS head: PSI/ankh_large",
+      "stat_device": 4183951860,
+      "stat_inode": 15897490056903065624
+    },
+    {
+      "bytes": 294987336,
+      "declared_sha256": "0bf1037cebb3f9af7ead9c31debe64148d0972977eefa71ab6a55a14b09035a5",
+      "hash_source": "Existing completed integrity/provenance receipt; not rehashed by this audit",
+      "models": [
+        "L-PG"
+      ],
+      "note": "",
+      "path": "/weka/projects/jgray21/csu26/Genetics/resources/weights/pegasus/pegasus/weights/PSI/esm2_t36_3B_UR50D_CV1.pth",
+      "role": "Released PEGASUS head: PSI/esm2_t36_3B_UR50D",
+      "stat_device": 4183951860,
+      "stat_inode": 14548271384102895640
+    },
+    {
+      "bytes": 47220087,
+      "declared_sha256": "82d089cf7594ca03e67da7901c995df47428593f22bf7e2f450940248a054925",
+      "hash_source": "Existing completed integrity/provenance receipt; not rehashed by this audit",
+      "models": [
+        "L-PG"
+      ],
+      "note": "",
+      "path": "/weka/projects/jgray21/csu26/Genetics/resources/weights/pegasus/pegasus/weights/PSI/prot_t5_xl_uniref50_CV1.pth",
+      "role": "Released PEGASUS head: PSI/prot_t5_xl_uniref50",
+      "stat_device": 4183951860,
+      "stat_inode": 6975719328832815128
+    },
+    {
+      "bytes": 17838459,
+      "declared_sha256": "6152a35506ff0358102307fc559418a46d58746fd6bf39cf101ee831da2c8ca9",
+      "hash_source": "Existing completed integrity/provenance receipt; not rehashed by this audit",
+      "models": [
+        "L-PG"
+      ],
+      "note": "",
+      "path": "/weka/projects/jgray21/csu26/Genetics/resources/weights/pegasus/pegasus/weights/LDDT/ankh_base_CV1.pth",
+      "role": "Released PEGASUS head: LDDT/ankh_base",
+      "stat_device": 4183951860,
+      "stat_inode": 2224376232009662488
+    },
+    {
+      "bytes": 35533227,
+      "declared_sha256": "4f6a74f401ac42fd0da3b28b57f10cf5eeca1da3fe9d32320f6c07038ab12f2b",
+      "hash_source": "Existing completed integrity/provenance receipt; not rehashed by this audit",
+      "models": [
+        "L-PG"
+      ],
+      "note": "",
+      "path": "/weka/projects/jgray21/csu26/Genetics/resources/weights/pegasus/pegasus/weights/LDDT/ankh_large_CV1.pth",
+      "role": "Released PEGASUS head: LDDT/ankh_large",
+      "stat_device": 4183951860,
+      "stat_inode": 15800270087946108952
+    },
+    {
+      "bytes": 59126043,
+      "declared_sha256": "561dc7cc3780b8099bce6909a0028132358f564ba64052387aec0d8c65cf024d",
+      "hash_source": "Existing completed integrity/provenance receipt; not rehashed by this audit",
+      "models": [
+        "L-PG"
+      ],
+      "note": "",
+      "path": "/weka/projects/jgray21/csu26/Genetics/resources/weights/pegasus/pegasus/weights/LDDT/esm2_t36_3B_UR50D_CV1.pth",
+      "role": "Released PEGASUS head: LDDT/esm2_t36_3B_UR50D",
+      "stat_device": 4183951860,
+      "stat_inode": 77749512876523544
+    },
+    {
+      "bytes": 23734379,
+      "declared_sha256": "20e5a419e2814f7eca5847b80ca4d2e4377754ade4400072458e276e95e3578b",
+      "hash_source": "Existing completed integrity/provenance receipt; not rehashed by this audit",
+      "models": [
+        "L-PG"
+      ],
+      "note": "",
+      "path": "/weka/projects/jgray21/csu26/Genetics/resources/weights/pegasus/pegasus/weights/LDDT/prot_t5_xl_uniref50_CV1.pth",
+      "role": "Released PEGASUS head: LDDT/prot_t5_xl_uniref50",
+      "stat_device": 4183951860,
+      "stat_inode": 7132699504973709336
+    }
+  ],
+  "current_original_ProtiCelli_archival_optimizer_and_EMA_not_required": true,
+  "footprint_bytes": {
+    "L-PG": 32550299466,
+    "L-SEQ": 8717678593,
+    "R0": 6860232072,
+    "combined_R0_LPG_LSEQ": 32731458057
+  },
+  "footprint_scope": "Declared inference weights + allfour packedFP32PEGASUSencoders,metadata andheads; no prediction caches/rawdata/optimizerarchives/EMA/ZIPs included",
+  "large_assets_rehashed": false,
+  "lower_bound_not_container_disk_qualification": true,
+  "software_dependencies_sources_inputs_temporary_outputs_and_unpack_space_not_counted": true
+}

@@ -1,0 +1,384 @@
+{
+  "dataset_revision": "b5b90b3131430a8458ff5f87b3dfbc859c245f76",
+  "diagnostic_precision": "FP64 arithmetic on unchanged original-grid FP32 predictions and fixed uint8/255 targets",
+  "exports": [
+    {
+      "bytes": 2939,
+      "copy_policy": "byte-for-byte source CSV/JSON",
+      "export_sha256": "8ade8cd8eb79fa0d0419f88b7bf1ca963fcd7bcb344132a6b398e3fa5223a921",
+      "exported_as": "results/kolf_full_v1/model_scores.csv",
+      "path": "/weka/projects/jgray21/csu26/Genetics/resources/proticelli_full_data_v1_20261116/kolf_focus_v1_20261127/reports/model_scores.csv",
+      "sha256": "8ade8cd8eb79fa0d0419f88b7bf1ca963fcd7bcb344132a6b398e3fa5223a921"
+    },
+    {
+      "bytes": 24729,
+      "copy_policy": "byte-for-byte source CSV/JSON",
+      "export_sha256": "4b5c4bbdfa3364008d263c04394f1ad82f3ac15a0b75eff0d9152653fb11b4d5",
+      "exported_as": "results/kolf_full_v1/protein_scores.csv",
+      "path": "/weka/projects/jgray21/csu26/Genetics/resources/proticelli_full_data_v1_20261116/kolf_focus_v1_20261127/reports/protein_scores.csv",
+      "sha256": "4b5c4bbdfa3364008d263c04394f1ad82f3ac15a0b75eff0d9152653fb11b4d5"
+    },
+    {
+      "bytes": 2669,
+      "copy_policy": "byte-for-byte source CSV/JSON",
+      "export_sha256": "1dc95a79b881949effef9aff6c2d5dbcd1a98198decc3e571e919923a58908cc",
+      "exported_as": "results/kolf_full_v1/pixel_paired_comparisons.csv",
+      "path": "/weka/projects/jgray21/csu26/Genetics/resources/proticelli_full_data_v1_20261116/kolf_focus_v1_20261127/reports/pixel_paired_comparisons.csv",
+      "sha256": "1dc95a79b881949effef9aff6c2d5dbcd1a98198decc3e571e919923a58908cc"
+    },
+    {
+      "bytes": 48226,
+      "copy_policy": "byte-for-byte source CSV/JSON",
+      "export_sha256": "315e2360853b428f243a0696af3c3e7c049a2f69ee9f5a561db3528bb33cb93e",
+      "exported_as": "results/kolf_full_v1/quality_model_summary.csv",
+      "path": "/weka/projects/jgray21/csu26/Genetics/resources/proticelli_full_data_v1_20261116/kolf_focus_v1_20261127/reports/quality_model_summary.csv",
+      "sha256": "315e2360853b428f243a0696af3c3e7c049a2f69ee9f5a561db3528bb33cb93e"
+    },
+    {
+      "bytes": 75582,
+      "copy_policy": "byte-for-byte source CSV/JSON",
+      "export_sha256": "c27b7a614979178c880fbb89096e48cf791c5ae854de16d839ef98c463430394",
+      "exported_as": "results/kolf_full_v1/quality_paired_comparisons.csv",
+      "path": "/weka/projects/jgray21/csu26/Genetics/resources/proticelli_full_data_v1_20261116/kolf_focus_v1_20261127/reports/quality_paired_comparisons.csv",
+      "sha256": "c27b7a614979178c880fbb89096e48cf791c5ae854de16d839ef98c463430394"
+    },
+    {
+      "bytes": 955364,
+      "copy_policy": "byte-for-byte source CSV/JSON",
+      "export_sha256": "726576bd8cf187f4e648e21e65e9f06541cd153e9920da5a4fdb47defb8a449b",
+      "exported_as": "results/kolf_full_v1/protein_quality.csv",
+      "path": "/weka/projects/jgray21/csu26/Genetics/resources/proticelli_full_data_v1_20261116/kolf_focus_v1_20261127/reports/protein_quality.csv",
+      "sha256": "726576bd8cf187f4e648e21e65e9f06541cd153e9920da5a4fdb47defb8a449b"
+    },
+    {
+      "bytes": 950044,
+      "copy_policy": "byte-for-byte source CSV/JSON",
+      "export_sha256": "b179823f0e3cee7a2ffc81f7ce38e55214b1b633c5afb37d132c9465b126786a",
+      "exported_as": "results/kolf_full_v1/protein_quality_common_coverage.csv",
+      "path": "/weka/projects/jgray21/csu26/Genetics/resources/proticelli_full_data_v1_20261116/kolf_focus_v1_20261127/reports/protein_quality_common_coverage.csv",
+      "sha256": "b179823f0e3cee7a2ffc81f7ce38e55214b1b633c5afb37d132c9465b126786a"
+    },
+    {
+      "bytes": 28890,
+      "copy_policy": "byte-for-byte source CSV/JSON",
+      "export_sha256": "264921170bb3e4580e1957f3a1cc769cd8f19fcbdbeef4d243909d6d632c99f9",
+      "exported_as": "results/kolf_full_v1/resource_summary.json",
+      "path": "/weka/projects/jgray21/csu26/Genetics/resources/proticelli_full_data_v1_20261116/kolf_focus_v1_20261127/reports/resource_summary.json",
+      "sha256": "264921170bb3e4580e1957f3a1cc769cd8f19fcbdbeef4d243909d6d632c99f9"
+    }
+  ],
+  "feature_cache": {
+    "path": "/weka/projects/jgray21/csu26/Genetics/resources/proticelli_full_data_v1_20261116/cache/index.json",
+    "sha256": "3e428c7d298eb378fb2f96387b7be1a6fa64ca6f345e33dab4b3d08e9c7eb24a"
+  },
+  "generation_runtime_hardware_qualification": {
+    "B-PG": {
+      "endpoint_binding": {
+        "path": "/weka/projects/jgray21/csu26/Genetics/resources/proticelli_full_data_v1_20261116/evaluation/batching/models/B-PG/endpoint_binding.json",
+        "sha256": "065723e975272a6e9ab959691a60cd6bc9646161c64e10985c69af262a671472"
+      },
+      "hardware": {
+        "cpu_model_names": [
+          "AMD EPYC 7443 24-Core Processor"
+        ],
+        "gpu_name": "NVIDIA A100-SXM4-80GB",
+        "torch_cuda_version": "12.1"
+      },
+      "qualification": {
+        "path": "/weka/projects/jgray21/csu26/Genetics/resources/proticelli_full_data_v1_20261116/evaluation/batching/models/B-PG/result.json",
+        "sha256": "5fa10c3d3e6a0a3acbb279d16bdad63368a9291e8ff2fa20742cc1d50da4afb4"
+      },
+      "runtime": {
+        "machine": "x86_64",
+        "packages": {
+          "Pillow": "11.0.0",
+          "diffusers": "0.33.1",
+          "fair-esm": "2.0.0",
+          "numpy": "1.26.4",
+          "tifffile": "2024.9.20",
+          "torch": "2.5.1+cu121",
+          "transformers": "4.46.3"
+        },
+        "python": "3.10.22"
+      }
+    },
+    "B-SEQ": {
+      "endpoint_binding": {
+        "path": "/weka/projects/jgray21/csu26/Genetics/resources/proticelli_full_data_v1_20261116/evaluation/batching/models/B-SEQ/endpoint_binding.json",
+        "sha256": "dc4868a65f13a852efe057c753bb9fe183c563a63d988db8ef5888ed6f848037"
+      },
+      "hardware": {
+        "cpu_model_names": [
+          "AMD EPYC 7443 24-Core Processor"
+        ],
+        "gpu_name": "NVIDIA A100-SXM4-80GB",
+        "torch_cuda_version": "12.1"
+      },
+      "qualification": {
+        "path": "/weka/projects/jgray21/csu26/Genetics/resources/proticelli_full_data_v1_20261116/evaluation/batching/models/B-SEQ/result.json",
+        "sha256": "af5fcbcc5cc07483ab64a56d94180836e1a2db8cdf480b235786a8aa179aa34a"
+      },
+      "runtime": {
+        "machine": "x86_64",
+        "packages": {
+          "Pillow": "11.0.0",
+          "diffusers": "0.33.1",
+          "fair-esm": "2.0.0",
+          "numpy": "1.26.4",
+          "tifffile": "2024.9.20",
+          "torch": "2.5.1+cu121",
+          "transformers": "4.46.3"
+        },
+        "python": "3.10.22"
+      }
+    },
+    "L-PG": {
+      "endpoint_binding": {
+        "path": "/weka/projects/jgray21/csu26/Genetics/resources/proticelli_full_data_v1_20261116/evaluation/batching/models/L-PG/endpoint_binding.json",
+        "sha256": "a665f9368f221cab6d55169ef2cd5d31a097e6f0af9a262fa10bc08a5de11c98"
+      },
+      "hardware": {
+        "cpu_model_names": [
+          "AMD EPYC 7443 24-Core Processor"
+        ],
+        "gpu_name": "NVIDIA A100-SXM4-80GB",
+        "torch_cuda_version": "12.1"
+      },
+      "qualification": {
+        "path": "/weka/projects/jgray21/csu26/Genetics/resources/proticelli_full_data_v1_20261116/evaluation/batching/models/L-PG/result.json",
+        "sha256": "fdcd9241f802a3e45dc8c0d57202c009aa49c9579802667e2d108399db258512"
+      },
+      "runtime": {
+        "machine": "x86_64",
+        "packages": {
+          "Pillow": "11.0.0",
+          "diffusers": "0.33.1",
+          "fair-esm": "2.0.0",
+          "numpy": "1.26.4",
+          "tifffile": "2024.9.20",
+          "torch": "2.5.1+cu121",
+          "transformers": "4.46.3"
+        },
+        "python": "3.10.22"
+      }
+    },
+    "L-SEQ": {
+      "endpoint_binding": {
+        "path": "/weka/projects/jgray21/csu26/Genetics/resources/proticelli_full_data_v1_20261116/evaluation/batching/models/L-SEQ/endpoint_binding.json",
+        "sha256": "b74cd9b9503e7cc9298c9e9da490e69b735941e05baaa989b29fc6fe2b393d97"
+      },
+      "hardware": {
+        "cpu_model_names": [
+          "AMD EPYC 7443 24-Core Processor"
+        ],
+        "gpu_name": "NVIDIA A100-SXM4-80GB",
+        "torch_cuda_version": "12.1"
+      },
+      "qualification": {
+        "path": "/weka/projects/jgray21/csu26/Genetics/resources/proticelli_full_data_v1_20261116/evaluation/batching/models/L-SEQ/result.json",
+        "sha256": "7660c1c934262eae2f069cb473182c2d5e6391ee3c1d5aede49be9b8c9c2ee46"
+      },
+      "runtime": {
+        "machine": "x86_64",
+        "packages": {
+          "Pillow": "11.0.0",
+          "diffusers": "0.33.1",
+          "fair-esm": "2.0.0",
+          "numpy": "1.26.4",
+          "tifffile": "2024.9.20",
+          "torch": "2.5.1+cu121",
+          "transformers": "4.46.3"
+        },
+        "python": "3.10.22"
+      }
+    },
+    "R0": {
+      "endpoint_binding": {
+        "path": "/weka/projects/jgray21/csu26/Genetics/resources/proticelli_full_data_v1_20261116/evaluation/batching/models/R0/endpoint_binding.json",
+        "sha256": "5e76ef15578238d413273ca30891191ecea855d556462c7446ba3663ff4907be"
+      },
+      "hardware": {
+        "cpu_model_names": [
+          "AMD EPYC 7443 24-Core Processor"
+        ],
+        "gpu_name": "NVIDIA A100-SXM4-80GB",
+        "torch_cuda_version": "12.1"
+      },
+      "qualification": {
+        "path": "/weka/projects/jgray21/csu26/Genetics/resources/proticelli_full_data_v1_20261116/evaluation/batching/models/R0/result.json",
+        "sha256": "5a98028ba3b0a5e6a0ef52b13053c4471070202337da382e858d560da703b433"
+      },
+      "runtime": {
+        "machine": "x86_64",
+        "packages": {
+          "Pillow": "11.0.0",
+          "diffusers": "0.33.1",
+          "fair-esm": "2.0.0",
+          "numpy": "1.26.4",
+          "tifffile": "2024.9.20",
+          "torch": "2.5.1+cu121",
+          "transformers": "4.46.3"
+        },
+        "python": "3.10.22"
+      }
+    }
+  },
+  "generation_runtime_scope": "Original qualified model generation, distinct from later CPU quality analysis",
+  "graphs_exported": false,
+  "historical_PEGASUS_head_training_contract": "unresolved",
+  "image_quality_formula_spec_sha256": "0c6a14feb2148182e6d231efa6f52646c2d2a1a5b5d8c3f48725fe98ab1ef7aa",
+  "image_quality_numeric_runtime": {
+    "numpy": "1.26.4",
+    "scikit-image": "0.24.0",
+    "scipy": "1.14.1"
+  },
+  "independent_completion_audit": {
+    "bytes": 72216,
+    "path": "/weka/home/jhu/csu26/DREAM_results_refresh_20261128/completion_audit/audit.json",
+    "sha256": "f750c6c1712ff3c430e2d33984e83a838e2dc8670ddbb71152eddb1a2f352cc8"
+  },
+  "model_weights_and_normalizer_unchanged": true,
+  "no_image_generation_or_scoring_during_export": true,
+  "normalizer": {
+    "path": "/weka/projects/jgray21/csu26/Genetics/resources/proticelli_full_data_v1_20261116/normalization.json",
+    "sha256": "f8b16e564ed5ea155a34694e845ede36302b033638ac8fa5abd552778d23349a"
+  },
+  "optional_SubCell": "BLOCKED_INPUT_RANGE_NO_COMPLETE_RESULT",
+  "preprocessing": "frozen A",
+  "protein_metadata_export": {
+    "policy": "Exact supplied gene/protein/antibody/sequence-length/cell-line IDs only; no inferred symbols or localization labels",
+    "rows": 14,
+    "source": {
+      "bytes": 9484097,
+      "path": "/weka/projects/jgray21/csu26/Genetics/resources/proticelli_full_data_v1_20261116/kolf_focus_v1_20261127/manifest.csv",
+      "sha256": "e1381648f1b5ea20dfd4cc7a55d7f3cffb8fa4cf628b243798d299330b450305"
+    }
+  },
+  "selected_checkpoints": {
+    "B-PG": {
+      "architecture": "stage-aware bridge",
+      "checkpoint": {
+        "path": "/weka/projects/jgray21/csu26/Genetics/resources/proticelli_full_data_v1_20261116/training/B-PG/checkpoints/step_000205914.pt",
+        "sha256": "2e46d8179221902c0317415403d084a6b08e777a159f97945db803313ae7a912"
+      },
+      "endpoint_only": true,
+      "model_complete": {
+        "path": "/weka/projects/jgray21/csu26/Genetics/resources/proticelli_full_data_v1_20261116/training/B-PG/model_complete.json",
+        "sha256": "d6c7f45c68a26a4dfd1e8c5844d1509debd7e3d01afddf4fd31d7bbd4baab03d"
+      },
+      "preprocessing": "A",
+      "sampler": "FP32 native Euler EDM50 s_churn0",
+      "training_seed": 17
+    },
+    "B-SEQ": {
+      "architecture": "stage-aware bridge",
+      "checkpoint": {
+        "path": "/weka/projects/jgray21/csu26/Genetics/resources/proticelli_full_data_v1_20261116/training/B-SEQ/checkpoints/step_000205914.pt",
+        "sha256": "2b329591d582e11df242f3777dd5cb2f7ba20c3574af9f94708eb6ae3f4cc93e"
+      },
+      "endpoint_only": true,
+      "model_complete": {
+        "path": "/weka/projects/jgray21/csu26/Genetics/resources/proticelli_full_data_v1_20261116/training/B-SEQ/model_complete.json",
+        "sha256": "91c583268ca3d29835bf71057141963abc27802c198f8e543476d656755cb320"
+      },
+      "preprocessing": "A",
+      "sampler": "FP32 native Euler EDM50 s_churn0",
+      "training_seed": 17
+    },
+    "L-PG": {
+      "architecture": "stage-aware bridge plus existing rank8 Q/V LoRA",
+      "checkpoint": {
+        "path": "/weka/projects/jgray21/csu26/Genetics/resources/proticelli_full_data_v1_20261116/training/L-PG/checkpoints/step_000205914.pt",
+        "sha256": "682dcc78b1787fbf3c7ea96b0ccbaa1906dd149c86072762ba3e16a278ba639f"
+      },
+      "endpoint_only": true,
+      "model_complete": {
+        "path": "/weka/projects/jgray21/csu26/Genetics/resources/proticelli_full_data_v1_20261116/training/L-PG/model_complete.json",
+        "sha256": "5554a3be141c7f1b308ac7d3807e90fb8b034fefead7a44b9710f8929780997e"
+      },
+      "preprocessing": "A",
+      "sampler": "FP32 native Euler EDM50 s_churn0",
+      "training_seed": 17
+    },
+    "L-SEQ": {
+      "architecture": "stage-aware bridge plus existing rank8 Q/V LoRA",
+      "checkpoint": {
+        "path": "/weka/projects/jgray21/csu26/Genetics/resources/proticelli_full_data_v1_20261116/training/L-SEQ/checkpoints/step_000205914.pt",
+        "sha256": "364ccb4c1db8ca408c82e82dcb4fa3394f2f812c6976dbf3c714e4c331d93484"
+      },
+      "endpoint_only": true,
+      "model_complete": {
+        "path": "/weka/projects/jgray21/csu26/Genetics/resources/proticelli_full_data_v1_20261116/training/L-SEQ/model_complete.json",
+        "sha256": "7ba0488699b623890810191cc904a6265735cc1f94047fa6d3655f85631f1906"
+      },
+      "preprocessing": "A",
+      "sampler": "FP32 native Euler EDM50 s_churn0",
+      "training_seed": 17
+    },
+    "R0": {
+      "architecture": "unchanged pretrained CELL-Diff; no local adapter",
+      "checkpoint": {
+        "path": "/weka/projects/jgray21/csu26/Genetics/resources/weights/cell_diff/cell_diff/hpa_pretrained_all.bin",
+        "sha256": "520e73ca41a6c5095dc76d414f6ac3aee3c5ad9c1da9f0a6db46801fc522be77"
+      },
+      "preprocessing": "qualified native CELL-Diff",
+      "sampler": "FP32 native DDIM50"
+    }
+  },
+  "snapshot_date": "2026-11-28",
+  "source_activation_policy": {
+    "bytes": 13300,
+    "path": "/weka/projects/jgray21/csu26/Genetics/resources/proticelli_full_data_v1_20261116/evaluation/batching/activation_policy.json",
+    "sha256": "690998ec13fdadf07f963e93d637e0cc01ca3a3d1f93ade6bd850c8d5a689333"
+  },
+  "source_completion": {
+    "all_KOLF_TEST_complete": true,
+    "full_TEST_complete": false,
+    "images_per_model": 3486,
+    "models": [
+      "R0",
+      "L-PG",
+      "L-SEQ",
+      "B-PG",
+      "B-SEQ"
+    ],
+    "no_retraining_or_TEST_selection": true,
+    "protein_groups": 14,
+    "report": {
+      "path": "/weka/projects/jgray21/csu26/Genetics/resources/proticelli_full_data_v1_20261116/kolf_focus_v1_20261127/reports/result.json",
+      "sha256": "323d9f7eaf06b2de79746b55c8f2e149a61f795cb0eabe34724b25955ad02767"
+    },
+    "report_job_id": "2183905",
+    "status": "COMPLETE_KOLF_FOCUS",
+    "time_unix": 1795851679.4027088
+  },
+  "source_lock": {
+    "path": "/weka/projects/jgray21/csu26/Genetics/resources/proticelli_full_data_v1_20261116/execution/training_source_lock.json",
+    "sha256": "56aefa9665f5adae7ff10cc339704568edf8a130f750f8c50e96ebe91cf9f81d"
+  },
+  "source_plan": {
+    "bytes": 6910,
+    "path": "/weka/projects/jgray21/csu26/Genetics/resources/proticelli_full_data_v1_20261116/kolf_focus_v1_20261127/plan.json",
+    "sha256": "50ef3db869a32863e93f145a28f0b3d79101639d2f35efbcad6a873ddcba2fe1"
+  },
+  "source_registry": {
+    "bytes": 4855,
+    "path": "/weka/projects/jgray21/csu26/Genetics/resources/proticelli_full_data_v1_20261116/evaluation/model_registry.json",
+    "sha256": "6dfc8edb6799d3b8292912564e1d2c431a90f31551f3375b9298fdd0965b5def"
+  },
+  "source_report": {
+    "bytes": 8436,
+    "path": "/weka/projects/jgray21/csu26/Genetics/resources/proticelli_full_data_v1_20261116/kolf_focus_v1_20261127/reports/result.json",
+    "sha256": "323d9f7eaf06b2de79746b55c8f2e149a61f795cb0eabe34724b25955ad02767"
+  },
+  "source_request": {
+    "bytes": 4125,
+    "path": "/weka/projects/jgray21/csu26/Genetics/resources/proticelli_full_data_v1_20261116/kolf_focus_v1_20261127/reports/request.json",
+    "sha256": "05cdfb34003086e0e57769801cb9856ea32064d2938dde721d50ac6f31e748a6"
+  },
+  "training_protocol": {
+    "path": "/weka/projects/jgray21/csu26/Genetics/resources/proticelli_full_data_v1_20261116/full_training_protocol.json",
+    "sha256": "b6385186880736f337c52d571bc5d80b92b57c7ec5b3988132ef06d7f665555a"
+  },
+  "upstream_pretraining_overlap": "unknown"
+}

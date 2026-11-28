@@ -1,0 +1,35 @@
+{
+  "SubCell_complete": false,
+  "completion_receipt": {
+    "bytes": 580,
+    "path": "/weka/projects/jgray21/csu26/Genetics/resources/proticelli_full_data_v1_20261116/kolf_focus_v1_20261127/completion_receipt.json",
+    "sha256": "498ac1e5f47e14b04bc42312a732ed8a4fc911e964de002975fda6006034914b"
+  },
+  "failures": 0,
+  "focus": "MAIN_COMPETITION_DOMAIN",
+  "graphs_created": false,
+  "images_per_model": 3486,
+  "independent_components": 14,
+  "independent_confirmation": false,
+  "models": [
+    "R0",
+    "L-PG",
+    "L-SEQ",
+    "B-PG",
+    "B-SEQ"
+  ],
+  "no_training_or_TEST_selection": true,
+  "official_competition_score": false,
+  "predictions_reopened": 17430,
+  "previously_examined_TEST_groups": true,
+  "protein_groups": 14,
+  "report": {
+    "bytes": 8436,
+    "path": "/weka/projects/jgray21/csu26/Genetics/resources/proticelli_full_data_v1_20261116/kolf_focus_v1_20261127/reports/result.json",
+    "sha256": "323d9f7eaf06b2de79746b55c8f2e149a61f795cb0eabe34724b25955ad02767"
+  },
+  "report_job_id": "2183905",
+  "sampling_seed": 17,
+  "seconds": 2268.363568968023,
+  "status": "COMPLETE_KOLF_FOCUS_REPORT"
+}

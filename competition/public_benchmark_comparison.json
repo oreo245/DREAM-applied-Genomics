@@ -1,0 +1,55 @@
+{
+  "used_revision": "cefc48721e2788d3339c8f99e213c5e38cee1c4f",
+  "current_revision": "90c8baf6cabd7bcacade0adb20e5c51a9b77901e",
+  "files": [
+    {
+      "path": "benchmarking/__init__.py",
+      "current_sha256": "9c79fc95b445feec113a29bbf634b227883d3c9968619150cb7e09116bd6c4e6",
+      "used_public_revision_sha256": "9c79fc95b445feec113a29bbf634b227883d3c9968619150cb7e09116bd6c4e6",
+      "same": true
+    },
+    {
+      "path": "benchmarking/aggregate.py",
+      "current_sha256": "1fc8a994befccfc207bfa7dad5262a7578859ebd824ba9f6045f5f2d38b7c1fb",
+      "used_public_revision_sha256": "1fc8a994befccfc207bfa7dad5262a7578859ebd824ba9f6045f5f2d38b7c1fb",
+      "same": true
+    },
+    {
+      "path": "benchmarking/contract.py",
+      "current_sha256": "215db273b6f3a9a95896ecf863ceea32f7162408ed325aa396e98c8b745b9b10",
+      "used_public_revision_sha256": "215db273b6f3a9a95896ecf863ceea32f7162408ed325aa396e98c8b745b9b10",
+      "same": true
+    },
+    {
+      "path": "benchmarking/evaluation.py",
+      "current_sha256": "662aa3d5b77c73a674c42bf8fd9fca9596407276fe83c6bcd05777d7f02a64ad",
+      "used_public_revision_sha256": "662aa3d5b77c73a674c42bf8fd9fca9596407276fe83c6bcd05777d7f02a64ad",
+      "same": true
+    },
+    {
+      "path": "benchmarking/image_results.py",
+      "current_sha256": "5e866e2ef8549e92f935d4765e8e842acc76bb89785fd1c89f812abf8ac469ee",
+      "used_public_revision_sha256": "5e866e2ef8549e92f935d4765e8e842acc76bb89785fd1c89f812abf8ac469ee",
+      "same": true
+    },
+    {
+      "path": "benchmarking/metrics.py",
+      "current_sha256": "14708b10a4fe1f233b3dde8203ede322f8f1038bb3f1bb171d719fee1f5225ca",
+      "used_public_revision_sha256": "14708b10a4fe1f233b3dde8203ede322f8f1038bb3f1bb171d719fee1f5225ca",
+      "same": true
+    },
+    {
+      "path": "benchmarking/report.py",
+      "current_sha256": "2161be24d6e45ae55e7f5f1d0046cb3b70a9dd65d20b5a2223d97389e0e68abb",
+      "used_public_revision_sha256": "2161be24d6e45ae55e7f5f1d0046cb3b70a9dd65d20b5a2223d97389e0e68abb",
+      "same": true
+    },
+    {
+      "path": "benchmarking/score.py",
+      "current_sha256": "f976d2dfeecaacfe0378c78b36f6ec40608c92928073dd3b3db5429ac8a8e247",
+      "used_public_revision_sha256": "f976d2dfeecaacfe0378c78b36f6ec40608c92928073dd3b3db5429ac8a8e247",
+      "same": true
+    }
+  ],
+  "all_equal": true
+}

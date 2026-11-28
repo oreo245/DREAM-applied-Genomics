@@ -1,0 +1,632 @@
+{
+  "A100_research_not_L4_certification": true,
+  "inference_32GB_deployment_qualified": false,
+  "new_producing_profiles": [
+    {
+      "authorized_limit_bytes": 68719476736,
+      "deployment_32GB_qualified": false,
+      "deployment_qualification_claimed": false,
+      "job_id": "2175899",
+      "job_swap_peak_bytes": 0,
+      "kernel_job_swap_peak_bytes": 0,
+      "memory_limit_bytes": 68719476736,
+      "node": "ga143",
+      "nonzero_swap_recorded_allowed": true,
+      "peak_total_bytes": 3443191808,
+      "policy": {
+        "path": "/weka/projects/jgray21/csu26/Genetics/resources/proticelli_full_data_v1_20261116/kolf_focus_v1_20261127/research_resource_policy.json",
+        "sha256": "6a04b1a3f485f02732d3af0c90ed7fb1141e3cdd702e2d6699974b564e668ee9"
+      },
+      "process_swap_peak_bytes": 0,
+      "profile": {
+        "path": "/weka/projects/jgray21/csu26/Genetics/resources/proticelli_full_data_v1_20261116/kolf_focus_v1_20261127/profiles/2175899_B-PG_0004/profile.json",
+        "sha256": "9782df9a577584bb53b1f4dab9b20ce44f656d09fa67bf14b626d4c4f9a9dcfc"
+      },
+      "scope": "RESEARCH_EVALUATION_ONLY_NOT_32GB_DEPLOYMENT",
+      "seconds": null,
+      "status": "PASS_RESEARCH_EVALUATION_RESOURCE_EVIDENCE",
+      "swap_observed": false
+    },
+    {
+      "authorized_limit_bytes": 68719476736,
+      "deployment_32GB_qualified": false,
+      "deployment_qualification_claimed": false,
+      "job_id": "2175899",
+      "job_swap_peak_bytes": 0,
+      "kernel_job_swap_peak_bytes": 0,
+      "memory_limit_bytes": 68719476736,
+      "node": "ga143",
+      "nonzero_swap_recorded_allowed": true,
+      "peak_total_bytes": 3547168768,
+      "policy": {
+        "path": "/weka/projects/jgray21/csu26/Genetics/resources/proticelli_full_data_v1_20261116/kolf_focus_v1_20261127/research_resource_policy.json",
+        "sha256": "6a04b1a3f485f02732d3af0c90ed7fb1141e3cdd702e2d6699974b564e668ee9"
+      },
+      "process_swap_peak_bytes": 0,
+      "profile": {
+        "path": "/weka/projects/jgray21/csu26/Genetics/resources/proticelli_full_data_v1_20261116/kolf_focus_v1_20261127/profiles/2175899_B-SEQ_0005/profile.json",
+        "sha256": "1bf93917e0ff080ada44c155c04e045c1cd5cec77d3d9caa6724569735798677"
+      },
+      "scope": "RESEARCH_EVALUATION_ONLY_NOT_32GB_DEPLOYMENT",
+      "seconds": null,
+      "status": "PASS_RESEARCH_EVALUATION_RESOURCE_EVIDENCE",
+      "swap_observed": false
+    },
+    {
+      "authorized_limit_bytes": 68719476736,
+      "deployment_32GB_qualified": false,
+      "deployment_qualification_claimed": false,
+      "job_id": "2175899",
+      "job_swap_peak_bytes": 0,
+      "kernel_job_swap_peak_bytes": 0,
+      "memory_limit_bytes": 68719476736,
+      "node": "ga143",
+      "nonzero_swap_recorded_allowed": true,
+      "peak_total_bytes": 3443191808,
+      "policy": {
+        "path": "/weka/projects/jgray21/csu26/Genetics/resources/proticelli_full_data_v1_20261116/kolf_focus_v1_20261127/research_resource_policy.json",
+        "sha256": "6a04b1a3f485f02732d3af0c90ed7fb1141e3cdd702e2d6699974b564e668ee9"
+      },
+      "process_swap_peak_bytes": 0,
+      "profile": {
+        "path": "/weka/projects/jgray21/csu26/Genetics/resources/proticelli_full_data_v1_20261116/kolf_focus_v1_20261127/profiles/2175899_L-PG_0002/profile.json",
+        "sha256": "e4bb68bd232d45776ed2bd79a9a0c2c71bfdd6ce14fc4126dbdd0a88d0738d71"
+      },
+      "scope": "RESEARCH_EVALUATION_ONLY_NOT_32GB_DEPLOYMENT",
+      "seconds": null,
+      "status": "PASS_RESEARCH_EVALUATION_RESOURCE_EVIDENCE",
+      "swap_observed": false
+    },
+    {
+      "authorized_limit_bytes": 68719476736,
+      "deployment_32GB_qualified": false,
+      "deployment_qualification_claimed": false,
+      "job_id": "2175899",
+      "job_swap_peak_bytes": 0,
+      "kernel_job_swap_peak_bytes": 0,
+      "memory_limit_bytes": 68719476736,
+      "node": "ga143",
+      "nonzero_swap_recorded_allowed": true,
+      "peak_total_bytes": 3443191808,
+      "policy": {
+        "path": "/weka/projects/jgray21/csu26/Genetics/resources/proticelli_full_data_v1_20261116/kolf_focus_v1_20261127/research_resource_policy.json",
+        "sha256": "6a04b1a3f485f02732d3af0c90ed7fb1141e3cdd702e2d6699974b564e668ee9"
+      },
+      "process_swap_peak_bytes": 0,
+      "profile": {
+        "path": "/weka/projects/jgray21/csu26/Genetics/resources/proticelli_full_data_v1_20261116/kolf_focus_v1_20261127/profiles/2175899_L-SEQ_0003/profile.json",
+        "sha256": "e5dfc57c3cc904827695127c9f0af2cb901d20b270231dedc5b1dc6a50e2363f"
+      },
+      "scope": "RESEARCH_EVALUATION_ONLY_NOT_32GB_DEPLOYMENT",
+      "seconds": null,
+      "status": "PASS_RESEARCH_EVALUATION_RESOURCE_EVIDENCE",
+      "swap_observed": false
+    },
+    {
+      "authorized_limit_bytes": 68719476736,
+      "deployment_32GB_qualified": false,
+      "deployment_qualification_claimed": false,
+      "job_id": "2175899",
+      "job_swap_peak_bytes": 0,
+      "kernel_job_swap_peak_bytes": 0,
+      "memory_limit_bytes": 68719476736,
+      "node": "ga143",
+      "nonzero_swap_recorded_allowed": true,
+      "peak_total_bytes": 1557651456,
+      "policy": {
+        "path": "/weka/projects/jgray21/csu26/Genetics/resources/proticelli_full_data_v1_20261116/kolf_focus_v1_20261127/research_resource_policy.json",
+        "sha256": "6a04b1a3f485f02732d3af0c90ed7fb1141e3cdd702e2d6699974b564e668ee9"
+      },
+      "process_swap_peak_bytes": 0,
+      "profile": {
+        "path": "/weka/projects/jgray21/csu26/Genetics/resources/proticelli_full_data_v1_20261116/kolf_focus_v1_20261127/profiles/2175899_R0_0001/profile.json",
+        "sha256": "495f0909ee20b9cc3fc366fdd8341490531579c597064abe27e00e4632262ad2"
+      },
+      "scope": "RESEARCH_EVALUATION_ONLY_NOT_32GB_DEPLOYMENT",
+      "seconds": null,
+      "status": "PASS_RESEARCH_EVALUATION_RESOURCE_EVIDENCE",
+      "swap_observed": false
+    },
+    {
+      "authorized_limit_bytes": 68719476736,
+      "deployment_32GB_qualified": false,
+      "deployment_qualification_claimed": false,
+      "job_id": "2175905",
+      "job_swap_peak_bytes": 0,
+      "kernel_job_swap_peak_bytes": 0,
+      "memory_limit_bytes": 68719476736,
+      "node": "ga134",
+      "nonzero_swap_recorded_allowed": true,
+      "peak_total_bytes": 12282142720,
+      "policy": {
+        "path": "/weka/projects/jgray21/csu26/Genetics/resources/proticelli_full_data_v1_20261116/kolf_focus_v1_20261127/research_resource_policy.json",
+        "sha256": "6a04b1a3f485f02732d3af0c90ed7fb1141e3cdd702e2d6699974b564e668ee9"
+      },
+      "process_swap_peak_bytes": 0,
+      "profile": {
+        "path": "/weka/projects/jgray21/csu26/Genetics/resources/proticelli_full_data_v1_20261116/kolf_focus_v1_20261127/profiles/2175905_B-PG_0004/profile.json",
+        "sha256": "fd7c3d5b84d6d74b822353fcff1c9cd2a0af8893d65dbb09460b4c7a73e5c719"
+      },
+      "scope": "RESEARCH_EVALUATION_ONLY_NOT_32GB_DEPLOYMENT",
+      "seconds": null,
+      "status": "PASS_RESEARCH_EVALUATION_RESOURCE_EVIDENCE",
+      "swap_observed": false
+    },
+    {
+      "authorized_limit_bytes": 68719476736,
+      "deployment_32GB_qualified": false,
+      "deployment_qualification_claimed": false,
+      "job_id": "2175905",
+      "job_swap_peak_bytes": 0,
+      "kernel_job_swap_peak_bytes": 0,
+      "memory_limit_bytes": 68719476736,
+      "node": "ga134",
+      "nonzero_swap_recorded_allowed": true,
+      "peak_total_bytes": 12282142720,
+      "policy": {
+        "path": "/weka/projects/jgray21/csu26/Genetics/resources/proticelli_full_data_v1_20261116/kolf_focus_v1_20261127/research_resource_policy.json",
+        "sha256": "6a04b1a3f485f02732d3af0c90ed7fb1141e3cdd702e2d6699974b564e668ee9"
+      },
+      "process_swap_peak_bytes": 0,
+      "profile": {
+        "path": "/weka/projects/jgray21/csu26/Genetics/resources/proticelli_full_data_v1_20261116/kolf_focus_v1_20261127/profiles/2175905_B-SEQ_0005/profile.json",
+        "sha256": "318a53133e6f59032f131d68316a502c0d3cef2d50c74753a928d89de890bc68"
+      },
+      "scope": "RESEARCH_EVALUATION_ONLY_NOT_32GB_DEPLOYMENT",
+      "seconds": null,
+      "status": "PASS_RESEARCH_EVALUATION_RESOURCE_EVIDENCE",
+      "swap_observed": false
+    },
+    {
+      "authorized_limit_bytes": 68719476736,
+      "deployment_32GB_qualified": false,
+      "deployment_qualification_claimed": false,
+      "job_id": "2175905",
+      "job_swap_peak_bytes": 0,
+      "kernel_job_swap_peak_bytes": 0,
+      "memory_limit_bytes": 68719476736,
+      "node": "ga134",
+      "nonzero_swap_recorded_allowed": true,
+      "peak_total_bytes": 12282142720,
+      "policy": {
+        "path": "/weka/projects/jgray21/csu26/Genetics/resources/proticelli_full_data_v1_20261116/kolf_focus_v1_20261127/research_resource_policy.json",
+        "sha256": "6a04b1a3f485f02732d3af0c90ed7fb1141e3cdd702e2d6699974b564e668ee9"
+      },
+      "process_swap_peak_bytes": 0,
+      "profile": {
+        "path": "/weka/projects/jgray21/csu26/Genetics/resources/proticelli_full_data_v1_20261116/kolf_focus_v1_20261127/profiles/2175905_L-PG_0002/profile.json",
+        "sha256": "d713f50734c306b0de6e77c3280eae1dbcaed8144a56758e74de6fba384f2385"
+      },
+      "scope": "RESEARCH_EVALUATION_ONLY_NOT_32GB_DEPLOYMENT",
+      "seconds": null,
+      "status": "PASS_RESEARCH_EVALUATION_RESOURCE_EVIDENCE",
+      "swap_observed": false
+    },
+    {
+      "authorized_limit_bytes": 68719476736,
+      "deployment_32GB_qualified": false,
+      "deployment_qualification_claimed": false,
+      "job_id": "2175905",
+      "job_swap_peak_bytes": 0,
+      "kernel_job_swap_peak_bytes": 0,
+      "memory_limit_bytes": 68719476736,
+      "node": "ga134",
+      "nonzero_swap_recorded_allowed": true,
+      "peak_total_bytes": 12282142720,
+      "policy": {
+        "path": "/weka/projects/jgray21/csu26/Genetics/resources/proticelli_full_data_v1_20261116/kolf_focus_v1_20261127/research_resource_policy.json",
+        "sha256": "6a04b1a3f485f02732d3af0c90ed7fb1141e3cdd702e2d6699974b564e668ee9"
+      },
+      "process_swap_peak_bytes": 0,
+      "profile": {
+        "path": "/weka/projects/jgray21/csu26/Genetics/resources/proticelli_full_data_v1_20261116/kolf_focus_v1_20261127/profiles/2175905_L-SEQ_0003/profile.json",
+        "sha256": "34fb3b14587db30240f756b988afde26cbf01723086f045f32063e171af6e1a9"
+      },
+      "scope": "RESEARCH_EVALUATION_ONLY_NOT_32GB_DEPLOYMENT",
+      "seconds": null,
+      "status": "PASS_RESEARCH_EVALUATION_RESOURCE_EVIDENCE",
+      "swap_observed": false
+    },
+    {
+      "authorized_limit_bytes": 68719476736,
+      "deployment_32GB_qualified": false,
+      "deployment_qualification_claimed": false,
+      "job_id": "2175905",
+      "job_swap_peak_bytes": 0,
+      "kernel_job_swap_peak_bytes": 0,
+      "memory_limit_bytes": 68719476736,
+      "node": "ga134",
+      "nonzero_swap_recorded_allowed": true,
+      "peak_total_bytes": 12282142720,
+      "policy": {
+        "path": "/weka/projects/jgray21/csu26/Genetics/resources/proticelli_full_data_v1_20261116/kolf_focus_v1_20261127/research_resource_policy.json",
+        "sha256": "6a04b1a3f485f02732d3af0c90ed7fb1141e3cdd702e2d6699974b564e668ee9"
+      },
+      "process_swap_peak_bytes": 0,
+      "profile": {
+        "path": "/weka/projects/jgray21/csu26/Genetics/resources/proticelli_full_data_v1_20261116/kolf_focus_v1_20261127/profiles/2175905_R0_0001/profile.json",
+        "sha256": "95a6c65019ffcae96b3e07c440113cd06bda4d7db55265136d66267be64f3ab8"
+      },
+      "scope": "RESEARCH_EVALUATION_ONLY_NOT_32GB_DEPLOYMENT",
+      "seconds": null,
+      "status": "PASS_RESEARCH_EVALUATION_RESOURCE_EVIDENCE",
+      "swap_observed": false
+    },
+    {
+      "authorized_limit_bytes": 68719476736,
+      "deployment_32GB_qualified": false,
+      "deployment_qualification_claimed": false,
+      "job_id": "2175906",
+      "job_swap_peak_bytes": 0,
+      "kernel_job_swap_peak_bytes": 0,
+      "memory_limit_bytes": 68719476736,
+      "node": "ga137",
+      "nonzero_swap_recorded_allowed": true,
+      "peak_total_bytes": 12659408896,
+      "policy": {
+        "path": "/weka/projects/jgray21/csu26/Genetics/resources/proticelli_full_data_v1_20261116/kolf_focus_v1_20261127/research_resource_policy.json",
+        "sha256": "6a04b1a3f485f02732d3af0c90ed7fb1141e3cdd702e2d6699974b564e668ee9"
+      },
+      "process_swap_peak_bytes": 0,
+      "profile": {
+        "path": "/weka/projects/jgray21/csu26/Genetics/resources/proticelli_full_data_v1_20261116/kolf_focus_v1_20261127/profiles/2175906_B-PG_0004/profile.json",
+        "sha256": "fa1bfb39040d9ead828636d47e12bd36ddcdd85ff51cde5d2e1f0ed9b1f830de"
+      },
+      "scope": "RESEARCH_EVALUATION_ONLY_NOT_32GB_DEPLOYMENT",
+      "seconds": null,
+      "status": "PASS_RESEARCH_EVALUATION_RESOURCE_EVIDENCE",
+      "swap_observed": false
+    },
+    {
+      "authorized_limit_bytes": 68719476736,
+      "deployment_32GB_qualified": false,
+      "deployment_qualification_claimed": false,
+      "job_id": "2175906",
+      "job_swap_peak_bytes": 0,
+      "kernel_job_swap_peak_bytes": 0,
+      "memory_limit_bytes": 68719476736,
+      "node": "ga137",
+      "nonzero_swap_recorded_allowed": true,
+      "peak_total_bytes": 12659408896,
+      "policy": {
+        "path": "/weka/projects/jgray21/csu26/Genetics/resources/proticelli_full_data_v1_20261116/kolf_focus_v1_20261127/research_resource_policy.json",
+        "sha256": "6a04b1a3f485f02732d3af0c90ed7fb1141e3cdd702e2d6699974b564e668ee9"
+      },
+      "process_swap_peak_bytes": 0,
+      "profile": {
+        "path": "/weka/projects/jgray21/csu26/Genetics/resources/proticelli_full_data_v1_20261116/kolf_focus_v1_20261127/profiles/2175906_B-SEQ_0005/profile.json",
+        "sha256": "066283f2c187067cb52389a504824a059b1383d1e2d893bee092e45a87845a20"
+      },
+      "scope": "RESEARCH_EVALUATION_ONLY_NOT_32GB_DEPLOYMENT",
+      "seconds": null,
+      "status": "PASS_RESEARCH_EVALUATION_RESOURCE_EVIDENCE",
+      "swap_observed": false
+    },
+    {
+      "authorized_limit_bytes": 68719476736,
+      "deployment_32GB_qualified": false,
+      "deployment_qualification_claimed": false,
+      "job_id": "2175906",
+      "job_swap_peak_bytes": 0,
+      "kernel_job_swap_peak_bytes": 0,
+      "memory_limit_bytes": 68719476736,
+      "node": "ga137",
+      "nonzero_swap_recorded_allowed": true,
+      "peak_total_bytes": 12659408896,
+      "policy": {
+        "path": "/weka/projects/jgray21/csu26/Genetics/resources/proticelli_full_data_v1_20261116/kolf_focus_v1_20261127/research_resource_policy.json",
+        "sha256": "6a04b1a3f485f02732d3af0c90ed7fb1141e3cdd702e2d6699974b564e668ee9"
+      },
+      "process_swap_peak_bytes": 0,
+      "profile": {
+        "path": "/weka/projects/jgray21/csu26/Genetics/resources/proticelli_full_data_v1_20261116/kolf_focus_v1_20261127/profiles/2175906_L-PG_0002/profile.json",
+        "sha256": "a3ae110a7eb0bcb32057753c4fd856e01d7906af77c147cceb47048514127e7d"
+      },
+      "scope": "RESEARCH_EVALUATION_ONLY_NOT_32GB_DEPLOYMENT",
+      "seconds": null,
+      "status": "PASS_RESEARCH_EVALUATION_RESOURCE_EVIDENCE",
+      "swap_observed": false
+    },
+    {
+      "authorized_limit_bytes": 68719476736,
+      "deployment_32GB_qualified": false,
+      "deployment_qualification_claimed": false,
+      "job_id": "2175906",
+      "job_swap_peak_bytes": 0,
+      "kernel_job_swap_peak_bytes": 0,
+      "memory_limit_bytes": 68719476736,
+      "node": "ga137",
+      "nonzero_swap_recorded_allowed": true,
+      "peak_total_bytes": 12659408896,
+      "policy": {
+        "path": "/weka/projects/jgray21/csu26/Genetics/resources/proticelli_full_data_v1_20261116/kolf_focus_v1_20261127/research_resource_policy.json",
+        "sha256": "6a04b1a3f485f02732d3af0c90ed7fb1141e3cdd702e2d6699974b564e668ee9"
+      },
+      "process_swap_peak_bytes": 0,
+      "profile": {
+        "path": "/weka/projects/jgray21/csu26/Genetics/resources/proticelli_full_data_v1_20261116/kolf_focus_v1_20261127/profiles/2175906_L-SEQ_0003/profile.json",
+        "sha256": "49abd59361f6bcf2583667e47ff87970b9909f5bba6f350bd5b1121d52b00867"
+      },
+      "scope": "RESEARCH_EVALUATION_ONLY_NOT_32GB_DEPLOYMENT",
+      "seconds": null,
+      "status": "PASS_RESEARCH_EVALUATION_RESOURCE_EVIDENCE",
+      "swap_observed": false
+    },
+    {
+      "authorized_limit_bytes": 68719476736,
+      "deployment_32GB_qualified": false,
+      "deployment_qualification_claimed": false,
+      "job_id": "2175906",
+      "job_swap_peak_bytes": 0,
+      "kernel_job_swap_peak_bytes": 0,
+      "memory_limit_bytes": 68719476736,
+      "node": "ga137",
+      "nonzero_swap_recorded_allowed": true,
+      "peak_total_bytes": 12659408896,
+      "policy": {
+        "path": "/weka/projects/jgray21/csu26/Genetics/resources/proticelli_full_data_v1_20261116/kolf_focus_v1_20261127/research_resource_policy.json",
+        "sha256": "6a04b1a3f485f02732d3af0c90ed7fb1141e3cdd702e2d6699974b564e668ee9"
+      },
+      "process_swap_peak_bytes": 0,
+      "profile": {
+        "path": "/weka/projects/jgray21/csu26/Genetics/resources/proticelli_full_data_v1_20261116/kolf_focus_v1_20261127/profiles/2175906_R0_0001/profile.json",
+        "sha256": "771c02ca7ab9acb47a0d5d347d999e6cec3ad6e3b881045fe4a756b2818ff50c"
+      },
+      "scope": "RESEARCH_EVALUATION_ONLY_NOT_32GB_DEPLOYMENT",
+      "seconds": null,
+      "status": "PASS_RESEARCH_EVALUATION_RESOURCE_EVIDENCE",
+      "swap_observed": false
+    },
+    {
+      "authorized_limit_bytes": 68719476736,
+      "deployment_32GB_qualified": false,
+      "deployment_qualification_claimed": false,
+      "job_id": "2175907",
+      "job_swap_peak_bytes": 0,
+      "kernel_job_swap_peak_bytes": 0,
+      "memory_limit_bytes": 68719476736,
+      "node": "ga140",
+      "nonzero_swap_recorded_allowed": true,
+      "peak_total_bytes": 12656156672,
+      "policy": {
+        "path": "/weka/projects/jgray21/csu26/Genetics/resources/proticelli_full_data_v1_20261116/kolf_focus_v1_20261127/research_resource_policy.json",
+        "sha256": "6a04b1a3f485f02732d3af0c90ed7fb1141e3cdd702e2d6699974b564e668ee9"
+      },
+      "process_swap_peak_bytes": 0,
+      "profile": {
+        "path": "/weka/projects/jgray21/csu26/Genetics/resources/proticelli_full_data_v1_20261116/kolf_focus_v1_20261127/profiles/2175907_B-PG_0004/profile.json",
+        "sha256": "d72514ca408fbfdfb04d52e9e6bef81a556e14e3f116c33730d27e1085a5d533"
+      },
+      "scope": "RESEARCH_EVALUATION_ONLY_NOT_32GB_DEPLOYMENT",
+      "seconds": null,
+      "status": "PASS_RESEARCH_EVALUATION_RESOURCE_EVIDENCE",
+      "swap_observed": false
+    },
+    {
+      "authorized_limit_bytes": 68719476736,
+      "deployment_32GB_qualified": false,
+      "deployment_qualification_claimed": false,
+      "job_id": "2175907",
+      "job_swap_peak_bytes": 0,
+      "kernel_job_swap_peak_bytes": 0,
+      "memory_limit_bytes": 68719476736,
+      "node": "ga140",
+      "nonzero_swap_recorded_allowed": true,
+      "peak_total_bytes": 12656156672,
+      "policy": {
+        "path": "/weka/projects/jgray21/csu26/Genetics/resources/proticelli_full_data_v1_20261116/kolf_focus_v1_20261127/research_resource_policy.json",
+        "sha256": "6a04b1a3f485f02732d3af0c90ed7fb1141e3cdd702e2d6699974b564e668ee9"
+      },
+      "process_swap_peak_bytes": 0,
+      "profile": {
+        "path": "/weka/projects/jgray21/csu26/Genetics/resources/proticelli_full_data_v1_20261116/kolf_focus_v1_20261127/profiles/2175907_B-SEQ_0005/profile.json",
+        "sha256": "8da4c58f73324671171fe4ac08dbf52f9c6a4e7de6592642ea51537e6f3f231d"
+      },
+      "scope": "RESEARCH_EVALUATION_ONLY_NOT_32GB_DEPLOYMENT",
+      "seconds": null,
+      "status": "PASS_RESEARCH_EVALUATION_RESOURCE_EVIDENCE",
+      "swap_observed": false
+    },
+    {
+      "authorized_limit_bytes": 68719476736,
+      "deployment_32GB_qualified": false,
+      "deployment_qualification_claimed": false,
+      "job_id": "2175907",
+      "job_swap_peak_bytes": 0,
+      "kernel_job_swap_peak_bytes": 0,
+      "memory_limit_bytes": 68719476736,
+      "node": "ga140",
+      "nonzero_swap_recorded_allowed": true,
+      "peak_total_bytes": 12656156672,
+      "policy": {
+        "path": "/weka/projects/jgray21/csu26/Genetics/resources/proticelli_full_data_v1_20261116/kolf_focus_v1_20261127/research_resource_policy.json",
+        "sha256": "6a04b1a3f485f02732d3af0c90ed7fb1141e3cdd702e2d6699974b564e668ee9"
+      },
+      "process_swap_peak_bytes": 0,
+      "profile": {
+        "path": "/weka/projects/jgray21/csu26/Genetics/resources/proticelli_full_data_v1_20261116/kolf_focus_v1_20261127/profiles/2175907_L-PG_0002/profile.json",
+        "sha256": "4bb9b7afc280578bd28e50b9f2ca626f187a34d3e239d549bc47defa97402c69"
+      },
+      "scope": "RESEARCH_EVALUATION_ONLY_NOT_32GB_DEPLOYMENT",
+      "seconds": null,
+      "status": "PASS_RESEARCH_EVALUATION_RESOURCE_EVIDENCE",
+      "swap_observed": false
+    },
+    {
+      "authorized_limit_bytes": 68719476736,
+      "deployment_32GB_qualified": false,
+      "deployment_qualification_claimed": false,
+      "job_id": "2175907",
+      "job_swap_peak_bytes": 0,
+      "kernel_job_swap_peak_bytes": 0,
+      "memory_limit_bytes": 68719476736,
+      "node": "ga140",
+      "nonzero_swap_recorded_allowed": true,
+      "peak_total_bytes": 12656156672,
+      "policy": {
+        "path": "/weka/projects/jgray21/csu26/Genetics/resources/proticelli_full_data_v1_20261116/kolf_focus_v1_20261127/research_resource_policy.json",
+        "sha256": "6a04b1a3f485f02732d3af0c90ed7fb1141e3cdd702e2d6699974b564e668ee9"
+      },
+      "process_swap_peak_bytes": 0,
+      "profile": {
+        "path": "/weka/projects/jgray21/csu26/Genetics/resources/proticelli_full_data_v1_20261116/kolf_focus_v1_20261127/profiles/2175907_L-SEQ_0003/profile.json",
+        "sha256": "d68cf8b65136de4454cbe42b721b121daf7e44b91b8579ae5b1363f0c8fcadb0"
+      },
+      "scope": "RESEARCH_EVALUATION_ONLY_NOT_32GB_DEPLOYMENT",
+      "seconds": null,
+      "status": "PASS_RESEARCH_EVALUATION_RESOURCE_EVIDENCE",
+      "swap_observed": false
+    },
+    {
+      "authorized_limit_bytes": 68719476736,
+      "deployment_32GB_qualified": false,
+      "deployment_qualification_claimed": false,
+      "job_id": "2175907",
+      "job_swap_peak_bytes": 0,
+      "kernel_job_swap_peak_bytes": 0,
+      "memory_limit_bytes": 68719476736,
+      "node": "ga140",
+      "nonzero_swap_recorded_allowed": true,
+      "peak_total_bytes": 12656156672,
+      "policy": {
+        "path": "/weka/projects/jgray21/csu26/Genetics/resources/proticelli_full_data_v1_20261116/kolf_focus_v1_20261127/research_resource_policy.json",
+        "sha256": "6a04b1a3f485f02732d3af0c90ed7fb1141e3cdd702e2d6699974b564e668ee9"
+      },
+      "process_swap_peak_bytes": 0,
+      "profile": {
+        "path": "/weka/projects/jgray21/csu26/Genetics/resources/proticelli_full_data_v1_20261116/kolf_focus_v1_20261127/profiles/2175907_R0_0001/profile.json",
+        "sha256": "e1ce40208860231a85901f854a858a313892d5e78d7a8481af2139796fc3ee18"
+      },
+      "scope": "RESEARCH_EVALUATION_ONLY_NOT_32GB_DEPLOYMENT",
+      "seconds": null,
+      "status": "PASS_RESEARCH_EVALUATION_RESOURCE_EVIDENCE",
+      "swap_observed": false
+    },
+    {
+      "authorized_limit_bytes": 68719476736,
+      "deployment_32GB_qualified": false,
+      "deployment_qualification_claimed": false,
+      "job_id": "2175908",
+      "job_swap_peak_bytes": 0,
+      "kernel_job_swap_peak_bytes": 0,
+      "memory_limit_bytes": 68719476736,
+      "node": "ga143",
+      "nonzero_swap_recorded_allowed": true,
+      "peak_total_bytes": 12640161792,
+      "policy": {
+        "path": "/weka/projects/jgray21/csu26/Genetics/resources/proticelli_full_data_v1_20261116/kolf_focus_v1_20261127/research_resource_policy.json",
+        "sha256": "6a04b1a3f485f02732d3af0c90ed7fb1141e3cdd702e2d6699974b564e668ee9"
+      },
+      "process_swap_peak_bytes": 0,
+      "profile": {
+        "path": "/weka/projects/jgray21/csu26/Genetics/resources/proticelli_full_data_v1_20261116/kolf_focus_v1_20261127/profiles/2175908_B-PG_0004/profile.json",
+        "sha256": "275fe94f1e33ac2f8e494b9a8fdc9da110e5800ad30f37d20e1c842d12a21d78"
+      },
+      "scope": "RESEARCH_EVALUATION_ONLY_NOT_32GB_DEPLOYMENT",
+      "seconds": null,
+      "status": "PASS_RESEARCH_EVALUATION_RESOURCE_EVIDENCE",
+      "swap_observed": false
+    },
+    {
+      "authorized_limit_bytes": 68719476736,
+      "deployment_32GB_qualified": false,
+      "deployment_qualification_claimed": false,
+      "job_id": "2175908",
+      "job_swap_peak_bytes": 0,
+      "kernel_job_swap_peak_bytes": 0,
+      "memory_limit_bytes": 68719476736,
+      "node": "ga143",
+      "nonzero_swap_recorded_allowed": true,
+      "peak_total_bytes": 12640161792,
+      "policy": {
+        "path": "/weka/projects/jgray21/csu26/Genetics/resources/proticelli_full_data_v1_20261116/kolf_focus_v1_20261127/research_resource_policy.json",
+        "sha256": "6a04b1a3f485f02732d3af0c90ed7fb1141e3cdd702e2d6699974b564e668ee9"
+      },
+      "process_swap_peak_bytes": 0,
+      "profile": {
+        "path": "/weka/projects/jgray21/csu26/Genetics/resources/proticelli_full_data_v1_20261116/kolf_focus_v1_20261127/profiles/2175908_B-SEQ_0005/profile.json",
+        "sha256": "ad939ce3122af144e7f82fe4a7435eb8818a9f73bc009f631d5130dbd6c04611"
+      },
+      "scope": "RESEARCH_EVALUATION_ONLY_NOT_32GB_DEPLOYMENT",
+      "seconds": null,
+      "status": "PASS_RESEARCH_EVALUATION_RESOURCE_EVIDENCE",
+      "swap_observed": false
+    },
+    {
+      "authorized_limit_bytes": 68719476736,
+      "deployment_32GB_qualified": false,
+      "deployment_qualification_claimed": false,
+      "job_id": "2175908",
+      "job_swap_peak_bytes": 0,
+      "kernel_job_swap_peak_bytes": 0,
+      "memory_limit_bytes": 68719476736,
+      "node": "ga143",
+      "nonzero_swap_recorded_allowed": true,
+      "peak_total_bytes": 12640161792,
+      "policy": {
+        "path": "/weka/projects/jgray21/csu26/Genetics/resources/proticelli_full_data_v1_20261116/kolf_focus_v1_20261127/research_resource_policy.json",
+        "sha256": "6a04b1a3f485f02732d3af0c90ed7fb1141e3cdd702e2d6699974b564e668ee9"
+      },
+      "process_swap_peak_bytes": 0,
+      "profile": {
+        "path": "/weka/projects/jgray21/csu26/Genetics/resources/proticelli_full_data_v1_20261116/kolf_focus_v1_20261127/profiles/2175908_L-PG_0002/profile.json",
+        "sha256": "fffb847b8b987abfb566c6392d67b8640842b51691387f4bfd5d9dab8bf862f3"
+      },
+      "scope": "RESEARCH_EVALUATION_ONLY_NOT_32GB_DEPLOYMENT",
+      "seconds": null,
+      "status": "PASS_RESEARCH_EVALUATION_RESOURCE_EVIDENCE",
+      "swap_observed": false
+    },
+    {
+      "authorized_limit_bytes": 68719476736,
+      "deployment_32GB_qualified": false,
+      "deployment_qualification_claimed": false,
+      "job_id": "2175908",
+      "job_swap_peak_bytes": 0,
+      "kernel_job_swap_peak_bytes": 0,
+      "memory_limit_bytes": 68719476736,
+      "node": "ga143",
+      "nonzero_swap_recorded_allowed": true,
+      "peak_total_bytes": 12640161792,
+      "policy": {
+        "path": "/weka/projects/jgray21/csu26/Genetics/resources/proticelli_full_data_v1_20261116/kolf_focus_v1_20261127/research_resource_policy.json",
+        "sha256": "6a04b1a3f485f02732d3af0c90ed7fb1141e3cdd702e2d6699974b564e668ee9"
+      },
+      "process_swap_peak_bytes": 0,
+      "profile": {
+        "path": "/weka/projects/jgray21/csu26/Genetics/resources/proticelli_full_data_v1_20261116/kolf_focus_v1_20261127/profiles/2175908_L-SEQ_0003/profile.json",
+        "sha256": "2ffe254964191022ad4257755eb8db416dbfd629fda978fbed35af5134cfa24b"
+      },
+      "scope": "RESEARCH_EVALUATION_ONLY_NOT_32GB_DEPLOYMENT",
+      "seconds": null,
+      "status": "PASS_RESEARCH_EVALUATION_RESOURCE_EVIDENCE",
+      "swap_observed": false
+    },
+    {
+      "authorized_limit_bytes": 68719476736,
+      "deployment_32GB_qualified": false,
+      "deployment_qualification_claimed": false,
+      "job_id": "2175908",
+      "job_swap_peak_bytes": 0,
+      "kernel_job_swap_peak_bytes": 0,
+      "memory_limit_bytes": 68719476736,
+      "node": "ga143",
+      "nonzero_swap_recorded_allowed": true,
+      "peak_total_bytes": 12640161792,
+      "policy": {
+        "path": "/weka/projects/jgray21/csu26/Genetics/resources/proticelli_full_data_v1_20261116/kolf_focus_v1_20261127/research_resource_policy.json",
+        "sha256": "6a04b1a3f485f02732d3af0c90ed7fb1141e3cdd702e2d6699974b564e668ee9"
+      },
+      "process_swap_peak_bytes": 0,
+      "profile": {
+        "path": "/weka/projects/jgray21/csu26/Genetics/resources/proticelli_full_data_v1_20261116/kolf_focus_v1_20261127/profiles/2175908_R0_0001/profile.json",
+        "sha256": "6ba3e9fed48fd99b61aaf1a1d5a4833fd304accfc644b85f96201a904600b677"
+      },
+      "scope": "RESEARCH_EVALUATION_ONLY_NOT_32GB_DEPLOYMENT",
+      "seconds": null,
+      "status": "PASS_RESEARCH_EVALUATION_RESOURCE_EVIDENCE",
+      "swap_observed": false
+    }
+  ],
+  "peak_total_job_bytes": 12659408896
+}
