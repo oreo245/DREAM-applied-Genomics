@@ -5,7 +5,7 @@ No inference, rescoring or resampling: every plotted number is a saved value
 (Fig 4 divides saved differences by R0's saved mean to show percent change).
 
     python -m pip install matplotlib
-    python make_figures.py
+    python figures/make_figures.py
 
 Model names: R0 = unchanged pretrained CELL-Diff, end to end (baseline).
 Adapted models: frozen CELL-Diff sequence encoder (+ PEGASUS for PG)
@@ -25,10 +25,10 @@ import matplotlib
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt  # noqa: E402
 
-ROOT = Path(__file__).resolve().parent
+ROOT = Path(__file__).resolve().parent.parent
 KOLF = ROOT / "results" / "kolf_full_v1"
 BROAD = ROOT / "results" / "broad_cap_quality_v1"
-OUT = ROOT / "figures"
+OUT = Path(__file__).resolve().parent
 
 NOMINEE, BASELINE = "L-PG", "R0"
 BLUE, DARK, LIGHT = "#257de0", "#4a4a4a", "#b0b0b0"
