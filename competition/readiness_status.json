@@ -1,0 +1,356 @@
+{
+  "KOLF_followup": {
+    "TEST_model_selection": false,
+    "all_producer_states": "COMPLETED_0_0",
+    "archived_launch_snapshot": {
+      "CPU_preflight": {
+        "exit_code": "0:0",
+        "job_id": "2175852",
+        "receipt_path": "/weka/projects/jgray21/csu26/Genetics/resources/proticelli_full_data_v1_20261116/kolf_focus_v1_20261127/preflight.json",
+        "receipt_sha256": "3534fa176a7e16722cedbf73e1732ba293697a52389ccf8ec9364bc74ab2a4a5",
+        "state": "COMPLETED",
+        "test_receipt_path": "/weka/projects/jgray21/csu26/Genetics/resources/proticelli_full_data_v1_20261116/kolf_focus_v1_20261127/preflight_tests.xml",
+        "test_receipt_sha256": "48d9d1b7470f4c99ccc4c07bed73e94f1a53b508fb72630e90c09a6dcb1c4913",
+        "tests_passed": 50
+      },
+      "ETA_limitations": "Provisional from previous43-image KOLF timing metadata; excludes final CPU reopening/scoring and later queue/recovery delays; not a completion guarantee",
+      "GPU_array_job": "2175899",
+      "GPU_array_tasks": [
+        "2175899_0",
+        "2175899_1",
+        "2175899_2",
+        "2175899_3",
+        "2175899_4"
+      ],
+      "GPU_hardware": "NVIDIA A100 SXM; research qualification, not L4",
+      "GPU_nodes": [
+        "ga134",
+        "ga137",
+        "ga140",
+        "ga143",
+        "ga143"
+      ],
+      "GPU_tasks_observed_running": 5,
+      "artifact_root": "/weka/projects/jgray21/csu26/Genetics/resources/proticelli_full_data_v1_20261116/kolf_focus_v1_20261127",
+      "completion_claimed": false,
+      "coordinator_job": "2175900",
+      "coordinator_observed_state": "RUNNING",
+      "historical_snapshot_superseded_by_current_results": true,
+      "inference_compute_estimate_hours": [
+        6,
+        9
+      ],
+      "log_root": "/weka/home/jhu/csu26/DREAM_kolf_focus_20261127/slurm_logs",
+      "new_predictions_completed_not_reported_in_this_snapshot": true,
+      "new_predictions_required_at_launch": 16365,
+      "new_predictions_required_at_launch_by_model": {
+        "B-PG": 2593,
+        "B-SEQ": 3443,
+        "L-PG": 3443,
+        "L-SEQ": 3443,
+        "R0": 3443
+      },
+      "new_scores_claimed": false,
+      "observed_at_utc": "2026-11-28T01:33:13.704568+00:00",
+      "optional_SubCell": {
+        "GPU_gate": "Main17430-prediction report complete, global user GPU queue empty; then at most1A100",
+        "GPU_qualification_executed": false,
+        "dependency_overlay": "/weka/projects/jgray21/csu26/Genetics/resources/proticelli_full_data_v1_20261116/kolf_focus_v1_20261127/subcell_dependencies_v1",
+        "documentation": "Recovery CPU job `2176005` completed successfully: 17 native-v2 synthetic tests passed in 2.95 seconds, and its separate protocol was locked before any VAL/TEST features. The first attempt, `2175967`, remains preserved as FAILED (missing `cv2`; arithmetic qualification was not reached). OpenCV is isolated under `subcell_dependencies_v1`; the pinned main environment is unchanged. Watcher CPU job `2176012` was submitted with `afterok:2176005`. It may request one A100 only after the complete 17,430-prediction main report and an empty global GPU queue. Native-v2 GPU/VAL qualification and feature extraction have **not run** and remain unqualified. The optional controller separately passed 17 synthetic scheduling/gate tests; these are distinct from the native-v2 17, main-source 50, historical source 27 and package 70 receipts, and overlap must not be summed.",
+        "feature_extraction_executed": false,
+        "generator_changed": false,
+        "main_environment_modified": false,
+        "native_v2_synthetic_test_seconds": 2.95,
+        "native_v2_synthetic_tests_passed": 17,
+        "optional_controller_synthetic_tests_passed": 17,
+        "original_version1_specification": "PRESERVED_UNQUALIFIED_PREPROCESSING_PRECISION_DIAGNOSTIC",
+        "prior_failed_CPU_attempt": {
+          "cause": "Missing cv2; native-v2 arithmetic gate was not reached",
+          "exit_code": "1:0",
+          "job_id": "2175967",
+          "state": "FAILED",
+          "tests_failed": 4,
+          "tests_passed": 13
+        },
+        "protocol": {
+          "path": "/weka/projects/jgray21/csu26/Genetics/resources/proticelli_full_data_v1_20261116/kolf_focus_v1_20261127/subcell_native_v2/protocol.json",
+          "sha256": "b610a3716afeb2110815c77be1945c1a9f840e7d2bb25173b61e19da4e2e4f00"
+        },
+        "protocol_locked_before_VAL_TEST_features": true,
+        "recovery_CPU_exit_code": "0:0",
+        "recovery_CPU_job_id": "2176005",
+        "recovery_CPU_state": "COMPLETED",
+        "status": "CPU_PREPARED_LOCKED_AWAITING_POST_MAIN_GPU_QUALIFICATION",
+        "synthetic_test_counts_are_separate_receipts_not_summed": true,
+        "tolerances_relaxed": false,
+        "watcher_CPU_job_id": "2176012",
+        "watcher_dependency": "afterok:2176005"
+      },
+      "reused_predictions_at_launch": 1065,
+      "reused_predictions_by_model": {
+        "B-PG": 893,
+        "B-SEQ": 43,
+        "L-PG": 43,
+        "L-SEQ": 43,
+        "R0": 43
+      },
+      "source_commit": "fcacadb253a8a93568b95af6a26524a2882de53a",
+      "source_worktree": "/weka/projects/jgray21/csu26/Genetics/md-cell-diff-kolf-focus-v1",
+      "status": "RUNNING_GPU_INFERENCE",
+      "total_required_predictions": 17430
+    },
+    "authorized": true,
+    "completion_claimed": true,
+    "finalizer_job": "2183906",
+    "images_per_model": 3486,
+    "independent_components": 14,
+    "metric_spec_sha256": "0c6a14feb2148182e6d231efa6f52646c2d2a1a5b5d8c3f48725fe98ab1ef7aa",
+    "models": [
+      "B-PG",
+      "B-SEQ",
+      "L-PG",
+      "L-SEQ",
+      "R0"
+    ],
+    "new_scores_claimed": true,
+    "new_training_authorized": false,
+    "protein_groups": 14,
+    "protocol": "competition/KOLF_EVALUATION.md",
+    "report_job": "2183905",
+    "required_predictions": 17430,
+    "results": "results/kolf_full_v1/README.md",
+    "sampling_seed": 17,
+    "status": "COMPLETE"
+  },
+  "L4_qualified": false,
+  "broader_cap_CPU_quality_followup": {
+    "CPUs": 18,
+    "GPUs": 0,
+    "Slurm_preflight_executed": true,
+    "SubCell_included": false,
+    "archived_launch_snapshot": {
+      "estimate_timezone": "America/New_York",
+      "reason": "Priority",
+      "scheduler_estimated_start": "2026-11-28T00:11:00-05:00",
+      "status": "PENDING"
+    },
+    "artifact_root": "/weka/projects/jgray21/csu26/Genetics/resources/proticelli_full_data_v1_20261116/broad_cap_quality_v1_20261127",
+    "chunk_images": 64,
+    "completion_claimed": true,
+    "estimate_timezone": "America/New_York",
+    "image_threads": 4,
+    "images_per_model": 12588,
+    "independent_components": 875,
+    "job_id": "2176593",
+    "local_new_source_synthetic_tests_passed": 62,
+    "maximum_segments": 2,
+    "memory_GiB": 64,
+    "models": [
+      "B-PG",
+      "B-SEQ",
+      "L-PG",
+      "L-SEQ",
+      "R0",
+      "TRAIN-MEAN",
+      "TRAIN-NEAREST"
+    ],
+    "new_generation": false,
+    "new_results_claimed": true,
+    "old_pixel_scores_recomputed": false,
+    "protein_groups": 1049,
+    "reason": null,
+    "results": "results/broad_cap_quality_v1/README.md",
+    "saved_predictions": 88116,
+    "source_commit": "b8188ded58869a15a295a262f5967c08ae5150ff",
+    "source_worktree": "/weka/projects/jgray21/csu26/Genetics/md-cell-diff-broad-cap-quality-v1",
+    "status": "COMPLETE",
+    "uncapped_sweep_resumed": false,
+    "verified_predictions": 88116,
+    "walltime_hours": 24
+  },
+  "candidate_policy": {
+    "adapted_nominee": "L-PG",
+    "mechanistic_control": "L-SEQ and B-SEQ within their fixed adaptation families; report all four adapted endpoints",
+    "reference": "R0 unchanged CELL-Diff",
+    "selection_basis": "Highest full-VAL protein mean among four adapted endpoints; not selected using TEST"
+  },
+  "checkpoint_weights_changed": false,
+  "cold_hidden_sequence_pipeline_qualified": false,
+  "completed_broad_quality": {
+    "job_id": "2176593",
+    "predictions": 88116,
+    "results": "results/broad_cap_quality_v1/README.md",
+    "status": "COMPLETE"
+  },
+  "current_submission_status": "RUNNING_GPU_INFERENCE",
+  "fresh_TEST_targets_rescored": false,
+  "graphs_created": false,
+  "new_readiness_GPU_jobs_submitted_at_initial_stop_snapshot": 0,
+  "normalizer_refitted": false,
+  "official_final_score_implemented": false,
+  "optional_SubCell": {
+    "GPU_job": {
+      "CPUs": 12,
+      "elapsed": "00:08:19",
+      "exit_code": "1:0",
+      "job_id": "2184524",
+      "node": "ga142",
+      "requested_memory": "64G",
+      "state": "FAILED"
+    },
+    "VAL_qualification": {
+      "checks": {
+        "batch1_vs_batch4": {
+          "atol": 1e-06,
+          "max_absolute_error": 3.814697265625e-06,
+          "pass": true,
+          "rtol": 1e-05
+        },
+        "protein_zero": {
+          "pass": true,
+          "per_image_max_feature_change": [
+            1.8098506927490234,
+            2.197054862976074,
+            2.4591426849365234,
+            1.5114336013793945,
+            2.00059175491333,
+            2.5225157737731934,
+            2.164776086807251,
+            1.8430699110031128,
+            1.898584008216858,
+            1.5789592266082764,
+            1.5444164276123047,
+            2.2558577060699463,
+            1.6448163986206055,
+            2.207813024520874
+          ],
+          "threshold": 1e-07
+        },
+        "repeat": {
+          "atol": 1e-06,
+          "bitexact": true,
+          "max_absolute_error": 0.0,
+          "pass": true,
+          "rtol": 1e-05
+        },
+        "source_preprocessing": {
+          "bitexact": true,
+          "fixtures": [
+            {
+              "atol": 1e-06,
+              "bitexact": true,
+              "lower": 0,
+              "masked": true,
+              "max_absolute_error": 0.0,
+              "pass": true,
+              "rtol": 1e-05,
+              "upper": 255
+            },
+            {
+              "atol": 1e-06,
+              "bitexact": true,
+              "lower": 0,
+              "masked": true,
+              "max_absolute_error": 0.0,
+              "pass": true,
+              "rtol": 1e-05,
+              "upper": 17
+            },
+            {
+              "atol": 1e-06,
+              "bitexact": true,
+              "lower": 113,
+              "masked": false,
+              "max_absolute_error": 0.0,
+              "pass": true,
+              "rtol": 1e-05,
+              "upper": 119
+            },
+            {
+              "atol": 1e-06,
+              "bitexact": true,
+              "lower": 7,
+              "masked": false,
+              "max_absolute_error": 0.0,
+              "pass": true,
+              "rtol": 1e-05,
+              "upper": 8
+            }
+          ],
+          "pass": true
+        }
+      },
+      "groups": 14,
+      "hardware": "NVIDIA A100-SXM4-80GB",
+      "status": "PASS_SUBCELL_NATIVE_V2_VAL_ONLY_QUALIFICATION"
+    },
+    "broad_report_affected": false,
+    "complete_five_model_comparison": false,
+    "extraction_committed_coverage": {
+      "B-PG": 0,
+      "B-SEQ": 0,
+      "L-PG": 232,
+      "L-SEQ": 0,
+      "R0": 3486,
+      "TARGET": 3486
+    },
+    "failure": {
+      "action": "evaluate",
+      "all_finite": true,
+      "dtype": "float32",
+      "first_failing_sorted_record_index": 235,
+      "group_id": "protein_89f2d575cf1b153667a58ad4",
+      "local_guard": "/weka/home/jhu/csu26/DREAM_kolf_focus_20261127/subcell_native_v2/kolf_focus_subcell.py:280",
+      "local_range_check_scope": "Four records in failing batch232..235 only; not an exhaustive range census",
+      "maximum": 1.0359658002853394,
+      "minimum": 4.440199336386286e-05,
+      "outside_unit_fraction": 0.000675201416015625,
+      "outside_unit_percent": 0.0675201416015625,
+      "pixels_above_one": 177,
+      "pixels_below_zero": 0,
+      "prediction_SHA_matches_original_ledger": true,
+      "prediction_path": "/weka/projects/jgray21/csu26/Genetics/resources/proticelli_full_data_v1_20261116/kolf_focus_v1_20261127/evaluation/L-PG/predictions/eca5d9f2ac3d101ef73b3c333704b7cfe336c0b0444c8a2105e07715b4b65eee/seed_17.npy",
+      "preprocess_guard": "/weka/home/jhu/csu26/DREAM_kolf_focus_20261127/subcell_native_v2/kolf_focus_subcell.py:227",
+      "reason": "Saved prediction falls outside frozen unit scale.",
+      "sample_key": "KOLF|HPA008440.tar|HPA008440_KOLF2-1J_xoutx3yy2d",
+      "shape": [
+        512,
+        512
+      ]
+    },
+    "feature_scores_published": false,
+    "finalizer": {
+      "CPUs": 2,
+      "elapsed": "00:00:02",
+      "exit_code": "1:0",
+      "job_id": "2184525",
+      "node": "csr056",
+      "requested_memory": "6G",
+      "state": "FAILED"
+    },
+    "main_KOLF_affected": false,
+    "partial_feature_caches_preserved": true,
+    "predictions_clipped_or_regenerated": false,
+    "range_relaxed": false,
+    "source_diagnosis": {
+      "bytes": 8674,
+      "path": "/weka/home/jhu/csu26/DREAM_results_refresh_20261128/subcell_audit/diagnosis.json",
+      "sha256": "aab3cf9cca3a6525103deaf1940a1b5affbb45720cb6b207409f2f4411308e73"
+    },
+    "status": "BLOCKED_OPTIONAL_SUBCELL_NATIVE_V2_INPUT_RANGE"
+  },
+  "organizer_messages_sent": false,
+  "output_contract_conflict_resolved": false,
+  "priorities": [
+    "Locked all-five-model KOLF TEST coverage and quality diagnostics; no TEST tuning",
+    "Resolve authoritative output/scoring contract",
+    "Official biological and variability metrics when versioned",
+    "Offline cold-feature integration and real L4 qualification"
+  ],
+  "publication_or_submission_performed": false,
+  "running_GPU_jobs_after_initial_stop_snapshot": 0,
+  "schema_version": 1,
+  "status": "CORE_KOLF_AND_BROAD_QUALITY_COMPLETE_OPTIONAL_SUBCELL_BLOCKED_NOT_COMPETITION_CERTIFIED",
+  "uncapped_expansion": "STOPPED_BY_EXPLICIT_USER_REQUEST",
+  "updated_at": "2026-11-28T18:23:55.221474+00:00"
+}

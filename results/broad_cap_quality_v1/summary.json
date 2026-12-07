@@ -1,0 +1,37 @@
+{
+  "SubCell_complete": false,
+  "completion_receipt": {
+    "bytes": 1771,
+    "path": "/weka/projects/jgray21/csu26/Genetics/resources/proticelli_full_data_v1_20261116/broad_cap_quality_v1_20261127/completion_receipt.json",
+    "sha256": "2c46b77abf5d4a2cee6ccddb3802ff4637cb6b52a57792a13e536839062e1080"
+  },
+  "failures": 0,
+  "focus": "SECONDARY_BROADER_GENERALIZATION",
+  "graphs_created": false,
+  "images_per_model": 12588,
+  "independent_components": 875,
+  "independent_confirmation": false,
+  "models": [
+    "B-PG",
+    "B-SEQ",
+    "L-PG",
+    "L-SEQ",
+    "R0",
+    "TRAIN-MEAN",
+    "TRAIN-NEAREST"
+  ],
+  "no_training_or_TEST_selection": true,
+  "official_competition_score": false,
+  "predictions_reopened": 88116,
+  "previously_examined_TEST_groups": true,
+  "protein_groups": 1049,
+  "report": {
+    "bytes": 55384,
+    "path": "/weka/projects/jgray21/csu26/Genetics/resources/proticelli_full_data_v1_20261116/broad_cap_quality_v1_20261127/reports/result.json",
+    "sha256": "7ad93c0e2dc031f48a2f15458d092f0f8cad8e0bab7fd08f34313bf5066fbcfd"
+  },
+  "report_job_id": "2176593",
+  "sampling_seed": 17,
+  "seconds": 3754.6698636389337,
+  "status": "COMPLETE_BROAD_CAP_QUALITY_REPORT"
+}

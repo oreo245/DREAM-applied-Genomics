@@ -1,0 +1,86 @@
+{
+  "schema_version": 1,
+  "audit_at": "2026-11-27T19:54:56.494256-05:00",
+  "github_current_revision": "90c8baf6cabd7bcacade0adb20e5c51a9b77901e",
+  "research_public_benchmark_revision": "cefc48721e2788d3339c8f99e213c5e38cee1c4f",
+  "all_eight_public_benchmark_python_files_byte_identical": true,
+  "metrics": [
+    {
+      "item": "Public MAE/RMSE/maximum-error/cosine benchmark",
+      "availability": "AVAILABLE_PUBLIC_EXECUTABLE",
+      "current_project_evidence": "Used by completed local reports",
+      "important_limit": "Pixel benchmark is not evidence of the finalized four-dimension competition score",
+      "source": "https://github.com/cm4ai-anvil-dream-challenge/anvil-dream-participant/blob/90c8baf6cabd7bcacade0adb20e5c51a9b77901e/benchmarking/score.py"
+    },
+    {
+      "item": "Location",
+      "availability": "DESCRIBED_IMPLEMENTATION_NOT_ESTABLISHED",
+      "current_project_evidence": "No official implementation/calibration identified in inspected participant release",
+      "important_limit": "Compartment fidelity cannot be certified from public pixel score alone",
+      "source": "https://www.synapse.org/Synapse:syn77349038/wiki/643944"
+    },
+    {
+      "item": "Arrangement",
+      "availability": "DESCRIBED_IMPLEMENTATION_NOT_ESTABLISHED",
+      "current_project_evidence": "No official implementation/calibration identified in inspected participant release",
+      "important_limit": "Do not rename cosine or pixel errors as the official pattern metric",
+      "source": "https://www.synapse.org/Synapse:syn77349038/wiki/643944"
+    },
+    {
+      "item": "Realism",
+      "availability": "DESCRIBED_IMPLEMENTATION_NOT_ESTABLISHED",
+      "current_project_evidence": "No official implementation/calibration identified in inspected participant release",
+      "important_limit": "No official realism value follows from our current score",
+      "source": "https://www.synapse.org/Synapse:syn77349038/wiki/643944"
+    },
+    {
+      "item": "Variability",
+      "availability": "DESCRIBED_IMPLEMENTATION_NOT_ESTABLISHED",
+      "current_project_evidence": "Latest local capped evaluation has one sampling seed17",
+      "important_limit": "Single draw per cell cannot measure within-cell stochastic diversity",
+      "source": "https://www.synapse.org/Synapse:syn77349038/wiki/643944"
+    },
+    {
+      "item": "SubCell feature-based fidelity",
+      "availability": "PLANNED_CHALLENGE_METHOD_NOT_SPECIFIED",
+      "current_project_evidence": "Challenge text plans feature comparisons; no versioned challenge implementation/weights found in inspected public benchmark",
+      "important_limit": "Availability of an external SubCell encoder does not supply the official distance/calibration/aggregation protocol",
+      "source": "https://github.com/cm4ai-anvil-dream-challenge/anvil-dream-participant/blob/90c8baf6cabd7bcacade0adb20e5c51a9b77901e/docs/challenge.md"
+    },
+    {
+      "item": "Final four-dimension weighting and calibration",
+      "availability": "NOT_ESTABLISHED_FROM_PUBLIC_ARTIFACTS",
+      "current_project_evidence": "Organizer describes calibrated simple-guess/real-cell anchors and fixed weighting without concrete formulas",
+      "important_limit": "Do not invent weights, calibrations or a final leaderboard score",
+      "source": "https://www.synapse.org/Synapse:syn77349038/wiki/643944"
+    },
+    {
+      "item": "Mask scoring/output encoding",
+      "availability": "OFFICIAL_SOURCE_CONFLICT",
+      "current_project_evidence": "Synapse PNG uint8/mask scoring; GitHub float32 TIFF/full-grid scoring",
+      "important_limit": "Keep explicit source profiles; no silent authoritative choice",
+      "source": "https://github.com/cm4ai-anvil-dream-challenge/anvil-dream-participant/blob/90c8baf6cabd7bcacade0adb20e5c51a9b77901e/docs/contract.md"
+    },
+    {
+      "item": "Masked pixel diagnostic on VAL",
+      "availability": "FEASIBLE_RESEARCH_DIAGNOSTIC",
+      "current_project_evidence": "Existing VAL arrays and masks can support a separately named diagnostic",
+      "important_limit": "Use mask.sum() as the denominator, not fixed512x512 count; does not become official scoring",
+      "source": "https://github.com/cm4ai-anvil-dream-challenge/anvil-dream-participant/blob/90c8baf6cabd7bcacade0adb20e5c51a9b77901e/benchmarking/evaluation.py"
+    }
+  ],
+  "official_final_competition_score_computable_from_inspected_public_release": false,
+  "claim_scope": "Inspected public participant repository and current organizer Synapse documents only; private organizer implementations unknown",
+  "candidate_policy": {
+    "reference": "R0 unchanged CELL-Diff, retained as fixed comparator",
+    "adapted_validation_nominee": "L-PG",
+    "nomination_rule": "Highest full-VAL protein-group mean among four fixed adapted endpoints",
+    "validation_nominee_score": 0.49411421446520093,
+    "source_sha256": "728dd63946e2096af507be0fa76f109132972b1f07b38352593135f444e34559",
+    "TEST_scores_used_to_nominate": false
+  },
+  "actual_scoring_or_inference_performed": false,
+  "new_jobs_submitted": 0,
+  "graphs_created": 0,
+  "organizer_questions_sent": false
+}

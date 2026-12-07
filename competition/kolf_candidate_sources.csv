@@ -1,0 +1,7 @@
+source,antibody,available_source_FOVs,challenge_KOLF_images,HPA_manifest_target_genes,status,blocking_requirements
+HPA v26,HPA037677,2,0,ENSG00000198218;ENSG00000290315,POTENTIAL_ONLY_AMBIGUOUS_MULTI_TARGET,Resolve two-protein antibody target; obtain original four-channel pixels and masks; match FOV/pixel ancestry; exact sequence and frozen split/homology audit.
+HPA v26,HPA060092,2,0,ENSG00000132612;ENSG00000260914,POTENTIAL_ONLY_AMBIGUOUS_MULTI_TARGET_NO_STAINING,Same target/sequence/duplicate/spatial qualification; source calls KOLF staining absent.
+HPA v26,HPA028760,2,208,ENSG00000154803,ALREADY_REPRESENTED_PROTEIN_POSSIBLE_FOV_DUPLICATION,Do not count as extra independent protein. FOV hashes cannot be reconciled from webpage alone.
+Official preprocessing examples,HPA048321;HPA060287,2,0,not admitted to frozen cohort,57_NEGATIVE_CONTROL_CROPS_NOT_ELIGIBILITY_QUALIFIED,"Both source antibodies have no specific KOLF staining; sequence/labels, reference normalization, FOV/duplicate and split audit required."
+CM4AI June2026 Dataverse v2,not applicable,0,0,not applicable,NO_EXTRA_KOLF_IF_RELEASE_FOUND,"IF archives are MDA-MB-468. KOLF archives are mass spectrometry / perturb-seq, not fluorescence targets."
+Lundberg lab cell-cycle dataset documentation,CDT1;GMNN,unknown,0,not publicly enumerated,UNPUBLISHED_LAB_STORAGE_NOT_VERIFIED_PUBLIC_CANDIDATE,No public downloadable release/row roster verified; inconsistent ER availability and imaging scale; do not assume access or image counts.

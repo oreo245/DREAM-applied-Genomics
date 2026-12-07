@@ -1,0 +1,22 @@
+{
+  "GPU_types_advertised": [
+    "2g.20gb",
+    "a100",
+    "b200",
+    "b300",
+    "h100",
+    "h200",
+    "l40s",
+    "rtx_pro_6000"
+  ],
+  "actual_L4_advertised": false,
+  "checked_at": "2026-11-27T19:57:10-05:00",
+  "command": [
+    "/opt/mprov/cloack/slurm/current/bin/sinfo",
+    "-N",
+    "-h",
+    "-o",
+    "%N|%G"
+  ],
+  "note": "L40S is not L4; this is hardware availability, not numerical qualification."
+}

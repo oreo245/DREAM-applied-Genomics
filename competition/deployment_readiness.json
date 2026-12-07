@@ -1,0 +1,493 @@
+{
+  "A100_GPU_peaks": {
+    "L-PG": {
+      "GPU_peak_allocated_bytes": 3424605184,
+      "GPU_peak_reserved_bytes": 4292870144
+    },
+    "L-SEQ": {
+      "GPU_peak_allocated_bytes": 3424605184,
+      "GPU_peak_reserved_bytes": 4292870144
+    },
+    "R0": {
+      "GPU_peak_allocated_bytes": 8074159104,
+      "GPU_peak_reserved_bytes": 10414456832
+    }
+  },
+  "actual_L4_inventory_as_of": "2026-11-27T19:57:38.472891-05:00",
+  "actual_L4_nodes_advertised": [],
+  "blockers": [
+    "Official scoring formula remains incomplete; existing scores are full-grid publicpixelbenchmark",
+    "Official Synapse PNG/mask vsGitHub TIFF/fullgrid contract conflict requiresresolution",
+    "No actualL4node advertised inliveSkipjack inventory; A100peaks donotcertifyL4",
+    "Current ProtiCelli researchentrypointrequiresprequalifiedH/Dcache; coldextractorcomponents exist butnotintegrated/qualifiedforarbitraryhiddenrecords",
+    "Hidden sequencesoutsidecanonicalAA1..2048 ormultirecordFASTAremainunsupported byfrozenmodelscope",
+    "FullofflinecontainerWDLweights/75GBSSD budget andcoldfeature32GBhostRAM notqualified",
+    "Upstreampretrainingmembership,headtrainingpreprocessing and checkpointterms remainunresolved"
+  ],
+  "competition_qualified": false,
+  "coverage": {
+    "CAP12": {
+      "HPA_KOLF_group_overlap": 14,
+      "images": {
+        "HPA": 12545,
+        "KOLF": 43
+      },
+      "independent_components": {
+        "HPA": 875,
+        "KOLF": 14
+      },
+      "not_new_evaluation": true,
+      "protein_groups": {
+        "HPA": 1049,
+        "KOLF": 14
+      },
+      "source_manifest": "capped_test12_v1/manifest.csv",
+      "unique_sequences": {
+        "HPA": 1059,
+        "KOLF": 14
+      }
+    },
+    "FULL_TEST_ROSTER": {
+      "HPA_KOLF_group_overlap": 14,
+      "images": {
+        "HPA": 112596,
+        "KOLF": 3486
+      },
+      "independent_components": {
+        "HPA": 875,
+        "KOLF": 14
+      },
+      "not_new_evaluation": true,
+      "protein_groups": {
+        "HPA": 1049,
+        "KOLF": 14
+      },
+      "source_manifest": "fresh_test.csv",
+      "unique_sequences": {
+        "HPA": 1059,
+        "KOLF": 14
+      }
+    },
+    "VAL": {
+      "HPA_KOLF_group_overlap": 14,
+      "images": {
+        "HPA": 111383,
+        "KOLF": 3022
+      },
+      "independent_components": {
+        "HPA": 875,
+        "KOLF": 14
+      },
+      "not_new_evaluation": true,
+      "protein_groups": {
+        "HPA": 1040,
+        "KOLF": 14
+      },
+      "source_manifest": "full_val.csv",
+      "unique_sequences": {
+        "HPA": 1046,
+        "KOLF": 14
+      }
+    }
+  },
+  "created_at": "2026-11-27T19:57:12.207899-05:00",
+  "cross_role_metadata_overlap": {
+    "CAP12_vs_FULL_TEST_ROSTER": {
+      "components": {
+        "HPA": 875,
+        "KOLF": 14
+      },
+      "groups": {
+        "HPA": 1049,
+        "KOLF": 14
+      },
+      "sequences": {
+        "HPA": 1059,
+        "KOLF": 14
+      }
+    },
+    "VAL_vs_CAP12": {
+      "components": {
+        "HPA": 0,
+        "KOLF": 0
+      },
+      "groups": {
+        "HPA": 0,
+        "KOLF": 0
+      },
+      "sequences": {
+        "HPA": 0,
+        "KOLF": 0
+      }
+    },
+    "VAL_vs_FULL_TEST_ROSTER": {
+      "components": {
+        "HPA": 0,
+        "KOLF": 0
+      },
+      "groups": {
+        "HPA": 0,
+        "KOLF": 0
+      },
+      "sequences": {
+        "HPA": 0,
+        "KOLF": 0
+      }
+    }
+  },
+  "fresh_inventory_verified": true,
+  "host_RAM": "No new profiling in this metadata-only audit; existing memory repair/research runs do not establish L4/container cold inference <32GB. Whole-job deployment RAM, swap and cache accounting remain qualification requirements.",
+  "no_images_or_new_scores_or_graphs_generated": true,
+  "offline_asset_lower_bound_bytes": {
+    "L-PG": 32550299466,
+    "L-SEQ": 8717678593,
+    "R0": 6860232072,
+    "combined_R0_LPG_LSEQ": 32731458057
+  },
+  "role_overlap_interpretation": "VAL and TEST KOLF sets are disjoint. CAP12 reuses TEST identities. Each role has14KOLF groups; HPA/KOLF domains overlap within each role.",
+  "saved_A100_stress_qualification": {
+    "L-PG": {
+      "note": "Synthetic H/descriptor inputs at2048, not actual cold sequence extraction. Existing A100 qualification only.",
+      "selected_policy": {
+        "batch_size": 1,
+        "checkpoint_specific": true,
+        "executor": "batched",
+        "maximum_qualified_batch_size_at_length2048": 1,
+        "maximum_qualified_sequence_length": 2048,
+        "minimum_qualified_sequence_length": 1,
+        "qualification_status": "PASS_IMAGE_RNG_CONDITIONING_PARITY",
+        "seconds_per_image": 3.3149187806247937,
+        "speedup_vs_native": 1.0124714187167116
+      },
+      "source_result": "/weka/projects/jgray21/csu26/Genetics/resources/proticelli_full_data_v1_20261116/evaluation/batching/models/L-PG/result.json",
+      "synthetic_stress_cases": [
+        {
+          "new_scientific_data": false,
+          "sequence_feature_extraction_claimed": false,
+          "stress_length": 2048
+        },
+        {
+          "new_scientific_data": false,
+          "sequence_feature_extraction_claimed": false,
+          "stress_length": 2048
+        },
+        {
+          "new_scientific_data": false,
+          "sequence_feature_extraction_claimed": false,
+          "stress_length": 2048
+        },
+        {
+          "new_scientific_data": false,
+          "sequence_feature_extraction_claimed": false,
+          "stress_length": 2048
+        },
+        {
+          "new_scientific_data": false,
+          "sequence_feature_extraction_claimed": false,
+          "stress_length": 2048
+        },
+        {
+          "new_scientific_data": false,
+          "sequence_feature_extraction_claimed": false,
+          "stress_length": 2048
+        },
+        {
+          "new_scientific_data": false,
+          "sequence_feature_extraction_claimed": false,
+          "stress_length": 2048
+        },
+        {
+          "new_scientific_data": false,
+          "sequence_feature_extraction_claimed": false,
+          "stress_length": 2048
+        },
+        {
+          "new_scientific_data": false,
+          "sequence_feature_extraction_claimed": false,
+          "stress_length": 1
+        }
+      ]
+    },
+    "L-SEQ": {
+      "note": "Synthetic H/descriptor inputs at2048, not actual cold sequence extraction. Existing A100 qualification only.",
+      "selected_policy": {
+        "batch_size": 1,
+        "checkpoint_specific": true,
+        "executor": "batched",
+        "maximum_qualified_batch_size_at_length2048": 1,
+        "maximum_qualified_sequence_length": 2048,
+        "minimum_qualified_sequence_length": 1,
+        "qualification_status": "PASS_IMAGE_RNG_CONDITIONING_PARITY",
+        "seconds_per_image": 3.32459933275004,
+        "speedup_vs_native": 1.0105962747985784
+      },
+      "source_result": "/weka/projects/jgray21/csu26/Genetics/resources/proticelli_full_data_v1_20261116/evaluation/batching/models/L-SEQ/result.json",
+      "synthetic_stress_cases": [
+        {
+          "new_scientific_data": false,
+          "sequence_feature_extraction_claimed": false,
+          "stress_length": 2048
+        },
+        {
+          "new_scientific_data": false,
+          "sequence_feature_extraction_claimed": false,
+          "stress_length": 2048
+        },
+        {
+          "new_scientific_data": false,
+          "sequence_feature_extraction_claimed": false,
+          "stress_length": 2048
+        },
+        {
+          "new_scientific_data": false,
+          "sequence_feature_extraction_claimed": false,
+          "stress_length": 2048
+        },
+        {
+          "new_scientific_data": false,
+          "sequence_feature_extraction_claimed": false,
+          "stress_length": 2048
+        },
+        {
+          "new_scientific_data": false,
+          "sequence_feature_extraction_claimed": false,
+          "stress_length": 2048
+        },
+        {
+          "new_scientific_data": false,
+          "sequence_feature_extraction_claimed": false,
+          "stress_length": 2048
+        },
+        {
+          "new_scientific_data": false,
+          "sequence_feature_extraction_claimed": false,
+          "stress_length": 2048
+        },
+        {
+          "new_scientific_data": false,
+          "sequence_feature_extraction_claimed": false,
+          "stress_length": 1
+        }
+      ]
+    },
+    "R0": {
+      "note": "Synthetic H/descriptor inputs at2048, not actual cold sequence extraction. Existing A100 qualification only.",
+      "selected_policy": {
+        "batch_size": 1,
+        "checkpoint_specific": true,
+        "executor": "batched",
+        "maximum_qualified_batch_size_at_length2048": 1,
+        "maximum_qualified_sequence_length": 2048,
+        "minimum_qualified_sequence_length": 1,
+        "qualification_status": "PASS_IMAGE_RNG_CONDITIONING_PARITY",
+        "seconds_per_image": 14.250134595125019,
+        "speedup_vs_native": 1.0243544809389682
+      },
+      "source_result": "/weka/projects/jgray21/csu26/Genetics/resources/proticelli_full_data_v1_20261116/evaluation/batching/models/R0/result.json",
+      "synthetic_stress_cases": [
+        {
+          "new_scientific_data": false,
+          "sequence_feature_extraction_claimed": false,
+          "stress_length": 2048
+        },
+        {
+          "new_scientific_data": false,
+          "sequence_feature_extraction_claimed": false,
+          "stress_length": 2048
+        },
+        {
+          "new_scientific_data": false,
+          "sequence_feature_extraction_claimed": false,
+          "stress_length": 2048
+        },
+        {
+          "new_scientific_data": false,
+          "sequence_feature_extraction_claimed": false,
+          "stress_length": 2048
+        },
+        {
+          "new_scientific_data": false,
+          "sequence_feature_extraction_claimed": false,
+          "stress_length": 2048
+        },
+        {
+          "new_scientific_data": false,
+          "sequence_feature_extraction_claimed": false,
+          "stress_length": 2048
+        },
+        {
+          "new_scientific_data": false,
+          "sequence_feature_extraction_claimed": false,
+          "stress_length": 2048
+        },
+        {
+          "new_scientific_data": false,
+          "sequence_feature_extraction_claimed": false,
+          "stress_length": 2048
+        },
+        {
+          "new_scientific_data": false,
+          "sequence_feature_extraction_claimed": false,
+          "stress_length": 1
+        }
+      ]
+    }
+  },
+  "saved_KOLF_point_differences": {
+    "L-PG_minus_L-SEQ": 0.0027221480450434488,
+    "L-PG_minus_R0": 0.01596391265751551,
+    "selection_or_uncertainty_claim": false
+  },
+  "saved_domain_scores": [
+    {
+      "images": 43,
+      "independent_components": 14,
+      "model": "R0",
+      "new_target_scoring": false,
+      "new_uncertainty_computed": false,
+      "protein_groups": 14,
+      "saved_protein_mean": 0.5529654819160231,
+      "source": "KOLF"
+    },
+    {
+      "images": 43,
+      "independent_components": 14,
+      "model": "L-PG",
+      "new_target_scoring": false,
+      "new_uncertainty_computed": false,
+      "protein_groups": 14,
+      "saved_protein_mean": 0.5689293945735386,
+      "source": "KOLF"
+    },
+    {
+      "images": 43,
+      "independent_components": 14,
+      "model": "L-SEQ",
+      "new_target_scoring": false,
+      "new_uncertainty_computed": false,
+      "protein_groups": 14,
+      "saved_protein_mean": 0.5662072465284952,
+      "source": "KOLF"
+    },
+    {
+      "images": 43,
+      "independent_components": 14,
+      "model": "B-PG",
+      "new_target_scoring": false,
+      "new_uncertainty_computed": false,
+      "protein_groups": 14,
+      "saved_protein_mean": 0.5663078572968997,
+      "source": "KOLF"
+    },
+    {
+      "images": 43,
+      "independent_components": 14,
+      "model": "B-SEQ",
+      "new_target_scoring": false,
+      "new_uncertainty_computed": false,
+      "protein_groups": 14,
+      "saved_protein_mean": 0.567256730493085,
+      "source": "KOLF"
+    },
+    {
+      "images": 43,
+      "independent_components": 14,
+      "model": "TRAIN-MEAN",
+      "new_target_scoring": false,
+      "new_uncertainty_computed": false,
+      "protein_groups": 14,
+      "saved_protein_mean": 0.5648245161187361,
+      "source": "KOLF"
+    },
+    {
+      "images": 43,
+      "independent_components": 14,
+      "model": "TRAIN-NEAREST",
+      "new_target_scoring": false,
+      "new_uncertainty_computed": false,
+      "protein_groups": 14,
+      "saved_protein_mean": 0.5492705180091468,
+      "source": "KOLF"
+    },
+    {
+      "images": 12545,
+      "independent_components": 875,
+      "model": "R0",
+      "new_target_scoring": false,
+      "new_uncertainty_computed": false,
+      "protein_groups": 1049,
+      "saved_protein_mean": 0.5313455642949237,
+      "source": "HPA"
+    },
+    {
+      "images": 12545,
+      "independent_components": 875,
+      "model": "L-PG",
+      "new_target_scoring": false,
+      "new_uncertainty_computed": false,
+      "protein_groups": 1049,
+      "saved_protein_mean": 0.49963906427635446,
+      "source": "HPA"
+    },
+    {
+      "images": 12545,
+      "independent_components": 875,
+      "model": "L-SEQ",
+      "new_target_scoring": false,
+      "new_uncertainty_computed": false,
+      "protein_groups": 1049,
+      "saved_protein_mean": 0.4972565432692159,
+      "source": "HPA"
+    },
+    {
+      "images": 12545,
+      "independent_components": 875,
+      "model": "B-PG",
+      "new_target_scoring": false,
+      "new_uncertainty_computed": false,
+      "protein_groups": 1049,
+      "saved_protein_mean": 0.49454470254446453,
+      "source": "HPA"
+    },
+    {
+      "images": 12545,
+      "independent_components": 875,
+      "model": "B-SEQ",
+      "new_target_scoring": false,
+      "new_uncertainty_computed": false,
+      "protein_groups": 1049,
+      "saved_protein_mean": 0.4953587460300478,
+      "source": "HPA"
+    },
+    {
+      "images": 12545,
+      "independent_components": 875,
+      "model": "TRAIN-MEAN",
+      "new_target_scoring": false,
+      "new_uncertainty_computed": false,
+      "protein_groups": 1049,
+      "saved_protein_mean": 0.5036770886058614,
+      "source": "HPA"
+    },
+    {
+      "images": 12545,
+      "independent_components": 875,
+      "model": "TRAIN-NEAREST",
+      "new_target_scoring": false,
+      "new_uncertainty_computed": false,
+      "protein_groups": 1049,
+      "saved_protein_mean": 0.49952715888616206,
+      "source": "HPA"
+    }
+  ],
+  "selection": {
+    "best_adapted_by_full_validation": "L-PG",
+    "matched_descriptor_counterfactual": "L-SEQ",
+    "primary_comparator": "R0",
+    "selection_used_TEST_scores": false,
+    "validation_leader_score": 0.49411421446520093
+  },
+  "source_domain_csv_sha256": "eb36b3e27c408c1b3a1ee79b2f7db8030c0f76d46e4f9d363461f18c02734ba0",
+  "source_validation_scores_sha256": "728dd63946e2096af507be0fa76f109132972b1f07b38352593135f444e34559",
+  "status": "COMPETITION_RELEVANT_SAVED_RESULT_AND_ASSET_AUDIT_COMPLETE"
+}

@@ -1,0 +1,26 @@
+{
+  "GPU_workers_all_completed_0_0": true,
+  "all_current_chunk_profiles_returncode_0_no_OOM": true,
+  "array_job": "2166218",
+  "coordinator_canceled_by_user_request": true,
+  "coordinator_job": "2166219",
+  "full_TEST_authorized": false,
+  "full_TEST_complete": false,
+  "further_uncapped_expansion_authorized": false,
+  "original_full_authorization_preserved_as_historical_record": true,
+  "predictions_deleted": false,
+  "resumption_requires_new_explicit_authorization": true,
+  "saved_committed_outputs": {
+    "B-PG": 53311,
+    "B-SEQ": 12588,
+    "L-PG": 12588,
+    "L-SEQ": 12588,
+    "R0": 12588,
+    "TRAIN-MEAN": 116082,
+    "TRAIN-NEAREST": 116082
+  },
+  "scope": "FULL_FROZEN_TEST_EXTENSION",
+  "status": "STOPPED_BY_USER_SCOPE_CHANGE",
+  "time": "2026-11-27T19:52:59-05:00",
+  "user_request": "Competition readiness: official scoring/output format, deployment limits and KOLF coverage; stop uncapped expansion"
+}

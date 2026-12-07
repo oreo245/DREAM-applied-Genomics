@@ -1,0 +1,231 @@
+{
+  "actual_L4_qualification": false,
+  "maximum_by_model": {
+    "L-PG": {
+      "GPU_peak_allocated_bytes": 3424605184,
+      "GPU_peak_reserved_bytes": 4292870144
+    },
+    "L-SEQ": {
+      "GPU_peak_allocated_bytes": 3424605184,
+      "GPU_peak_reserved_bytes": 4292870144
+    },
+    "R0": {
+      "GPU_peak_allocated_bytes": 8074159104,
+      "GPU_peak_reserved_bytes": 10414456832
+    }
+  },
+  "saved_capped_production_GPU_peaks": [
+    {
+      "GPU_peak_allocated_bytes": 8074159104,
+      "GPU_peak_reserved_bytes": 9814671360,
+      "model": "R0",
+      "recorded_hardware": {
+        "cpu_model_names": [
+          "AMD EPYC 7443 24-Core Processor"
+        ],
+        "gpu_name": "NVIDIA A100-SXM4-80GB",
+        "torch_cuda_version": "12.1"
+      },
+      "shard": 0,
+      "source_result": "capped_test12_v1/evaluation/R0/result_shard_0.json"
+    },
+    {
+      "GPU_peak_allocated_bytes": 8074159104,
+      "GPU_peak_reserved_bytes": 10414456832,
+      "model": "R0",
+      "recorded_hardware": {
+        "cpu_model_names": [
+          "AMD EPYC 7443 24-Core Processor"
+        ],
+        "gpu_name": "NVIDIA A100-SXM4-80GB",
+        "torch_cuda_version": "12.1"
+      },
+      "shard": 1,
+      "source_result": "capped_test12_v1/evaluation/R0/result_shard_1.json"
+    },
+    {
+      "GPU_peak_allocated_bytes": 8074159104,
+      "GPU_peak_reserved_bytes": 10085203968,
+      "model": "R0",
+      "recorded_hardware": {
+        "cpu_model_names": [
+          "AMD EPYC 7443 24-Core Processor"
+        ],
+        "gpu_name": "NVIDIA A100-SXM4-80GB",
+        "torch_cuda_version": "12.1"
+      },
+      "shard": 2,
+      "source_result": "capped_test12_v1/evaluation/R0/result_shard_2.json"
+    },
+    {
+      "GPU_peak_allocated_bytes": 8074159104,
+      "GPU_peak_reserved_bytes": 10085203968,
+      "model": "R0",
+      "recorded_hardware": {
+        "cpu_model_names": [
+          "AMD EPYC 7443 24-Core Processor"
+        ],
+        "gpu_name": "NVIDIA A100-SXM4-80GB",
+        "torch_cuda_version": "12.1"
+      },
+      "shard": 3,
+      "source_result": "capped_test12_v1/evaluation/R0/result_shard_3.json"
+    },
+    {
+      "GPU_peak_allocated_bytes": 8074159104,
+      "GPU_peak_reserved_bytes": 10085203968,
+      "model": "R0",
+      "recorded_hardware": {
+        "cpu_model_names": [
+          "AMD EPYC 7443 24-Core Processor"
+        ],
+        "gpu_name": "NVIDIA A100-SXM4-80GB",
+        "torch_cuda_version": "12.1"
+      },
+      "shard": 4,
+      "source_result": "capped_test12_v1/evaluation/R0/result_shard_4.json"
+    },
+    {
+      "GPU_peak_allocated_bytes": 3415439872,
+      "GPU_peak_reserved_bytes": 4290772992,
+      "model": "L-PG",
+      "recorded_hardware": {
+        "cpu_model_names": [
+          "AMD EPYC 7443 24-Core Processor"
+        ],
+        "gpu_name": "NVIDIA A100-SXM4-80GB",
+        "torch_cuda_version": "12.1"
+      },
+      "shard": 0,
+      "source_result": "capped_test12_v1/evaluation/L-PG/result_shard_0.json"
+    },
+    {
+      "GPU_peak_allocated_bytes": 3411351040,
+      "GPU_peak_reserved_bytes": 4288675840,
+      "model": "L-PG",
+      "recorded_hardware": {
+        "cpu_model_names": [
+          "AMD EPYC 7443 24-Core Processor"
+        ],
+        "gpu_name": "NVIDIA A100-SXM4-80GB",
+        "torch_cuda_version": "12.1"
+      },
+      "shard": 1,
+      "source_result": "capped_test12_v1/evaluation/L-PG/result_shard_1.json"
+    },
+    {
+      "GPU_peak_allocated_bytes": 3387223552,
+      "GPU_peak_reserved_bytes": 4292870144,
+      "model": "L-PG",
+      "recorded_hardware": {
+        "cpu_model_names": [
+          "AMD EPYC 7443 24-Core Processor"
+        ],
+        "gpu_name": "NVIDIA A100-SXM4-80GB",
+        "torch_cuda_version": "12.1"
+      },
+      "shard": 2,
+      "source_result": "capped_test12_v1/evaluation/L-PG/result_shard_2.json"
+    },
+    {
+      "GPU_peak_allocated_bytes": 3415696896,
+      "GPU_peak_reserved_bytes": 4290772992,
+      "model": "L-PG",
+      "recorded_hardware": {
+        "cpu_model_names": [
+          "AMD EPYC 7443 24-Core Processor"
+        ],
+        "gpu_name": "NVIDIA A100-SXM4-80GB",
+        "torch_cuda_version": "12.1"
+      },
+      "shard": 3,
+      "source_result": "capped_test12_v1/evaluation/L-PG/result_shard_3.json"
+    },
+    {
+      "GPU_peak_allocated_bytes": 3424605184,
+      "GPU_peak_reserved_bytes": 4290772992,
+      "model": "L-PG",
+      "recorded_hardware": {
+        "cpu_model_names": [
+          "AMD EPYC 7443 24-Core Processor"
+        ],
+        "gpu_name": "NVIDIA A100-SXM4-80GB",
+        "torch_cuda_version": "12.1"
+      },
+      "shard": 4,
+      "source_result": "capped_test12_v1/evaluation/L-PG/result_shard_4.json"
+    },
+    {
+      "GPU_peak_allocated_bytes": 3415439872,
+      "GPU_peak_reserved_bytes": 4290772992,
+      "model": "L-SEQ",
+      "recorded_hardware": {
+        "cpu_model_names": [
+          "AMD EPYC 7443 24-Core Processor"
+        ],
+        "gpu_name": "NVIDIA A100-SXM4-80GB",
+        "torch_cuda_version": "12.1"
+      },
+      "shard": 0,
+      "source_result": "capped_test12_v1/evaluation/L-SEQ/result_shard_0.json"
+    },
+    {
+      "GPU_peak_allocated_bytes": 3411351040,
+      "GPU_peak_reserved_bytes": 4288675840,
+      "model": "L-SEQ",
+      "recorded_hardware": {
+        "cpu_model_names": [
+          "AMD EPYC 7443 24-Core Processor"
+        ],
+        "gpu_name": "NVIDIA A100-SXM4-80GB",
+        "torch_cuda_version": "12.1"
+      },
+      "shard": 1,
+      "source_result": "capped_test12_v1/evaluation/L-SEQ/result_shard_1.json"
+    },
+    {
+      "GPU_peak_allocated_bytes": 3387223552,
+      "GPU_peak_reserved_bytes": 4292870144,
+      "model": "L-SEQ",
+      "recorded_hardware": {
+        "cpu_model_names": [
+          "AMD EPYC 7443 24-Core Processor"
+        ],
+        "gpu_name": "NVIDIA A100-SXM4-80GB",
+        "torch_cuda_version": "12.1"
+      },
+      "shard": 2,
+      "source_result": "capped_test12_v1/evaluation/L-SEQ/result_shard_2.json"
+    },
+    {
+      "GPU_peak_allocated_bytes": 3415696896,
+      "GPU_peak_reserved_bytes": 4292870144,
+      "model": "L-SEQ",
+      "recorded_hardware": {
+        "cpu_model_names": [
+          "AMD EPYC 7443 24-Core Processor"
+        ],
+        "gpu_name": "NVIDIA A100-SXM4-80GB",
+        "torch_cuda_version": "12.1"
+      },
+      "shard": 3,
+      "source_result": "capped_test12_v1/evaluation/L-SEQ/result_shard_3.json"
+    },
+    {
+      "GPU_peak_allocated_bytes": 3424605184,
+      "GPU_peak_reserved_bytes": 4290772992,
+      "model": "L-SEQ",
+      "recorded_hardware": {
+        "cpu_model_names": [
+          "AMD EPYC 7443 24-Core Processor"
+        ],
+        "gpu_name": "NVIDIA A100-SXM4-80GB",
+        "torch_cuda_version": "12.1"
+      },
+      "shard": 4,
+      "source_result": "capped_test12_v1/evaluation/L-SEQ/result_shard_4.json"
+    }
+  ],
+  "scope": "Existing cached-feature A100 research execution only",
+  "unseen_sequence_cold_features_profiled_here": false
+}

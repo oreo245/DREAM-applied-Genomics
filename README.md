@@ -1,36 +1,55 @@
 # DREAM Applied Genomics
 
-Protein-conditioned fluorescence image prediction using frozen **ProtiCelli**, a learned sequence/modified-PEGASUS bridge, and selective image self-attention LoRA. Unchanged pretrained **CELL-Diff** and TRAIN-only image templates provide reference models.
+Protein-conditioned fluorescence image prediction using frozen **ProtiCelli**, a learned sequence/modified-PEGASUS bridge, and selective image self-attention LoRA. Unchanged pretrained **CELL-Diff** and TRAIN-only templates provide reference models.
 
-**Latest snapshot: 27 November 2026. Full training, full validation and capped local TEST are complete. Full uncapped TEST is not run.**
+**Latest completed results: 28 November 2026.** The main focus is **KOLF-domain prediction and complementary image-quality diagnostics**. The broader capped benchmark is a secondary generalization check. Both requested core analyses completed with zero failed outputs; the separate optional SubCell comparison is **blocked**, and no completed SubCell score is presented.
 
-## Results
+## Main results: KOLF and image quality
 
-The capped TEST contains **12,588 images across 1,049 protein groups**, with up to 12 images per group. All seven models cover the same images. The completed scorer reopened **88,116 saved predictions**. Higher scores are better.
+All five frozen models cover **3,486 KOLF images / 14 protein groups / 14 split components**, with seed 17. The completed report reopened and rescored **17,430 saved predictions**. These are local public-training holdouts from previously examined groups, not organizer-private DREAM results or an independent confirmation. L-PG remains the nominee selected previously using full **VAL**; TEST does not select a new model.
 
-| Model | Description | Protein mean | 95% interval | Pooled score |
-|---|---|---:|---|---:|
-| B-PG | ProtiCelli + bridge + aligned modified-PEGASUS | 0.494921 | [0.490168, 0.499519] | 0.511619 |
-| B-SEQ | ProtiCelli + sequence-only bridge | 0.495738 | [0.490991, 0.500342] | 0.512242 |
-| L-PG | ProtiCelli + bridge + LoRA + aligned modified-PEGASUS | 0.500024 | [0.495378, 0.504516] | 0.517433 |
-| L-SEQ | ProtiCelli + sequence-only bridge + LoRA | 0.497645 | [0.492968, 0.502128] | 0.515068 |
-| R0 | Unchanged pretrained CELL-Diff | **0.531403** | [0.528677, 0.534083] | **0.542999** |
-| TRAIN-MEAN | Image-weighted global TRAIN template | 0.503985 | [0.500540, 0.507349] | 0.520562 |
-| TRAIN-NEAREST | Frozen sequence-nearest TRAIN protein template | 0.499757 | [0.496250, 0.503174] | 0.504190 |
+| Model | Public pixel protein mean ↑ | 95% component interval |
+|---|---:|---|
+| B-PG | 0.560452 | [0.547808, 0.573736] |
+| B-SEQ | 0.561030 | [0.548018, 0.574706] |
+| L-PG | 0.564585 | [0.550134, 0.580306] |
+| L-SEQ | 0.562375 | [0.547553, 0.578302] |
+| R0 | 0.545877 | [0.533109, 0.558667] |
 
-**R0 is strongest overall.** L-PG is strongest among the locally adapted ProtiCelli models, but remains below R0 and TRAIN-MEAN on protein mean. The prespecified B-PG minus B-SEQ difference is **−0.000817**; L-PG minus L-SEQ is **+0.002379**. PEGASUS effects therefore differ by adaptation family. R0 uses a different pretrained generator, so its comparison does not isolate the effect of local adaptation alone.
+L-PG minus R0 is **+0.018707** (95% component interval [0.010393, 0.027796]); L-PG minus L-SEQ is **+0.002209** ([0.000697, 0.003674]). These are descriptive paired results from 14 groups and one seed; no formal significance claim is made. B-PG remains below B-SEQ on the public pixel score. R0 uses a different pretrained generator; its comparison with L-PG measures the full systems rather than the isolated PEGASUS contribution. The matched feature comparisons are L-PG/L-SEQ and B-PG/B-SEQ.
 
-| Completed evaluation | Coverage | Tables and details |
-|---|---|---|
-| Full validation, development cohort | 114,405 images/model; 1,040 protein groups; four adapted models | [Validation results](results/validation/README.md) |
-| Capped local TEST | 12,588 images/model; 1,049 protein groups; seven models | [Capped TEST results](results/capped_test_12/README.md) |
-| Full uncapped local TEST | 116,082 images in the frozen roster; **not evaluated in full** | [Current status](results/README.md) |
+| Model | Masked RMSE ↓ | Masked SSIM ↑ | Gradient RMSE ↓ | Sharpness ratio (descriptive) |
+|---|---:|---:|---:|---:|
+| B-PG | 0.146744 | 0.151580 | 0.093241 | 0.423902 |
+| B-SEQ | 0.146255 | 0.152512 | 0.093097 | 0.417739 |
+| L-PG | 0.143555 | 0.152937 | 0.094149 | 0.461629 |
+| L-SEQ | 0.145472 | 0.149939 | 0.094498 | 0.473001 |
+| R0 | 0.158179 | 0.145890 | 0.089679 | 0.248837 |
 
-All metric components, paired differences, intervals and per-protein scores are linked from the results folders. Intervals resample **875 whole homology/image-ancestry components**, retaining related proteins and images together, with 10,000 bootstrap draws. This study has one training seed, 17; these intervals do not quantify training-seed variability. These are local public-data holdouts, not organizer-private DREAM leaderboard scores. [Evaluation details](docs/evaluation.md).
+The quality evidence is mixed. L-PG has lower masked RMSE and a higher point estimate of masked SSIM than R0, but its masked SSIM difference interval **[-0.005109, 0.020014]** crosses zero. Adapted predictions have more gradient energy, while gradient error and high-frequency residuals are worse than R0. Greater sharpness therefore does not establish a universal image-quality improvement. Full metric components, coverage, paired intervals and every protein/model outcome are preserved.
+
+[Main KOLF tables, interpretation and provenance](results/kolf_full_v1/README.md) · [Completed evaluation protocol](competition/KOLF_EVALUATION.md)
+
+## Secondary objective: broader generalization
+
+The completed **12-image-per-protein capped TEST** covers **12,588 images / 1,049 protein groups / 875 independent components** and all seven models/controls. CPU job `2176593` verified **88,116 saved predictions** and added the same full-grid/masked quality formulas. Original pixel-score tables remain unchanged. R0 remains stronger overall on capped public pixel score, masked RMSE and masked SSIM; the adapted-model advantage on KOLF does not establish the same advantage across HPA-dominated data.
+
+[Broader capped quality tables](results/broad_cap_quality_v1/README.md) · [Preserved original capped pixel report](results/capped_test_12/README.md) · [Full validation](results/validation/README.md)
+
+The two evaluations come from the same frozen public challenge training release. The broader benchmark is a generalization check, not a newly independent external validation dataset. The 116,082-image uncapped expansion remains **incomplete and stopped**; no full-uncapped result is claimed.
+
+## Completion and remaining limits
+
+- KOLF producers `2175899_0–4`, report `2183905` and finalizer `2183906`: completed successfully.
+- Broad capped quality job `2176593`: completed successfully in one CPU segment.
+- Optional SubCell job `2184524`: its source/weight/numerical VAL gates passed, but extraction stopped when an unchanged finite L-PG prediction contained values above the locked [0,1] support range (first observed maximum 1.035966). Finalizer `2184525` reported failure. Partial feature caches are preserved; no partial model comparison is published. No clipping or tolerance relaxation was used.
+- Pixel/SSIM/gradient/reference-association diagnostics are not the confirmed official four-dimension DREAM score. One seed does not measure within-cell stochastic variability. Within-image standard deviation measures intensity contrast, not learned stochastic or cell-to-cell variability. Authoritative output/scoring contract, L4/offline/cold-input qualification, upstream overlap and historical head-training compatibility remain unresolved.
+
+No graphs, figures or image galleries are included. [Result index](results/README.md) · [Completion audit and resource notes](results/kolf_full_v1/README.md) · [Competition readiness](competition/README.md)
 
 ## Environment
 
-The recorded GPU runtime uses **Python3.10.22, PyTorch2.5.1+cu121 (CUDA12.1), Diffusers0.33.1, Transformers4.46.3 and NumPy1.26.4**. The saved-results viewer needs only Python3.10+.
+The recorded GPU runtime uses **Python 3.10.22, PyTorch 2.5.1+cu121 (CUDA 12.1), Diffusers 0.33.1, Transformers 4.46.3 and NumPy 1.26.4**. The saved-results viewer needs only Python 3.10+.
 
 See [environment and setup](environments/README.md) for hardware/resource details, [environment.yml](environment.yml), [pinned GPU requirements](requirements-gpu.txt), and the distinction between archived runtime evidence and the current full installed-package inventory.
 
@@ -41,9 +60,12 @@ Read and verify the saved results with Python 3.10 or newer; no GPU or extra pac
 ```bash
 git clone https://github.com/oreo245/DREAM-applied-Genomics.git
 cd DREAM-applied-Genomics
-python dream_results.py --scope capped-test-12 --verify
+python dream_results.py --scope kolf-main --quality --verify
+python dream_results.py --scope kolf-main
+python dream_results.py --scope broad-cap-quality --quality
+python dream_results.py --scope capped-test-12
 python dream_results.py --scope validation
-python dream_results.py --model L-PG --model L-SEQ --format json
+python dream_results.py --quality --model L-PG --model L-SEQ --format json
 ```
 
 The results command displays completed tables; it performs no model inference, target scoring, training or job submission.
@@ -71,8 +93,10 @@ outputs/                  Description of example outputs
 model_weights/            Four inference-only adapters and frozen TRAIN normalizer
 training/                 Completed training protocol and source locations
 configs/                  Frozen numeric settings for this study
-results/validation/       Completed full validation tables
-results/capped_test_12/   Completed capped TEST tables
+results/kolf_full_v1/      MAIN KOLF pixel and image-quality results
+results/broad_cap_quality_v1/ SECONDARY broader quality/generalization
+results/validation/       Preserved full validation tables
+results/capped_test_12/   Preserved capped pixel-score tables
 provenance/               Source, artifact and package hashes
 tests/                    Model-contract and package checks
 ```
@@ -96,6 +120,6 @@ No remaining evaluation is launched by this package. Historical datasets, checkp
 
 ## Sources and licenses
 
-Original local code retains its [MIT license](LICENSE). Upstream software, model weights and data retain their own terms; see [third-party notices](THIRD_PARTY_NOTICES.md) and [pinned sources](provenance/upstream_sources.json).
+Upstream software, model weights and data retain their own terms. Exact pinned sources are recorded in [provenance/upstream_sources.json](provenance/upstream_sources.json).
 
 Source projects: [ProtiCelli](https://github.com/CellProfiling/ProtiCelli), [CELL-Diff](https://github.com/BoHuangLab/CELL-Diff), [PEGASUS](https://github.com/DSIMB/PEGASUS), and the [DREAM participant/scoring implementation](https://github.com/cm4ai-anvil-dream-challenge/anvil-dream-participant). The exact code and result identities are recorded under [provenance](provenance/README.md).

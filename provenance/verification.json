@@ -1,11 +1,159 @@
 {
+  "KOLF_documentation_update": {
+    "historical_snapshot_superseded": true,
+    "inference_or_scoring_rerun": false,
+    "new_results_claimed": false,
+    "prior70suite_rerun": false,
+    "scope": "Launch-status documentation and receipt metadata only; no scientific source changes",
+    "updated_at": "2026-11-28T01:33:13.704568+00:00"
+  },
+  "KOLF_launch_snapshot": {
+    "CPU_preflight": {
+      "exit_code": "0:0",
+      "job_id": "2175852",
+      "receipt_path": "/weka/projects/jgray21/csu26/Genetics/resources/proticelli_full_data_v1_20261116/kolf_focus_v1_20261127/preflight.json",
+      "receipt_sha256": "3534fa176a7e16722cedbf73e1732ba293697a52389ccf8ec9364bc74ab2a4a5",
+      "state": "COMPLETED",
+      "test_receipt_path": "/weka/projects/jgray21/csu26/Genetics/resources/proticelli_full_data_v1_20261116/kolf_focus_v1_20261127/preflight_tests.xml",
+      "test_receipt_sha256": "48d9d1b7470f4c99ccc4c07bed73e94f1a53b508fb72630e90c09a6dcb1c4913",
+      "tests_passed": 50
+    },
+    "ETA_limitations": "Provisional from previous43-image KOLF timing metadata; excludes final CPU reopening/scoring and later queue/recovery delays; not a completion guarantee",
+    "GPU_array_job": "2175899",
+    "GPU_array_tasks": [
+      "2175899_0",
+      "2175899_1",
+      "2175899_2",
+      "2175899_3",
+      "2175899_4"
+    ],
+    "GPU_hardware": "NVIDIA A100 SXM; research qualification, not L4",
+    "GPU_nodes": [
+      "ga134",
+      "ga137",
+      "ga140",
+      "ga143",
+      "ga143"
+    ],
+    "GPU_tasks_observed_running": 5,
+    "artifact_root": "/weka/projects/jgray21/csu26/Genetics/resources/proticelli_full_data_v1_20261116/kolf_focus_v1_20261127",
+    "completion_claimed": false,
+    "coordinator_job": "2175900",
+    "coordinator_observed_state": "RUNNING",
+    "historical_snapshot_superseded": true,
+    "inference_compute_estimate_hours": [
+      6,
+      9
+    ],
+    "log_root": "/weka/home/jhu/csu26/DREAM_kolf_focus_20261127/slurm_logs",
+    "new_predictions_completed_not_reported_in_this_snapshot": true,
+    "new_predictions_required_at_launch": 16365,
+    "new_predictions_required_at_launch_by_model": {
+      "B-PG": 2593,
+      "B-SEQ": 3443,
+      "L-PG": 3443,
+      "L-SEQ": 3443,
+      "R0": 3443
+    },
+    "new_scores_claimed": false,
+    "observed_at_utc": "2026-11-28T01:33:13.704568+00:00",
+    "optional_SubCell": {
+      "GPU_gate": "Main17430-prediction report complete, global user GPU queue empty; then at most1A100",
+      "GPU_qualification_executed": false,
+      "dependency_overlay": "/weka/projects/jgray21/csu26/Genetics/resources/proticelli_full_data_v1_20261116/kolf_focus_v1_20261127/subcell_dependencies_v1",
+      "documentation": "Recovery CPU job `2176005` completed successfully: 17 native-v2 synthetic tests passed in 2.95 seconds, and its separate protocol was locked before any VAL/TEST features. The first attempt, `2175967`, remains preserved as FAILED (missing `cv2`; arithmetic qualification was not reached). OpenCV is isolated under `subcell_dependencies_v1`; the pinned main environment is unchanged. Watcher CPU job `2176012` was submitted with `afterok:2176005`. It may request one A100 only after the complete 17,430-prediction main report and an empty global GPU queue. Native-v2 GPU/VAL qualification and feature extraction have **not run** and remain unqualified. The optional controller separately passed 17 synthetic scheduling/gate tests; these are distinct from the native-v2 17, main-source 50, historical source 27 and package 70 receipts, and overlap must not be summed.",
+      "feature_extraction_executed": false,
+      "generator_changed": false,
+      "main_environment_modified": false,
+      "native_v2_synthetic_test_seconds": 2.95,
+      "native_v2_synthetic_tests_passed": 17,
+      "optional_controller_synthetic_tests_passed": 17,
+      "original_version1_specification": "PRESERVED_UNQUALIFIED_PREPROCESSING_PRECISION_DIAGNOSTIC",
+      "prior_failed_CPU_attempt": {
+        "cause": "Missing cv2; native-v2 arithmetic gate was not reached",
+        "exit_code": "1:0",
+        "job_id": "2175967",
+        "state": "FAILED",
+        "tests_failed": 4,
+        "tests_passed": 13
+      },
+      "protocol": {
+        "path": "/weka/projects/jgray21/csu26/Genetics/resources/proticelli_full_data_v1_20261116/kolf_focus_v1_20261127/subcell_native_v2/protocol.json",
+        "sha256": "b610a3716afeb2110815c77be1945c1a9f840e7d2bb25173b61e19da4e2e4f00"
+      },
+      "protocol_locked_before_VAL_TEST_features": true,
+      "recovery_CPU_exit_code": "0:0",
+      "recovery_CPU_job_id": "2176005",
+      "recovery_CPU_state": "COMPLETED",
+      "status": "CPU_PREPARED_LOCKED_AWAITING_POST_MAIN_GPU_QUALIFICATION",
+      "synthetic_test_counts_are_separate_receipts_not_summed": true,
+      "tolerances_relaxed": false,
+      "watcher_CPU_job_id": "2176012",
+      "watcher_dependency": "afterok:2176005"
+    },
+    "reused_predictions_at_launch": 1065,
+    "reused_predictions_by_model": {
+      "B-PG": 893,
+      "B-SEQ": 43,
+      "L-PG": 43,
+      "L-SEQ": 43,
+      "R0": 43
+    },
+    "source_commit": "fcacadb253a8a93568b95af6a26524a2882de53a",
+    "source_worktree": "/weka/projects/jgray21/csu26/Genetics/md-cell-diff-kolf-focus-v1",
+    "status": "RUNNING_GPU_INFERENCE",
+    "total_required_predictions": 17430
+  },
+  "KOLF_live_Slurm_CPU_qualification": {
+    "exit_code": "0:0",
+    "job_id": "2175852",
+    "new_scores_computed": false,
+    "preflight": {
+      "exit_code": "0:0",
+      "job_id": "2175852",
+      "receipt_path": "/weka/projects/jgray21/csu26/Genetics/resources/proticelli_full_data_v1_20261116/kolf_focus_v1_20261127/preflight.json",
+      "receipt_sha256": "3534fa176a7e16722cedbf73e1732ba293697a52389ccf8ec9364bc74ab2a4a5",
+      "state": "COMPLETED",
+      "test_receipt_path": "/weka/projects/jgray21/csu26/Genetics/resources/proticelli_full_data_v1_20261116/kolf_focus_v1_20261127/preflight_tests.xml",
+      "test_receipt_sha256": "48d9d1b7470f4c99ccc4c07bed73e94f1a53b508fb72630e90c09a6dcb1c4913",
+      "tests_passed": 50
+    },
+    "recorded_at": "2026-11-27T20:18:14.570481-05:00",
+    "reused_predictions_verified": 1065,
+    "scope": "Main deployed KOLF source unit/synthetic tests and separate cache/provenance preflight; not the historical public-package70suite",
+    "source_commit": "fcacadb253a8a93568b95af6a26524a2882de53a",
+    "state": "COMPLETED",
+    "status": "PASS_KOLF_FOCUS_PREFLIGHT",
+    "test_errors": 0,
+    "test_failures": 0,
+    "test_skipped": 0,
+    "tests_passed": 50,
+    "unit_test_host": "csr105",
+    "unit_test_seconds": 1.547
+  },
+  "KOLF_source_qualification": {
+    "actual_test_arrays_scored": 0,
+    "actual_test_targets_opened": 0,
+    "generated_at_utc": "2026-11-28T01:15:19.044026+00:00",
+    "historical_earlier_source_receipt": true,
+    "metric_spec_sha256": "0c6a14feb2148182e6d231efa6f52646c2d2a1a5b5d8c3f48725fe98ab1ef7aa",
+    "scope": "New external diagnostic/report source only; synthetic metrics and metadata fixtures, not actual KOLF inference",
+    "separate_from_package_suite": true,
+    "source_module_sha256": "bcda1c273f5d337dd03c4052ef0144d3e7b86844c36db79763a80ba0f61394eb",
+    "source_receipt": {
+      "path": "/weka/home/jhu/csu26/DREAM_kolf_focus_20261127/quality_dev/integrated_qualification_receipt.json",
+      "sha256": "061417a3d1c339fcd506256775adfbe779b4839f815b14373651bcd9331387b2"
+    },
+    "status": "INTEGRATED_SYNTHETIC_QUALIFICATION_PASS",
+    "tests": 27
+  },
   "adapter_export": {
     "CPU_bridge_forward": "BITWISE_EQUAL_TO_ORIGINAL",
     "GPU_or_image_requalification": false,
     "models": 4,
     "tensor_identity": "BITWISE_EQUAL_TO_ORIGINAL_TRAINING_CHECKPOINT"
   },
-  "checked_at": "2026-11-27T10:55:52-05:00",
+  "checked_at": "2026-11-28T18:25:59.878510+00:00",
   "environment_documentation_update": {
     "direct_pins_verified": 17,
     "previous_core_test_results": "Historical package CPU suite:51 passed; environment-only update leaves core source unchanged.",
@@ -17,6 +165,29 @@
     "inspect_adapter.py --model L-PG",
     "inspect_bridge.py"
   ],
+  "historical_core_suite_before_competition_tools": {
+    "failed": 0,
+    "new_GPU_inference": false,
+    "passed": 51,
+    "scope": "CPU model components, adapter export interfaces and frozen result-package coverage",
+    "seconds": 11.81,
+    "skipped": 0
+  },
+  "historical_package_70_test_receipt": {
+    "errors": 0,
+    "failed": 0,
+    "historical_receipt": {
+      "path": "/tmp/dream_competition_readiness_integrated_20261127.xml",
+      "sha256": "ac37a8a0fcd13cc6172e884117621448b5f147e84039b28a016d71f72dc1cb8b"
+    },
+    "new_GPU_inference": false,
+    "passed": 70,
+    "recorded_at": "2026-11-27T20:00:38.857387-05:00",
+    "rerun_for_KOLF_documentation_update": false,
+    "scope": "CPU model/result package plus competition contract fixtures; completed before this documentation-only update",
+    "seconds": 16.123,
+    "skipped": 0
+  },
   "independent_review": {
     "README_scores_and_training_settings_match_sources": "PASS",
     "credentials_found": false,
@@ -24,16 +195,79 @@
     "portability_claims": "EXPLICIT_COMPONENTS_AND_ARCHIVED_GPU_PIPELINE",
     "relative_markdown_links": "PASS"
   },
-  "new_training_or_TEST_jobs_submitted": 0,
+  "latest_results_refresh": {
+    "broad_CPU_job": "2176593",
+    "completion": {
+      "KOLF": {
+        "failed_outputs": 0,
+        "finalizer_job": "2183906",
+        "predictions": 17430,
+        "report_job": "2183905",
+        "status": "COMPLETE"
+      },
+      "broader_capped_quality": {
+        "CPU_job": "2176593",
+        "failed_outputs": 0,
+        "predictions": 88116,
+        "status": "COMPLETE"
+      },
+      "optional_SubCell": {
+        "GPU_job": "2184524",
+        "complete_comparison": false,
+        "status": "BLOCKED_OPTIONAL_SUBCELL_NATIVE_V2_INPUT_RANGE"
+      }
+    },
+    "date": "2026-11-28",
+    "graphs_images_or_notebooks_added": false,
+    "independent_completion_audit": {
+      "bytes": 72216,
+      "path": "/weka/home/jhu/csu26/DREAM_results_refresh_20261128/completion_audit/audit.json",
+      "sha256": "f750c6c1712ff3c430e2d33984e83a838e2dc8670ddbb71152eddb1a2f352cc8"
+    },
+    "inference_or_scoring_rerun": false,
+    "main_finalizer_job": "2183906",
+    "main_report_job": "2183905",
+    "model_weights_and_old_results_preserved": true,
+    "new_package_tests": {
+      "errors": 0,
+      "failed": 0,
+      "new_GPU_inference": false,
+      "passed": 79,
+      "receipt": {
+        "bytes": 12575,
+        "path": "/weka/home/jhu/csu26/DREAM_results_refresh_20261128/package_pytest.xml",
+        "sha256": "f4968c2100ff608dfb7ad8714bfd1ca86764ca6695ed4c527959f5f5a2f7aade"
+      },
+      "recorded_at_UTC": "2026-11-28T18:25:59.878510+00:00",
+      "scope": "Entire current CPU package suite: model contracts, competition fixtures, preserved results and new KOLF/quality result-table and CLI checks",
+      "seconds": 22.984,
+      "skipped": 0
+    },
+    "optional_SubCell_GPU_job": "2184524",
+    "optional_SubCell_status": "BLOCKED_OPTIONAL_SUBCELL_NATIVE_V2_INPUT_RANGE",
+    "prior_user_deletions_preserved": true,
+    "protected_file_hashes_unchanged": 27,
+    "relative_markdown_links_checked": 69,
+    "remote_pushed": false,
+    "status": "PASS_COMPLETED_SOURCE_EXPORT_PACKAGE_TESTS_AND_EXAMPLES"
+  },
+  "new_training_or_TEST_jobs_submitted_at_initial_package_snapshot": 0,
   "remote_pushed": false,
   "schema_version": 1,
   "status": "PASS_PACKAGE_CONTRACTS_AND_EXAMPLES",
   "tests": {
+    "errors": 0,
     "failed": 0,
     "new_GPU_inference": false,
-    "passed": 51,
-    "scope": "CPU model components, adapter export interfaces and frozen result-package coverage",
-    "seconds": 11.81,
+    "passed": 79,
+    "receipt": {
+      "bytes": 12575,
+      "path": "/weka/home/jhu/csu26/DREAM_results_refresh_20261128/package_pytest.xml",
+      "sha256": "f4968c2100ff608dfb7ad8714bfd1ca86764ca6695ed4c527959f5f5a2f7aade"
+    },
+    "recorded_at_UTC": "2026-11-28T18:25:59.878510+00:00",
+    "scope": "Entire current CPU package suite: model contracts, competition fixtures, preserved results and new KOLF/quality result-table and CLI checks",
+    "seconds": 22.984,
     "skipped": 0
   },
   "upstream_scientific_artifacts_modified": false

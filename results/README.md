@@ -1,31 +1,20 @@
 # Results
 
-Latest completed full-data study, frozen on **27 November 2026**. Tables and machine-readable numeric exports only.
+Completed snapshot: **28 November 2026**. KOLF-domain performance and complementary image-quality diagnostics are the main focus. The broader capped cohort is secondary evidence about generalization; it is not an independent external dataset.
 
-| Evaluation | Completion | Images per model | Protein groups | Models | Saved predictions reopened/scored | Results |
-|---|---|---:|---:|---:|---:|---|
-| Full validation | Complete; development cohort | 114,405 | 1,040 | 4 adapted models | 457,620 | [Validation tables](validation/README.md) |
-| Capped local TEST | Complete; up to 12 images/group | 12,588 | 1,049 | 7 models including controls | 88,116 | [Capped TEST tables](capped_test_12/README.md) |
-| Full uncapped local TEST | **Not run** | 116,082 in frozen roster | Not evaluated here | — | — | Separately gated extension |
+| Priority | Evaluation | Coverage | Completion |
+|---|---|---|---|
+| **MAIN** | [KOLF pixel and quality](kolf_full_v1/README.md) | 3,486 images/model;14 groups/components;5 models | Complete;17,430 saved predictions reopened/scored; report 2183905,finalizer 2183906 |
+| **SECONDARY** | [Broader capped quality/generalization](broad_cap_quality_v1/README.md) | 12,588 images/model;1,049 groups/875 components;7 models/controls | Complete;88,116 saved predictions verified; CPU 2176593 |
+| Development | [Full validation](validation/README.md) | 114,405 images/model;1,040 groups;4adaptedmodels | Preserved complete |
+| Historical score context | [Original capped pixel benchmark](capped_test_12/README.md) | 12,588 images/model;1,049 groups;7 models | Preserved byte-for-byte |
+| Incomplete extension | Full uncapped TEST | 116,082 images in frozen roster | Stopped; no full-cohort result claimed |
+| Optional diagnostic | SubCell biological features | Successful VAL numerical gates; incomplete TEST extraction | **Blocked input range**, no completed feature comparison published |
 
-All four adapted models completed one committed training pass over **1,029,569 TRAIN images**, **205,914 updates per model**, with seed 17. Original optimizer checkpoints, external backbone weights, data and full prediction arrays remain in the research archive. Compact tensor-identical inference-adapter exports and the frozen normalizer are provided in [model_weights](../model_weights/README.md). [completion.json](completion.json) records the completed stages and independent observer status.
+The main KOLF result favors L-PG on the public pixel score and masked RMSE; SSIM point estimates improve but its paired L-PG/R0 interval crosses zero. Sharper adapted outputs also have larger gradient errors than R0. Broader performance continues to favor R0 overall. All models and outcomes are retained, and L-PG remains the previous full-VAL nominee without TEST-based reselection.
 
-## Main findings
+The groups were previously examined, and each evaluation uses one sampling seed 17. Intervals describe whole protein/homology-image-ancestry components, never independent cells or replicated training seeds. No formal significance, upstream pretraining exclusion, official challenge ranking, complete four-dimension biological scoring or L4/cold-feature deployment certification is claimed.
 
-- **R0, unchanged pretrained CELL-Diff, is the strongest overall capped TEST model**: protein mean 0.53140298 and pooled score 0.54299858.
-- L-PG is the strongest locally adapted ProtiCelli model: capped TEST protein mean 0.50002402. It remains below R0 and below TRAIN-MEAN on the primary protein mean.
-- The primary matched bridge-family comparison B-PG minus B-SEQ is **−0.00081725** on capped TEST; the matched LoRA-family increment L-PG minus L-SEQ is **+0.00237907**. All reference models, metric components, contrasts and per-protein results are retained; the export does not select only favorable comparisons.
+The new directories contain compact saved tables, source-bound completion summaries and provenance. Main per-protein tables are complete. The large secondary per-protein long CSV is reduced only by a declared column/layout extraction retaining all proteins/models for key metrics; full source rows remain archived. Original validation/capped tables, model weights, normalizer, datasets, checkpoints, predictions and failed diagnostics remain unchanged. No graphs, raw images, full per-image tables, large feature caches or optimizer checkpoints are copied here.
 
-## Interpretation and scope
-
-The primary statistic is an equally weighted protein-group score mean. Confidence intervals resample **875 homology/image-ancestry components** with 10,000 draws, retaining related proteins and their images together. A protein-group count is not a count of independent components. There is one training seed and sampling seed 17, so no training-seed replication or formal significance claim is made.
-
-These are frozen **local public-training holdout evaluations**, not organizer-private DREAM scores. Full-grid 512 × 512 scoring, original pixel units and the pinned scorer are unchanged. The feature system uses **modified-PEGASUS-informed conditioning**; historical head-training preprocessing compatibility and upstream pretraining overlap remain unresolved. R0 uses a different pretrained backbone from the locally adapted ProtiCelli systems.
-
-The later full TEST, if authorized, will extend the same frozen cohort and reuse capped predictions. It will not provide an independent confirmation. No remaining TEST jobs were launched by this packaging work.
-
-## Included and archived artifacts
-
-Each completed evaluation directory contains an explanatory README, exact model/paired/protein CSVs, a compact summary JSON and a source-hash provenance record. Domain–protein CSVs are included where they already exist. The latest source CSVs were copied byte-for-byte and checked against the completed report hashes; no scientific scores were recomputed for this repository.
-
-Graphs, image galleries, raw images, per-image prediction arrays, large per-image statistics, redundant historical pilots and optimizer checkpoints are not copied into these results folders. Original research artifacts remain preserved in the study archive.
+Use `python dream_results.py --quality --verify` for the main KOLF view; `--scope broad-cap-quality --quality` for secondary diagnostics. Legacy `--scope capped-test-12` and `--scope validation` commands remain available.

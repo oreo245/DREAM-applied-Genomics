@@ -1,4 +1,5 @@
 {
+  "current_priority": "COMPLETED_KOLF_AND_QUALITY_MAIN_BROAD_CAP_SECONDARY",
   "environment_documentation_revision": "2026-11-27",
   "files": {
     ".gitattributes": {
@@ -10,12 +11,100 @@
       "sha256": "be660b9e1032d7ff95022497af525eaf034e27f38f4f22bfbdfc3f3ca4830457"
     },
     "README.md": {
-      "bytes": 8016,
-      "sha256": "ab50268b9acfdd7c6a257dcd60db558b41c063418c56e7b55422147d68f8a10e"
+      "bytes": 10668,
+      "sha256": "8bcfdf2de70d551734ee7d51be68861ce3a1baf8ed390d37cc3762d988ee0941"
+    },
+    "competition/CONTRACTS.md": {
+      "bytes": 2101,
+      "sha256": "e599a8d329b6627a6b8ab4792c69b524a9dfc314983050efbbd0d043a71f010f"
+    },
+    "competition/KOLF_EVALUATION.md": {
+      "bytes": 11639,
+      "sha256": "c598a75de5891567858a57649ad10291bb6ee9e0b14528a02df4d8ad39ff54ec"
+    },
+    "competition/ORGANIZER_CLARIFICATIONS.md": {
+      "bytes": 933,
+      "sha256": "5b6afb4647c95a41c9a618d55abb16544a188a6357a5747a52396f71976ee7c8"
+    },
+    "competition/README.md": {
+      "bytes": 7109,
+      "sha256": "0f95d0227c5e0f15e6f2d26e2ab5667ef1acab5dba3929c0c1a45080d3183d1c"
+    },
+    "competition/__init__.py": {
+      "bytes": 78,
+      "sha256": "ea02e5b359fab12543c9d2428362acef79a360a65c28d576c2af911d6f2efc1a"
+    },
+    "competition/a100_memory_evidence.json": {
+      "bytes": 6967,
+      "sha256": "d5d3620398ff3781637375895db8973ee6e0008d16a05703c284434c3f013f9a"
+    },
+    "competition/asset_inventory.json": {
+      "bytes": 80633,
+      "sha256": "f3eab53df0b9482fc11a0c88cf6601f8ca9ec29c2d9dae303a0f301cec69e574"
+    },
+    "competition/contract_check.py": {
+      "bytes": 11539,
+      "sha256": "b8093292a4c3ac020bdc0a84edbe92307dce6338a72191a435feffc0bbc967e9"
+    },
+    "competition/deployment_readiness.json": {
+      "bytes": 15022,
+      "sha256": "7f311389e3ca0a7650a966ca8d7a0dd44bde84cb4b3c35f5e2e7195e96127580"
+    },
+    "competition/hardware_availability.json": {
+      "bytes": 420,
+      "sha256": "00fb67d2a7f01ba98d67930a0381e90769b11d61f5947d45f9869088db02cd84"
+    },
+    "competition/kolf_candidate_sources.csv": {
+      "bytes": 1505,
+      "sha256": "3f7049ca259ce1e6c756385161e4032e22b69de769b3dd76048f9439fa776522"
+    },
+    "competition/kolf_census.json": {
+      "bytes": 3076,
+      "sha256": "354f7b46d45608228fbc88c85790a231778300fa7efeed759fa98c326694f8b0"
+    },
+    "competition/kolf_exclusions.csv": {
+      "bytes": 8204,
+      "sha256": "1b2b25d9e293cc64ddd208d4925d6bedd7567ef041af8e425048e187b65251dc"
+    },
+    "competition/kolf_metric_spec.json": {
+      "bytes": 2661,
+      "sha256": "8e7aa6dd751ceeadbdf0f692e9d88eda348c248d42daacabd95a6fd698d16e0f"
+    },
+    "competition/kolf_scores.csv": {
+      "bytes": 903,
+      "sha256": "13f14267c92a3fe6c840ab3a3d32b723e07d0ab6e61c5f2ba008edd3f8ef2998"
+    },
+    "competition/kolf_split_check.json": {
+      "bytes": 289,
+      "sha256": "472f2c26f1435e4e529666cc7e2dc3967fcefb81c46667b549c8a6410bfee4c7"
+    },
+    "competition/metric_availability.csv": {
+      "bytes": 2852,
+      "sha256": "cb21212d47ca3581a1cc5476bb0e1b94bab252eba49b9fdf60882d4ec6959cc3"
+    },
+    "competition/metrics_readiness.json": {
+      "bytes": 5128,
+      "sha256": "5e111b2e7791e784d381aab85d3c00bbc7a60ae01a8b0d714bb77e7e196eb08c"
+    },
+    "competition/official_sources.json": {
+      "bytes": 1652,
+      "sha256": "76b50ec96eee40956a3d59565fdb35cc3bc18d36b0e5a2910a80fc7195a00b91"
+    },
+    "competition/public_benchmark_comparison.json": {
+      "bytes": 2340,
+      "sha256": "2352fc969cb091c6aad67fbc6bf0a9dffe8bcd093fa9535f93931778e758a44c"
+    },
+    "competition/readiness_status.json": {
+      "bytes": 13786,
+      "sha256": "b4989eb72d3658a5b07fcc23c243304e766022038d15edbb5f13316138a02f0d"
+    },
+    "competition/scope_change.json": {
+      "bytes": 928,
+      "sha256": "3a44014c4d2bc5a0b0cffc0d681d3138eaff02348d38133c9d5a5a64b364a84e"
     },
     "configs/latest_study.json": {
-      "bytes": 4027,
-      "sha256": "1022582226e6ffb85326d5e6cb716bc9512aa3bb06aa749b86b5d0832da08861"
+      "bytes": 5295,
+      "sha256": "f36007724030dc3508a68a8778e4af9edd49d9b54b516b68730e1e317ca29c4e"
     },
     "configs/reference_models.json": {
       "bytes": 635,
@@ -30,8 +119,8 @@
       "sha256": "3853a5c13e35dab4d5e7376216408d8b9dd2cf4edd5338642ccfd8b58d78f1b8"
     },
     "dream_results.py": {
-      "bytes": 2947,
-      "sha256": "0ab00bdf6bc486be7809ad3aba481101103b2b70bd525520f21a59fd76298875"
+      "bytes": 6318,
+      "sha256": "e2ab74e95c62bf63c865388294f2e90887f0c84a1e4b2feba300b3897299df45"
     },
     "environment.yml": {
       "bytes": 307,
@@ -62,8 +151,8 @@
       "sha256": "e1164709959db7e39f04fefca4d6a4c43fbb7a2e2ab00d7aa39c9d48efef9aef"
     },
     "examples/show_results.sh": {
-      "bytes": 240,
-      "sha256": "dc0b00acf3028217c167ca14d283f68307ec862ffd44e201edfff9883fbf2da8"
+      "bytes": 454,
+      "sha256": "0dde8b1d7cde1fcad88f7aed3f1d64c706fb68bf45aef151062b73868c229264"
     },
     "helper_scripts/__init__.py": {
       "bytes": 61,
@@ -74,8 +163,8 @@
       "sha256": "4ad0fd643fce87f52475017df0d83728c46c8dc2e00e871cd26d7a6c4948b369"
     },
     "helper_scripts/verify_snapshot.py": {
-      "bytes": 4083,
-      "sha256": "71b3bf11e21e4f0b8285440421f3c51fda8a125d777a76fdcac4e132ac9cd613"
+      "bytes": 15268,
+      "sha256": "c610ee57b351f1da0a3da1bddeffb4da4d374e9a5b14c5ada560936fdb65dab1"
     },
     "inputs/README.md": {
       "bytes": 1666,
@@ -154,20 +243,48 @@
       "sha256": "d80f74d325851aee238538186bdadc2a0acd33666e019a27ed89a0bdac2dce08"
     },
     "provenance/verification.json": {
-      "bytes": 1403,
-      "sha256": "b58b108c49228baa1b4ce1d8491b31ac99d2be7e0dd335bcece358831edcc844"
+      "bytes": 12188,
+      "sha256": "d5b568f6b04a81d1735fed100ae8034165f072bf4cab0d7dd9caed54a92386e8"
     },
     "pyproject.toml": {
-      "bytes": 565,
-      "sha256": "123690010e8d089dc74dc8bd03154f9c9170b39a42184bb5d1a644e4596ffc4f"
+      "bytes": 654,
+      "sha256": "ae3de0ee562f04eb9d9ba913870556d87a7ae67c80941ec41a41914172e9aaaa"
     },
     "requirements-gpu.txt": {
       "bytes": 584,
       "sha256": "227abd8a84998f0adde816e627a2d546489beb4b82bd030adadd47eae1b9f72d"
     },
     "results/README.md": {
-      "bytes": 3617,
-      "sha256": "26f110b243ca2b757cfc93cd63e888bbbf7f3128976239e451d5d989de553cab"
+      "bytes": 2901,
+      "sha256": "9273d0c705f9810ac0897f9b1bdee912d50456514b3ac01b17938180bb5d0e2c"
+    },
+    "results/broad_cap_quality_v1/README.md": {
+      "bytes": 2966,
+      "sha256": "f0582d1d8cc1c964b913ea4cd42a9a15afd8a358d3bdccfe0bde5b5c15f1628e"
+    },
+    "results/broad_cap_quality_v1/model_quality_summary.csv": {
+      "bytes": 229464,
+      "sha256": "de03dc44a18f158828e61a97bda32a01f96ff8f3d0e45d20358640d1a12345b7"
+    },
+    "results/broad_cap_quality_v1/model_scores.csv": {
+      "bytes": 4453,
+      "sha256": "94d08012901479614ad3369149a8b5b151df13e59ed5692a0fa099eaa068faeb"
+    },
+    "results/broad_cap_quality_v1/protein_quality_key_metrics.csv": {
+      "bytes": 2750074,
+      "sha256": "3c5bd0dccd27db24237d79ad54ec53d3ad78d7aa0ddf2857fcd8837d500cf92c"
+    },
+    "results/broad_cap_quality_v1/provenance.json": {
+      "bytes": 18937,
+      "sha256": "1e79239235872189b2c3044f488a23157d6860d04a0be65ecfa9e948804deb4f"
+    },
+    "results/broad_cap_quality_v1/quality_paired_comparisons.csv": {
+      "bytes": 874818,
+      "sha256": "45abf6c5f3f353b3fe9320a0ebb0161f539f714bda0b9db772b65f2904e38df9"
+    },
+    "results/broad_cap_quality_v1/summary.json": {
+      "bytes": 1203,
+      "sha256": "f54f1b06087326aa86a27b772ee879ce6b3226543ff98832129411820a128bc7"
     },
     "results/capped_test_12/README.md": {
       "bytes": 8214,
@@ -201,6 +318,58 @@
       "bytes": 1834,
       "sha256": "e47fbaf835765a2731acd2ab6c958a16a29b8ef0f4eecb04d45a4c659e66c299"
     },
+    "results/kolf_full_v1/README.md": {
+      "bytes": 4480,
+      "sha256": "58244906ece3803253f0168b35641474d06b617ce6f170af9b7d522876c57b8d"
+    },
+    "results/kolf_full_v1/model_scores.csv": {
+      "bytes": 2939,
+      "sha256": "8ade8cd8eb79fa0d0419f88b7bf1ca963fcd7bcb344132a6b398e3fa5223a921"
+    },
+    "results/kolf_full_v1/optional_subcell_status.json": {
+      "bytes": 4448,
+      "sha256": "ffaca40fb58c5f8375ef30fd03d5e9eb85d32708c99197d73a18f39e7151e1cb"
+    },
+    "results/kolf_full_v1/pixel_paired_comparisons.csv": {
+      "bytes": 2669,
+      "sha256": "1dc95a79b881949effef9aff6c2d5dbcd1a98198decc3e571e919923a58908cc"
+    },
+    "results/kolf_full_v1/protein_metadata.csv": {
+      "bytes": 2613,
+      "sha256": "a001e61fc77f9b202794a7421d3bd3f4f6a7d6eeaca04f1e1a8c2900590a11c5"
+    },
+    "results/kolf_full_v1/protein_quality.csv": {
+      "bytes": 955364,
+      "sha256": "726576bd8cf187f4e648e21e65e9f06541cd153e9920da5a4fdb47defb8a449b"
+    },
+    "results/kolf_full_v1/protein_quality_common_coverage.csv": {
+      "bytes": 950044,
+      "sha256": "b179823f0e3cee7a2ffc81f7ce38e55214b1b633c5afb37d132c9465b126786a"
+    },
+    "results/kolf_full_v1/protein_scores.csv": {
+      "bytes": 24729,
+      "sha256": "4b5c4bbdfa3364008d263c04394f1ad82f3ac15a0b75eff0d9152653fb11b4d5"
+    },
+    "results/kolf_full_v1/provenance.json": {
+      "bytes": 17283,
+      "sha256": "46ee4eaadb5617a3a0e4810eed9bc8abf22d0c703cdfe7f9832f80d6da59857a"
+    },
+    "results/kolf_full_v1/quality_model_summary.csv": {
+      "bytes": 48226,
+      "sha256": "315e2360853b428f243a0696af3c3e7c049a2f69ee9f5a561db3528bb33cb93e"
+    },
+    "results/kolf_full_v1/quality_paired_comparisons.csv": {
+      "bytes": 75582,
+      "sha256": "c27b7a614979178c880fbb89096e48cf791c5ae854de16d839ef98c463430394"
+    },
+    "results/kolf_full_v1/resource_summary.json": {
+      "bytes": 28890,
+      "sha256": "264921170bb3e4580e1957f3a1cc769cd8f19fcbdbeef4d243909d6d632c99f9"
+    },
+    "results/kolf_full_v1/summary.json": {
+      "bytes": 1127,
+      "sha256": "3bbe7ef9fed6f541e6f40518e29ac82c07d6040667ca6f33ab06cbd435946080"
+    },
     "results/validation/README.md": {
       "bytes": 6308,
       "sha256": "ec1ca4835ce71defb3ebf5d9f913bb27aa3a2c90730f70cab77a98b5483a8eab"
@@ -233,9 +402,17 @@
       "bytes": 6204,
       "sha256": "b90ff5ec81730a8511d7980fa10c0a1d48d608262a0457f48372409dcd6eb122"
     },
+    "tests/test_competition_contract.py": {
+      "bytes": 7566,
+      "sha256": "e44d5fa162119561c0dcfb846d1a791143bc8ffda0c5d48e3f2f1bceabeea2cd"
+    },
     "tests/test_generator_lora.py": {
       "bytes": 5517,
       "sha256": "b5d5f8703edd9908645c5cce39e32d3979c53b0dad8c861062823dd1c8570475"
+    },
+    "tests/test_latest_results.py": {
+      "bytes": 3055,
+      "sha256": "d2cd8178ae3d72fa5c3e11713e83c8debea5bc4de15cc7bb60c9bdbadfc4aa54"
     },
     "tests/test_proticelli_conditioning.py": {
       "bytes": 9984,
@@ -254,6 +431,7 @@
       "sha256": "0df98d835139df40b83c9131bb98994bc2bdd1abcaea25df1e36e301882b8102"
     }
   },
+  "results_snapshot_date": "2026-11-28",
   "schema_version": 1,
-  "scope": "Latest completed full-data training/full validation/capped TEST research snapshot; no full TEST launch"
+  "scope": "Latest completed research tables plus running KOLF-only launch snapshot; no new KOLF completion claim"
 }
