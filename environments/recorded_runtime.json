@@ -1,0 +1,189 @@
+{
+  "CUDA_version_meaning": "torch build CUDA12.1, not NVIDIA driver version",
+  "NVIDIA_driver_version": "Not established by these archived runtime fields",
+  "actual_capped_L_PG_production_profiles": [
+    {
+      "host": "ga134",
+      "job_memory_limit_bytes": 68719476736,
+      "platform": "Linux-5.14.0-570.58.1.el9_6.x86_64-x86_64-with-glibc2.34",
+      "shard": 0,
+      "source_profile": "profiles/retained_inference_2108695_cap_L-PG_0004/profile.json",
+      "source_sha256": "c236092fab5f529395db802d1f37051766cf4aaf066832817193154eebf1f281"
+    },
+    {
+      "host": "ga136",
+      "job_memory_limit_bytes": 68719476736,
+      "platform": "Linux-5.14.0-570.58.1.el9_6.x86_64-x86_64-with-glibc2.34",
+      "shard": 1,
+      "source_profile": "profiles/retained_inference_2109991_cap_L-PG_0003/profile.json",
+      "source_sha256": "e00dda1c9653306ef12a5da81cfdb837935bf22b26c052edd85a1ab865c6e37e"
+    },
+    {
+      "host": "ga135",
+      "job_memory_limit_bytes": 68719476736,
+      "platform": "Linux-5.14.0-570.58.1.el9_6.x86_64-x86_64-with-glibc2.34",
+      "shard": 2,
+      "source_profile": "profiles/retained_inference_2110014_cap_L-PG_0003/profile.json",
+      "source_sha256": "73294fe08d2cf09bc52fd7b1cb18078635dc6185111dd57fd9d55b0b90f44fa8"
+    },
+    {
+      "host": "ga143",
+      "job_memory_limit_bytes": 68719476736,
+      "platform": "Linux-5.14.0-570.58.1.el9_6.x86_64-x86_64-with-glibc2.34",
+      "shard": 3,
+      "source_profile": "profiles/retained_inference_2117056_cap_L-PG_0003/profile.json",
+      "source_sha256": "e06d43cd14cdb923522305e12715c2d8e1fc321c1029b943690503fd30f2f83f"
+    },
+    {
+      "host": "ga142",
+      "job_memory_limit_bytes": 68719476736,
+      "platform": "Linux-5.14.0-570.58.1.el9_6.x86_64-x86_64-with-glibc2.34",
+      "shard": 4,
+      "source_profile": "profiles/retained_inference_2107839_cap_L-PG_0003/profile.json",
+      "source_sha256": "67e59bd0db8f35d8866a5caabdac33000278b0b6d5f55ce4ef94e4eac074836a"
+    }
+  ],
+  "current_inventory": "installed_packages_snapshot.json",
+  "evidence": [
+    {
+      "model": "B-PG",
+      "qualification_hardware": {
+        "cpu_model_names": [
+          "AMD EPYC 7443 24-Core Processor"
+        ],
+        "gpu_name": "NVIDIA A100-SXM4-80GB",
+        "torch_cuda_version": "12.1"
+      },
+      "runtime": {
+        "machine": "x86_64",
+        "packages": {
+          "Pillow": "11.0.0",
+          "diffusers": "0.33.1",
+          "fair-esm": "2.0.0",
+          "numpy": "1.26.4",
+          "tifffile": "2024.9.20",
+          "torch": "2.5.1+cu121",
+          "transformers": "4.46.3"
+        },
+        "python": "3.10.22"
+      },
+      "source_artifact": "evaluation/batching/models/B-PG/result.json",
+      "source_sha256": "5fa10c3d3e6a0a3acbb279d16bdad63368a9291e8ff2fa20742cc1d50da4afb4"
+    },
+    {
+      "model": "B-SEQ",
+      "qualification_hardware": {
+        "cpu_model_names": [
+          "AMD EPYC 7443 24-Core Processor"
+        ],
+        "gpu_name": "NVIDIA A100-SXM4-80GB",
+        "torch_cuda_version": "12.1"
+      },
+      "runtime": {
+        "machine": "x86_64",
+        "packages": {
+          "Pillow": "11.0.0",
+          "diffusers": "0.33.1",
+          "fair-esm": "2.0.0",
+          "numpy": "1.26.4",
+          "tifffile": "2024.9.20",
+          "torch": "2.5.1+cu121",
+          "transformers": "4.46.3"
+        },
+        "python": "3.10.22"
+      },
+      "source_artifact": "evaluation/batching/models/B-SEQ/result.json",
+      "source_sha256": "af5fcbcc5cc07483ab64a56d94180836e1a2db8cdf480b235786a8aa179aa34a"
+    },
+    {
+      "model": "L-PG",
+      "qualification_hardware": {
+        "cpu_model_names": [
+          "AMD EPYC 7443 24-Core Processor"
+        ],
+        "gpu_name": "NVIDIA A100-SXM4-80GB",
+        "torch_cuda_version": "12.1"
+      },
+      "runtime": {
+        "machine": "x86_64",
+        "packages": {
+          "Pillow": "11.0.0",
+          "diffusers": "0.33.1",
+          "fair-esm": "2.0.0",
+          "numpy": "1.26.4",
+          "tifffile": "2024.9.20",
+          "torch": "2.5.1+cu121",
+          "transformers": "4.46.3"
+        },
+        "python": "3.10.22"
+      },
+      "source_artifact": "evaluation/batching/models/L-PG/result.json",
+      "source_sha256": "fdcd9241f802a3e45dc8c0d57202c009aa49c9579802667e2d108399db258512"
+    },
+    {
+      "model": "L-SEQ",
+      "qualification_hardware": {
+        "cpu_model_names": [
+          "AMD EPYC 7443 24-Core Processor"
+        ],
+        "gpu_name": "NVIDIA A100-SXM4-80GB",
+        "torch_cuda_version": "12.1"
+      },
+      "runtime": {
+        "machine": "x86_64",
+        "packages": {
+          "Pillow": "11.0.0",
+          "diffusers": "0.33.1",
+          "fair-esm": "2.0.0",
+          "numpy": "1.26.4",
+          "tifffile": "2024.9.20",
+          "torch": "2.5.1+cu121",
+          "transformers": "4.46.3"
+        },
+        "python": "3.10.22"
+      },
+      "source_artifact": "evaluation/batching/models/L-SEQ/result.json",
+      "source_sha256": "7660c1c934262eae2f069cb473182c2d5e6391ee3c1d5aede49be9b8c9c2ee46"
+    },
+    {
+      "model": "R0",
+      "qualification_hardware": {
+        "cpu_model_names": [
+          "AMD EPYC 7443 24-Core Processor"
+        ],
+        "gpu_name": "NVIDIA A100-SXM4-80GB",
+        "torch_cuda_version": "12.1"
+      },
+      "runtime": {
+        "machine": "x86_64",
+        "packages": {
+          "Pillow": "11.0.0",
+          "diffusers": "0.33.1",
+          "fair-esm": "2.0.0",
+          "numpy": "1.26.4",
+          "tifffile": "2024.9.20",
+          "torch": "2.5.1+cu121",
+          "transformers": "4.46.3"
+        },
+        "python": "3.10.22"
+      },
+      "source_artifact": "evaluation/batching/models/R0/result.json",
+      "source_sha256": "5a98028ba3b0a5e6a0ef52b13053c4471070202337da382e858d560da703b433"
+    }
+  ],
+  "full_historical_transitive_package_lock_available": false,
+  "runtime_recorded_for_all_five_neural_models": {
+    "machine": "x86_64",
+    "packages": {
+      "Pillow": "11.0.0",
+      "diffusers": "0.33.1",
+      "fair-esm": "2.0.0",
+      "numpy": "1.26.4",
+      "tifffile": "2024.9.20",
+      "torch": "2.5.1+cu121",
+      "transformers": "4.46.3"
+    },
+    "python": "3.10.22"
+  },
+  "schema_version": 1
+}

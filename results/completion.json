@@ -1,0 +1,54 @@
+{
+  "capped_test_12": {
+    "finalizer_job_id": "2155409",
+    "images_per_model": 12588,
+    "models": [
+      "B-PG",
+      "B-SEQ",
+      "L-PG",
+      "L-SEQ",
+      "R0",
+      "TRAIN-MEAN",
+      "TRAIN-NEAREST"
+    ],
+    "predictions_reopened_and_rescored": 88116,
+    "protein_groups": 1049,
+    "report_job_id": "2155408",
+    "source_report_sha256": "c3f6e32f3a3fd34bfee5701bf86af6390f7b99b8efea7b6a0aa3c779883139bf",
+    "status": "COMPLETE_CAPPED_TEST_REPORT"
+  },
+  "full_uncapped_TEST_complete": false,
+  "full_uncapped_TEST_images_available": 116082,
+  "important_scope": "Full uncapped TEST has not run. It overlaps the capped subset, so a later full-cohort result is an extension, not independent confirmation.",
+  "independent_observer": {
+    "job_id": "2112172",
+    "producing_shards_checked": 45,
+    "profile_scopes_checked": 116,
+    "source_receipt_sha256": "badcd1b6664c347fe7798cb12ca4814efedadecb4abd0ed70ab559277699b921",
+    "status": "PASS_READ_ONLY_FULL_VAL_AND_CAP12_COMPLETION"
+  },
+  "schema_version": 1,
+  "scope": "Four fixed full-data trained models, full validation, and authorized cap12 local TEST only",
+  "source_completion_receipt_sha256": "b54a876aaa73818baf645913c807bdafbbc2b1d7db18d79a41ed2b6ba84ba9d8",
+  "status": "FULL_TRAIN_AND_VAL_AND_CAPPED_TEST_COMPLETE",
+  "training": {
+    "committed_passes": 1,
+    "images_per_model": 1029569,
+    "models": [
+      "B-PG",
+      "B-SEQ",
+      "L-PG",
+      "L-SEQ"
+    ],
+    "optimizer_updates_per_model": 205914,
+    "seed": 17
+  },
+  "validation": {
+    "images_per_model": 114405,
+    "predictions_reopened_and_rescored": 457620,
+    "protein_groups": 1040,
+    "report_job_id": "2129619",
+    "source_report_sha256": "a9c7a8ece63dd24224152d03a33aa96223c683bf6b79469520543fd634b32b17",
+    "status": "COMPLETE_VALIDATION_REPORT"
+  }
+}

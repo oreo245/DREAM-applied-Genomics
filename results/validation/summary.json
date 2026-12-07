@@ -1,0 +1,299 @@
+{
+  "bootstrap": {
+    "replicates": 10000,
+    "seed": 17,
+    "unit": "Whole homology/image-ancestry component; retain related proteins and images together"
+  },
+  "completed": "2026-11-26T05:05:30-05:00",
+  "counts": {
+    "images_per_model": 114405,
+    "independent_components": 875,
+    "models": 4,
+    "predictions_reopened_and_rescored": 457620,
+    "protein_groups": 1040
+  },
+  "export_policy": "Completed frozen results only; no rescoring, no plot/image export, no per-image arrays or optimizer weights. CSVs copied byte-for-byte. Per-protein contrast dictionaries omitted from summary; exact per-protein scores retained in CSV.",
+  "full_uncapped_TEST_complete": false,
+  "historical_PEGASUS_head_training_compatibility": "UNRESOLVED",
+  "models": [
+    {
+      "HPA_protein_mean": 0.48862956326015045,
+      "KOLF_protein_mean": 0.5254533385480923,
+      "bootstrap_replicates": 10000,
+      "bootstrap_seed": 17,
+      "bootstrap_unit": "Whole independent homology/image-ancestry component, retaining all proteins and images",
+      "cosine_similarity_score": 0.7869589814655846,
+      "images": 114405,
+      "independent_components": 875,
+      "mae_score": 0.6394185261555696,
+      "maximum_error_score": 0.10207804857458826,
+      "model": "B-PG",
+      "pooled_maximum_recomputed_each_draw": true,
+      "pooled_score": 0.5090580408318816,
+      "pooled_score_ci95": [
+        0.5049755332019292,
+        0.513417990673734
+      ],
+      "protein_groups": 1040,
+      "protein_groups_are_not_assumed_independent": true,
+      "protein_mean": 0.48900214376554957,
+      "protein_mean_ci95": [
+        0.484457076449445,
+        0.49335304966794324
+      ],
+      "rmse_score": 0.5077766071317836,
+      "split": "val",
+      "status": "COMPLETE"
+    },
+    {
+      "HPA_protein_mean": 0.489548382619708,
+      "KOLF_protein_mean": 0.5262624108488466,
+      "bootstrap_replicates": 10000,
+      "bootstrap_seed": 17,
+      "bootstrap_unit": "Whole independent homology/image-ancestry component, retaining all proteins and images",
+      "cosine_similarity_score": 0.7863983700828165,
+      "images": 114405,
+      "independent_components": 875,
+      "mae_score": 0.6408245759985972,
+      "maximum_error_score": 0.10207804857458826,
+      "model": "B-SEQ",
+      "pooled_maximum_recomputed_each_draw": true,
+      "pooled_score": 0.5097434368608255,
+      "pooled_score_ci95": [
+        0.5057190820433332,
+        0.5140337116655371
+      ],
+      "protein_groups": 1040,
+      "protein_groups_are_not_assumed_independent": true,
+      "protein_mean": 0.4899316654995999,
+      "protein_mean_ci95": [
+        0.4853639221434109,
+        0.49424406347188554
+      ],
+      "rmse_score": 0.5096727527872997,
+      "split": "val",
+      "status": "COMPLETE"
+    },
+    {
+      "HPA_protein_mean": 0.4937866054100237,
+      "KOLF_protein_mean": 0.5238390328239825,
+      "bootstrap_replicates": 10000,
+      "bootstrap_seed": 17,
+      "bootstrap_unit": "Whole independent homology/image-ancestry component, retaining all proteins and images",
+      "cosine_similarity_score": 0.7918134174142382,
+      "images": 114405,
+      "independent_components": 875,
+      "mae_score": 0.6490579497466485,
+      "maximum_error_score": 0.10381575370756269,
+      "model": "L-PG",
+      "pooled_maximum_recomputed_each_draw": true,
+      "pooled_score": 0.5149957422173626,
+      "pooled_score_ci95": [
+        0.511062090849312,
+        0.5189804176809214
+      ],
+      "protein_groups": 1040,
+      "protein_groups_are_not_assumed_independent": true,
+      "protein_mean": 0.49411421446520093,
+      "protein_mean_ci95": [
+        0.4896170005040121,
+        0.49838348374143465
+      ],
+      "rmse_score": 0.5152958480010006,
+      "split": "val",
+      "status": "COMPLETE"
+    },
+    {
+      "HPA_protein_mean": 0.49166438346685726,
+      "KOLF_protein_mean": 0.5193887742596968,
+      "bootstrap_replicates": 10000,
+      "bootstrap_seed": 17,
+      "bootstrap_unit": "Whole independent homology/image-ancestry component, retaining all proteins and images",
+      "cosine_similarity_score": 0.7909011346902948,
+      "images": 114405,
+      "independent_components": 875,
+      "mae_score": 0.6461380021738885,
+      "maximum_error_score": 0.10276788840381937,
+      "model": "L-SEQ",
+      "pooled_maximum_recomputed_each_draw": true,
+      "pooled_score": 0.5130218793158522,
+      "pooled_score_ci95": [
+        0.5091233754143583,
+        0.5169832824207131
+      ],
+      "protein_groups": 1040,
+      "protein_groups_are_not_assumed_independent": true,
+      "protein_mean": 0.4919616638633943,
+      "protein_mean_ci95": [
+        0.48751286913008235,
+        0.49619991193654334
+      ],
+      "rmse_score": 0.5122804919954059,
+      "split": "val",
+      "status": "COMPLETE"
+    }
+  ],
+  "official_challenge_submission_result": false,
+  "paired_comparisons": [
+    {
+      "bootstrap_replicates": 10000,
+      "bootstrap_seed": 17,
+      "bootstrap_unit": "Whole homology/image-ancestry component; all related proteins and images remain together",
+      "by_source": {
+        "HPA": {
+          "losses": 663,
+          "mean_difference": -0.0009188193595575493,
+          "protein_groups": 1040,
+          "wins": 377
+        },
+        "KOLF": {
+          "losses": 11,
+          "mean_difference": -0.0008090723007542806,
+          "protein_groups": 14,
+          "wins": 3
+        }
+      },
+      "ci95_high": -0.0006952093286778469,
+      "ci95_low": -0.001162658421823759,
+      "contrast": "B-PG minus B-SEQ",
+      "final_TEST_confirmation": false,
+      "independent_components": 875,
+      "mean_difference": -0.0009295217340501982,
+      "median_protein_difference": -0.0008286960337825777,
+      "no_training_seed_replication": true,
+      "one_training_seed": true,
+      "pooled_ci95_high": -0.0003132000301373145,
+      "pooled_ci95_low": -0.0009786465643717075,
+      "pooled_difference": -0.0006853960289439076,
+      "pooled_sums_and_maximum_recomputed": true,
+      "primary": true,
+      "protein_groups": 1040,
+      "protein_losses": 664,
+      "protein_ties": 0,
+      "protein_wins": 376,
+      "split": "val"
+    },
+    {
+      "bootstrap_replicates": 10000,
+      "bootstrap_seed": 17,
+      "bootstrap_unit": "Whole homology/image-ancestry component; all related proteins and images remain together",
+      "by_source": {
+        "HPA": {
+          "losses": 340,
+          "mean_difference": 0.002122221943166506,
+          "protein_groups": 1040,
+          "wins": 700
+        },
+        "KOLF": {
+          "losses": 4,
+          "mean_difference": 0.004450258564285674,
+          "protein_groups": 14,
+          "wins": 10
+        }
+      },
+      "ci95_high": 0.002522681667202896,
+      "ci95_low": 0.0017842045653471334,
+      "contrast": "L-PG minus L-SEQ",
+      "final_TEST_confirmation": false,
+      "independent_components": 875,
+      "mean_difference": 0.002152550601806691,
+      "median_protein_difference": 0.00154003796802904,
+      "no_training_seed_replication": true,
+      "one_training_seed": true,
+      "pooled_ci95_high": 0.0025215689930083466,
+      "pooled_ci95_low": 0.0013626060189260518,
+      "pooled_difference": 0.0019738629015102482,
+      "pooled_sums_and_maximum_recomputed": true,
+      "primary": false,
+      "protein_groups": 1040,
+      "protein_losses": 337,
+      "protein_ties": 0,
+      "protein_wins": 703,
+      "split": "val"
+    },
+    {
+      "bootstrap_replicates": 10000,
+      "bootstrap_seed": 17,
+      "bootstrap_unit": "Whole homology/image-ancestry component; all related proteins and images remain together",
+      "by_source": {
+        "HPA": {
+          "losses": 306,
+          "mean_difference": 0.005157042149873358,
+          "protein_groups": 1040,
+          "wins": 734
+        },
+        "KOLF": {
+          "losses": 7,
+          "mean_difference": -0.001614305724109834,
+          "protein_groups": 14,
+          "wins": 7
+        }
+      },
+      "ci95_high": 0.0057447187207235765,
+      "ci95_low": 0.004498965848634191,
+      "contrast": "L-PG minus B-PG",
+      "final_TEST_confirmation": false,
+      "independent_components": 875,
+      "mean_difference": 0.0051120706996513054,
+      "median_protein_difference": 0.004270182759706698,
+      "no_training_seed_replication": true,
+      "one_training_seed": true,
+      "pooled_ci95_high": 0.006856897511933474,
+      "pooled_ci95_low": 0.004706006692676559,
+      "pooled_difference": 0.005937701385480887,
+      "pooled_sums_and_maximum_recomputed": true,
+      "primary": false,
+      "protein_groups": 1040,
+      "protein_losses": 307,
+      "protein_ties": 0,
+      "protein_wins": 733,
+      "split": "val"
+    },
+    {
+      "bootstrap_replicates": 10000,
+      "bootstrap_seed": 17,
+      "bootstrap_unit": "Whole homology/image-ancestry component; all related proteins and images remain together",
+      "by_source": {
+        "HPA": {
+          "losses": 438,
+          "mean_difference": 0.0021160008471493032,
+          "protein_groups": 1040,
+          "wins": 602
+        },
+        "KOLF": {
+          "losses": 11,
+          "mean_difference": -0.006873636589149789,
+          "protein_groups": 14,
+          "wins": 3
+        }
+      },
+      "ci95_high": 0.0026119464653828043,
+      "ci95_low": 0.0014670053130001442,
+      "contrast": "L-SEQ minus B-SEQ",
+      "final_TEST_confirmation": false,
+      "independent_components": 875,
+      "mean_difference": 0.0020299983637944163,
+      "median_protein_difference": 0.001423453175911249,
+      "no_training_seed_replication": true,
+      "one_training_seed": true,
+      "pooled_ci95_high": 0.004228863040317212,
+      "pooled_ci95_low": 0.002103260913855312,
+      "pooled_difference": 0.003278442455026731,
+      "pooled_sums_and_maximum_recomputed": true,
+      "primary": false,
+      "protein_groups": 1040,
+      "protein_losses": 440,
+      "protein_ties": 0,
+      "protein_wins": 600,
+      "split": "val"
+    }
+  ],
+  "report_job_id": "2129619",
+  "sampling_seed": 17,
+  "schema_version": 1,
+  "scope": "FULL_VAL_PRELIMINARY_ONLY",
+  "status": "COMPLETE_VALIDATION_REPORT",
+  "training_seed": 17,
+  "training_seed_replication": false,
+  "upstream_pretraining_overlap": "UNKNOWN"
+}

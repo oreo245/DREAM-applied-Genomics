@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "dream-applied-genomics"
+version = "0.1.0"
+description = "Frozen microscopy model components and completed local evaluation"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = []
+
+[project.optional-dependencies]
+model = ["numpy==1.26.4", "Pillow==11.0.0", "scikit-image==0.24.0", "torch==2.5.1"]
+test = ["pytest==8.3.4"]
+
+[tool.setuptools.packages.find]
+include = ["md_cell_diff*", "helper_scripts*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

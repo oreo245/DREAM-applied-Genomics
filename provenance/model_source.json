@@ -1,0 +1,89 @@
+{
+  "files": {
+    "LICENSE": {
+      "copied_sha256": "dd6f4ec2801b2f4832727d33a02e880bca432ac938a99dd62624162d67c118a5",
+      "copy": "exact",
+      "source": "LICENSE",
+      "source_sha256": "dd6f4ec2801b2f4832727d33a02e880bca432ac938a99dd62624162d67c118a5"
+    },
+    "md_cell_diff/__init__.py": {
+      "copied_sha256": "e715cb3e507d438bf53f5e46510832f407c42acaba7a9dde92f7369d567a196f",
+      "copy": "exact",
+      "source": "md_cell_diff/__init__.py",
+      "source_sha256": "e715cb3e507d438bf53f5e46510832f407c42acaba7a9dde92f7369d567a196f"
+    },
+    "md_cell_diff/batched_proticelli.py": {
+      "copied_sha256": "bf133957db2e4da828260d970b8e897c3f2252eae5c4c2bef0a907b435ddfec6",
+      "copy": "exact",
+      "source": "md_cell_diff/batched_proticelli.py",
+      "source_sha256": "bf133957db2e4da828260d970b8e897c3f2252eae5c4c2bef0a907b435ddfec6"
+    },
+    "md_cell_diff/data.py": {
+      "copied_sha256": "c78ad116da9a4f080b251ab734a393db46479669aa170f4a96a8c49ddbb45864",
+      "copy": "exact",
+      "source": "md_cell_diff/data.py",
+      "source_sha256": "c78ad116da9a4f080b251ab734a393db46479669aa170f4a96a8c49ddbb45864"
+    },
+    "md_cell_diff/generator_lora.py": {
+      "copied_sha256": "61f95a2e9ea53a79ef8e78f0b6618b5c0d035c85d939d5108d7857e1adee9fd1",
+      "copy": "exact",
+      "source": "md_cell_diff/generator_lora.py",
+      "source_sha256": "61f95a2e9ea53a79ef8e78f0b6618b5c0d035c85d939d5108d7857e1adee9fd1"
+    },
+    "md_cell_diff/protein_conditioning.py": {
+      "copied_sha256": "fbdd75ae8c7f17daba9d30c978444b0c6b908c39043baaffe46d205f099773b0",
+      "copy": "exact",
+      "source": "md_cell_diff/protein_conditioning.py",
+      "source_sha256": "fbdd75ae8c7f17daba9d30c978444b0c6b908c39043baaffe46d205f099773b0"
+    },
+    "md_cell_diff/proticelli_adapter.py": {
+      "copied_sha256": "b4d8a46cb105c6bff0150cdc6250da85434345df45339b70aef80672237847fa",
+      "copy": "exact",
+      "source": "md_cell_diff/proticelli_adapter.py",
+      "source_sha256": "b4d8a46cb105c6bff0150cdc6250da85434345df45339b70aef80672237847fa"
+    },
+    "md_cell_diff/proticelli_preprocessing.py": {
+      "copied_sha256": "74f07d32c8e265c041ed755c2bc1920e61e30daeea5c2f6fa6f0a30533b5f836",
+      "copy": "exact",
+      "source": "md_cell_diff/proticelli_preprocessing.py",
+      "source_sha256": "74f07d32c8e265c041ed755c2bc1920e61e30daeea5c2f6fa6f0a30533b5f836"
+    },
+    "tests/test_batched_conditioning.py": {
+      "copied_sha256": "b90ff5ec81730a8511d7980fa10c0a1d48d608262a0457f48372409dcd6eb122",
+      "copy": "exact contiguous source excerpts",
+      "reason": "Omit end-to-end fixture dependent on preserved historical training and external ProtiCelli; keep exact conditioning/RNG/device contract tests",
+      "source": "tests/test_batched_proticelli.py",
+      "source_lines": [
+        [
+          1,
+          115
+        ],
+        [
+          209,
+          226
+        ]
+      ],
+      "source_sha256": "a6cdcea5e6d99b2da633bbeaf1c4ee112cae69a6858e06197027954aba348fde"
+    },
+    "tests/test_generator_lora.py": {
+      "copied_sha256": "b5d5f8703edd9908645c5cce39e32d3979c53b0dad8c861062823dd1c8570475",
+      "copy": "exact",
+      "source": "tests/test_generator_lora.py",
+      "source_sha256": "b5d5f8703edd9908645c5cce39e32d3979c53b0dad8c861062823dd1c8570475"
+    },
+    "tests/test_proticelli_conditioning.py": {
+      "copied_sha256": "7a0f16a2562082b086cd2f5a33c28f2bf5f3ada70cf8cb4929cb08f26bd78293",
+      "copy": "exact",
+      "source": "tests/test_proticelli_conditioning.py",
+      "source_sha256": "7a0f16a2562082b086cd2f5a33c28f2bf5f3ada70cf8cb4929cb08f26bd78293"
+    },
+    "tests/test_proticelli_preprocessing.py": {
+      "copied_sha256": "ae37e1f45c77d025992f31c62e62a329b4dce5bf5e5160f39f9a3ef05545f587",
+      "copy": "exact",
+      "source": "tests/test_proticelli_preprocessing.py",
+      "source_sha256": "ae37e1f45c77d025992f31c62e62a329b4dce5bf5e5160f39f9a3ef05545f587"
+    }
+  },
+  "portable_scope": "Current model components only; not standalone GPU pipeline or deployment certification",
+  "source_commit": "f38a77ac9db4e17127b8e6e0f63551dcc3b31bfe"
+}

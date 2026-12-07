@@ -1,0 +1,11 @@
+# Reconstruction recipe, not an original conda export or a hardware certificate.
+# Run conda env create -f environment.yml from the repository root.
+name: dream-genomics-research
+channels:
+  - conda-forge
+dependencies:
+  - python=3.10.22
+  - pip=23.0.1
+  - pip:
+      - -r requirements-gpu.txt
+      - -e .
